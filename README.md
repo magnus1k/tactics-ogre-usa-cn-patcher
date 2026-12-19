@@ -121,5 +121,5 @@ ULUS10565 = true
 
 ## License
 
-- 补丁工具脚本与 OV 中文增量译文：MIT License. See [LICENSE](LICENSE).
+- 补丁工具脚本与 OV 中文增量译文：Apache License 2.0. See [LICENSE](LICENSE).
 - `ov_data/ov_glyphs.bin` 中 `id=60` 扩展字形点阵渲染自 **Noto Sans SC Medium**（SIL Open Font License 1.1）。
