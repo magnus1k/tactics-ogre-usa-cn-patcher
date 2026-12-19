@@ -28,6 +28,7 @@ jobs:
         run: |
           pyinstaller --noconfirm --onedir --windowed `
             --name "TacticsOgre-USA-CN-Patcher" `
+            --add-data "ov_data;ov_data" `
             patch_gui.py
           Copy-Item compat.ini, README.md "dist\TacticsOgre-USA-CN-Patcher\"
           Compress-Archive -Path "dist\TacticsOgre-USA-CN-Patcher\*" -DestinationPath "dist\TacticsOgre-USA-CN-Patcher-win64.zip" -Force

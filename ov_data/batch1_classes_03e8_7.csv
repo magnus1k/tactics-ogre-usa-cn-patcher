@@ -1,0 +1,207 @@
+﻿table,row,col,usa_en,wgf_zh,ov_en,ov_zh
+03E8#7,1,2,Warrior,戦士,Amazon,亚马逊战士
+03E8#7,3,2,Enchantress,魔女,Sorceress,女术士
+03E8#7,3,3,"A magic-user who casts spells to damage, weaken, and strengthen others<FF:95><0201><132E>.. Or was, once<FF:96>. Low defenses make them poor in close-quarters combat<FF:95><0201>""<CB>even now that they're a zombie<FF:96>.",物理攻撃力薄弱，但魔法攻撃力較強的職業。因為物理防御力較差，所以近戦能力不足。,"A magic-user boasting unrestricted access to all damage dealing spells<FF:95><0201><132E>.. Or did, once<FF:96>. Low defenses make them poor in close-quarters combat<FF:95><0201>""<CB>even now that they're a zombie<FF:96>.",可无限制使用各类攻击魔法的施法者<ZOMBIE>——至少生前如此</ZOMBIE>。由于防御力薄弱，不擅长近身战斗<ZOMBIE>，哪怕变成了僵尸也一样</ZOMBIE>。
+03E8#7,4,2,Cleric,僧侶,Monk,武僧
+03E8#7,5,1,Rune Fencer,魔法剣士,Spellblade,魔法剑士
+03E8#7,5,3,"A well-rounded caster of attack and healing spells who is also adept at sword and spear-play<FF:95><0201><132E>.. Or was, once<FF:96>. Able to move through water tiles<FF:95><0201>#, even now that they're a zombie<FF:96>.",能修習各類攻撃魔法或回復魔法，同時又擅長使用剣術或槍術的魔法戦士。即使没有任何移動技能相関的装備，也同様可以進入“水”的地形。,"A well-rounded caster of attack and support spells who is also adept at sword and spear-play<FF:95><0201><132E>.. Or was, once<FF:96>. Able to move through water tiles<FF:95><0201>#, even now that they're a zombie<FF:96>.",能施展攻击与辅助魔法，同时精通剑术与枪术的全能战士<ZOMBIE>——至少生前如此</ZOMBIE>。无需特殊装备即可涉水移动<ZOMBIE>，哪怕变成了僵尸也一样</ZOMBIE>。
+03E8#7,6,3,"An excellent front-line warrior, able to use healing magic. Nothing stops an enemy's advance like a knight in their path. A capable defender and strong attacker<FF:95><0201><1A2E>.. At least, they were<FF:96>.",能使用回復魔法的前衛鉄壁型職業。相対与較高的防御力来説，其攻撃力稍顕薄弱。,"An excellent front-line warrior, able to use divine magic. Nothing halts the enemy's advance like a knight in their path. A strong defender and capable attacker<FF:95><0201><1A2E>.. At least, they were<FF:96>.",能使用神圣魔法的优秀前卫战士，宛如铜墙铁壁般阻挡敌军推进，攻守兼备<ZOMBIE>——至少生前如此</ZOMBIE>。
+03E8#7,8,2,Berserker,狂戦士,Maenad,狂战姬
+03E8#7,8,3,"A melee attacker entirely unconcerned with their own safety, the berserker boasts a strong attack, but a weak defense<FF:95><0201>5. This is little changed now that they're a zombie<FF:96>.",奮不顧身専心攻撃的近戦攻撃者。相対与較高的攻撃力来説，其防御力稍顕薄弱。,"A melee attacker entirely unconcerned with their own safety, the berserker boasts a strong attack, but subpar defense<FF:95><0201>5. This is little changed now that they're a zombie<FF:96>.",不顾自身安危奋勇厮杀的近战攻击者，拥有极高攻击力，但防御力偏低<ZOMBIE>——即便成了僵尸，这一点也几乎没变</ZOMBIE>。
+03E8#7,9,2,Swordmaster,剣聖,Blademaiden,剑姬
+03E8#7,9,3,"A melee attacker and master of the two-handed katana. Able to dance powerful war dances<FF:95><0201>#, even now that they're a zombie<FF:96>.",擅長使用双手刀活躍于前線的近戦攻撃者。擁有独特的“武士舞”技能。,"A melee attacker and master of most bladed weaponry. Able to employ powerful war dances<FF:95><0201>#, even now that they're a zombie<FF:96>.",精通各类利刃武器的近战大师，并能施展强力的兵法战技<ZOMBIE>，哪怕变成了僵尸也一样</ZOMBIE>。
+03E8#7,14,2,Beast Tamer,馴獣師,Dragoner,驯龙师
+03E8#7,15,3,"Part mage, part scholar, the warlock or witch learns much of their trade from ancient writings. They are able to control golems and unleash their true potential<FF:95><0201>A, a feat they can still perform even now that they're a zombie<FF:96>.",被称為精通古代語言的研究者或学者的学者。同時是擅長控制人形并具有引発它們潜在本能的職業。,"Mage, fighter, explorer, these ardent scholars learn much of their trade from ancient writings. They are able to control golems and unleash their true potential<FF:95><0201>A, a feat they can still perform even now that they're a zombie<FF:96>.",集法师、战士与探索者于一身的狂热学者，从古代典籍中习得秘术，能操控巨像并激发其潜能<ZOMBIE>——哪怕成了僵尸也依然办得到</ZOMBIE>。
+03E8#7,16,3,A dark magic-user who commands the dead. Their powerful magical attacks are a thing to fear<FF:95><0201>3<CB>even now that they've become zombies themselves<FF:96>.,擅長操縦尸体或死霊的邪悪魔法使。由于智力很高，所以其攻撃魔法的一撃非常可怕。,These masters of dark magic specialize in ranged combat and backing their minions from afar<FF:95><0201>3<CB>even now that they've become zombies themselves<FF:96>.,专精远程作战并在后方支援亡灵部下的暗黑魔法大师<ZOMBIE>——即便自己也沦为僵尸亦然</ZOMBIE>。
+03E8#7,18,1,Divine Knight,神聖騎士,Angel Knight,天使骑士
+03E8#7,18,2,Divine Knight,神聖騎士,Angel Knight,天使骑士
+03E8#7,20,2,Juggernaut,破壊士,Titania,提坦妮娅
+03E8#7,20,3,"A destroyer upon the battlefield, wielding awesome power and the speed to employ it where it's needed most<FF:95><0201>&...before they turned into a zombie<FF:96>.",以壓倒性的力量蹂躪敵人的破壊士。超高的移動力是能発揮其攻撃能力的重要武器。,Destroyers upon the battlefield which display uncanny mobility despite their preference of heavy equipment<FF:95><0201>&...before they turned into a zombie<FF:96>.,横扫战场的破坏者，即便身着重装仍展现出惊人的机动力<ZOMBIE>……至少在变成僵尸之前是这样</ZOMBIE>。
+03E8#7,27,1,Cloud Dragon,風龍,Welkin,苍穹龙
+03E8#7,27,2,Cloud Dragon,風龍,Welkin,苍穹龙
+03E8#7,28,1,Earth Dragon,地龍,Nidhogg,尼德霍格
+03E8#7,28,2,Earth Dragon,地龍,Nidhogg,尼德霍格
+03E8#7,28,3,"This dragon, well-versed in the ways of the earth, serves as a heavy unit on the battlefield. Its scales reduce damage taken while it deals death with tail and breath<FF:95><0201><1C2E> Or at least, it used to<FF:96>.",堅硬的鱗片可減軽傷害，尾巴和龍息能給予敵人巨大傷害的重型角色。土属性優秀的龍。,"This dragon, well-versed in the ways of the earth, serves as a heavy unit on the battlefield. Its scales reduce damage taken while it deals death with tail and breath<FF:95><0201><1C2E> Or at least, it used to<FF:96>",精通土之力的重型巨龙。坚硬鳞片可大幅降低所受伤害，摆尾与吐息极具杀伤力<ZOMBIE>——至少生前如此</ZOMBIE>。
+03E8#7,29,1,Thunder Dragon,雷龍,Raijin,雷神龙
+03E8#7,29,2,Thunder Dragon,雷龍,Raijin,雷神龙
+03E8#7,30,1,Flood Dragon,水龍,Ouroboros,衔尾蛇
+03E8#7,30,2,Flood Dragon,水龍,Ouroboros,衔尾蛇
+03E8#7,31,1,Flame Dragon,炎龍,Flarebrass,烈焰龙
+03E8#7,31,2,Flame Dragon,炎龍,Flarebrass,烈焰龙
+03E8#7,32,1,Frost Dragon,冰龍,Amaroq,冰狼龙
+03E8#7,32,2,Frost Dragon,冰龍,Amaroq,冰狼龙
+03E8#7,33,1,Arc Dragon,光龍,Bahamut,巴哈姆特
+03E8#7,33,2,Arc Dragon,光龍,Bahamut,巴哈姆特
+03E8#7,33,3,"This dragon, well-versed in the ways of the Light, serves as a heavy unit on the battlefield. Its scales reduce damage taken while it deals death with tail and breath<FF:95><0201><1C2E> Or at least, it used to<FF:96>.",堅硬的鱗片可減軽傷害，尾巴和龍息能給予敵人巨大傷害的重型角色。光属性優秀的龍。,"This dragon is well-versed in the ways of the Light. Unlike most of its kin, it managed to suppress their savage nature and discover pleasure in protecting its allies<FF:95><0201><1C2E> Strangely, it still can<FF:96>.",精通光之力的巨龙。与多数同类不同，它成功压制了嗜血天性，并发现了守护同伴的乐趣<ZOMBIE>——奇怪的是，如今依然如此</ZOMBIE>。
+03E8#7,34,1,Dark Dragon,暗龍,Tiamat,提亚马特
+03E8#7,34,2,Dark Dragon,暗龍,Tiamat,提亚马特
+03E8#7,34,3,"This dragon, well-versed in the ways of the Dark, serves as a heavy unit on the battlefield. Its scales reduce damage taken while it deals death with tail and breath<FF:95><0201><1C2E> Or at least, it used to<FF:96>.",堅硬的鱗片可減軽傷害，尾巴和龍息能給予敵人巨大傷害的重型角色。暗属性優秀的龍。,"This dragon is well-versed in the ways of the Dark. Unlike most of its kin, it revels in pain and suffering, often entering the fray with a barrage of powerful hexes<FF:95><0201><1C2E> And it is still able to<FF:96>.",精通暗之力的巨龙。与多数同类不同，它沉醉于痛苦与折磨，常以强大的诅咒在战场狂轰滥炸<ZOMBIE>——如今依然如此</ZOMBIE>。
+03E8#7,36,1,Clay Golem,泥巨像,Golem,巨像
+03E8#7,36,2,Clay Golem,泥巨像,Golem,巨像
+03E8#7,36,3,"A monster fashioned of clay, the golem was first made and worshipped as a protector of a downtrodden people<FF:95><0201>*. Few worship it now that it's a zombie<FF:96>.",用粘土制成的怪物。因暴政而遭受困苦的人們制作它并尊崇其為守護神。,A behemoth fashioned of iron and stone. At first made and worshipped as a protector of a downtrodden people<FF:95><0201>*. Few worship it now that it's a zombie<FF:96>.,由铁石铸造的庞然大物，最初被受压迫的人们打造并尊奉为守护神<ZOMBIE>——如今成了僵尸，已鲜有人再敬拜它</ZOMBIE>。
+03E8#7,37,1,Stone Golem,石巨像,Trickster,诡术师
+03E8#7,37,2,Stone Golem,石巨像,Trickstress,诡术师
+03E8#7,37,3,"A monster fashioned of stone, the golem was first made and worshipped as a protector of a downtrodden people<FF:95><0201>*. Few worship it now that it's a zombie<FF:96>.",用石材制成的怪物。因暴政而遭受困苦的人們制作它并尊崇其為守護神。,"This demon kin can fight with spell or blade and inflict a plethora of vile afflictions with breath and gaze<FF:95><0201>*. And still can, now that it's a zombie<FF:96>.",兼具法术与刀剑之能的魔族眷属，能以吐息与魔眼施加各种恶毒异常状态<ZOMBIE>——哪怕成了僵尸也依然能做到</ZOMBIE>。
+03E8#7,38,1,Iron Golem,鉄巨像,Warden,守望者
+03E8#7,38,2,Iron Golem,鉄巨像,Warden,守望者
+03E8#7,38,3,"A monster fashioned of iron, the golem was first made and worshipped as a protector of a downtrodden people<FF:95><0201>*. Few worship it now that it's a zombie<FF:96>.",用鉄制成的怪物。因暴政而遭受困苦的人們制作它并尊崇其為守護神。,Homunculi like this were usually created by powerful sages as retainers and stalwart guards of their abodes<FF:95><0201>*. Not even death will end their vigil  <FF:96>.,由大贤者创造的人造生命，常作为忠实侍从与坚盾守护其居所<ZOMBIE>——纵使死亡也无法终结它们的守望</ZOMBIE>。
+03E8#7,39,1,Baldur Golem,魔鉄巨像,Dragonborn,龙裔
+03E8#7,39,2,Baldur Golem,魔鉄巨像,Dragonborn,龙裔
+03E8#7,39,3,"A monster fashioned of baldur, the golem was first made and worshipped as a protector of a downtrodden people<FF:95><0201>*. Few worship it now that it's a zombie<FF:96>.",用魔法金属制成的怪物。因暴政而遭受困苦的人們制作它并尊崇其為守護神。,"A half-dragon champion that eschews martial training, instead relying on their vast strength and dragon magic<FF:95><0201>*. And still does now that it's a zombie<FF:96>.",不屑常规武技的半龙勇士，凭借惊人怪力与龙族魔法纵横战场<ZOMBIE>——哪怕成了僵尸也依然如此</ZOMBIE>。
+03E8#7,41,3,A monstrous chicken with the scales and tail of a serpent. Its breath is enough to turn men to stone<FF:95><0201><1FCB>even now that it's a zombie<FF:96>.,長着鶏的身体，蛇的鱗片和尾巴的魔獣。会吐出帯“石化”効果的石化吐息。,A monstrous rooster with the scales and tail of a serpent. Its breath is enough to turn men to stone<FF:95><0201><1FCB>even now that it's a zombie<FF:96>.,长着公鸡身躯与蛇鳞蛇尾的魔兽，其吐息足以将人化为石像<ZOMBIE>——哪怕变成了僵尸也一样</ZOMBIE>。
+03E8#7,51,2,Lord,君主,Lady,女君主
+03E8#7,53,2,Priest,祭司,Sibyl,女祭司
+03E8#7,54,1,Dark Priest,暗黒司祭,Heretic,异端者
+03E8#7,54,2,Dark Priest,暗黒司祭,Heretic,异端者
+03E8#7,54,3,An evil priest who uses the power gained through their devotions to wield elemental and dark magic. Named both for their appearance and their nature.,運用作為僧侶得到的魔力使用精霊魔法或暗黒魔法的邪悪僧侶。以其通身漆黒的装束而得名。,An evil priest who uses the power gained through their devotions to acquire a mastery of dark magic. Some are also surprisingly skilled in swordplay.,借虔诚修行之力精通暗黑魔法的堕落司祭，其中不乏剑术高超者。
+03E8#7,55,1,Princess,公主,Prince,王子
+03E8#7,56,2,Paladin,聖騎士,Freya,芙蕾雅
+03E8#7,56,3,"A knight among knights, recognized by the king himself. Highly skilled in defense as well as attack.",被国王授予“聖騎士”称号的騎士中的騎士。有不亜于其防御力的攻撃力。,"A knight among knights, serving the king himself. Able to channel divine power through their blades.",效忠国王的骑士中翘楚，能将神圣之力灌注于刀剑之中。
+03E8#7,57,2,Astromancer,占星術士,Oracle,神谕者
+03E8#7,61,1,Wicce,大魔女,Sage,贤者
+03E8#7,62,1,Songstress,歌女,Bard,吟游诗人
+03E8#7,62,3,"A traveling minstrel and singer of renown, the songstress uses special songs and dances to encourage allies and dishearten enemies<FF:95><0201>0<CB>and still does, even now that she's a zombie<FF:96>.",“歌女”指獲得民衆極大歓迎与賛賞的吟遊詩人。能使用充満魔力的特殊歌舞来鼓舞他人，也可用“歌舞音曲”這種特技令人畏惧。,"A traveling minstrel and singer of renown, able to perform enthralling songs and dances to encourage allies and dishearten enemies<FF:95><0201>0<CB>and still are able to, since becoming zombie<FF:96>.",声名远播的流浪乐师，能以动人歌舞鼓舞同伴、挫败敌军士气<ZOMBIE>——即便沦为僵尸后依然如此</ZOMBIE>。
+03E8#7,65,1,Knight Commander,神殿騎士長,Sacred Fist,圣拳
+03E8#7,65,2,Knight Commander,神殿騎士長,Sacred Fist,圣拳
+03E8#7,65,3,"A high-ranking knight of Lodis. Typically given command of 500 to 2000 troops, the Dark Knights Loslorien prefer to attack in smaller numbers (30 to 100) of highly trained elites.",羅迪斯教国的高級騎士爵位。雖擁有能率領５００～２０００人聯隊的能力，但在奉行少数精鋭主義的暗黒騎士団中却只能率領３０～１００人的中隊。,"A warrior monk tasked with guarding the highest of the ecclesiarchy. They avail themselves of only the most basic of equipment, training their bodies to become harder than steel.",奉命守护教会最高层的高僧武者，仅着最简朴装备，却将肉身锤炼得比钢铁更坚硬。
+03E8#7,66,1,Knight Commander,神殿騎士長,Geomancer,风水师
+03E8#7,66,2,Knight Commander,神殿騎士長,Geomancer,风水师
+03E8#7,66,3,"A high-ranking knight of Lodis. Typically given command of 500 to 2000 troops, the Dark Knights Loslorien prefer to attack in smaller numbers (30 to 100) of highly trained elites.",羅迪斯教国的高級騎士爵位。雖擁有能率領５００～２０００人聯隊的能力，但在奉行少数精鋭主義的暗黒騎士団中却只能率領３０～１００人的中隊。,"A warrior attuned to the primal forces of nature. They are able to freely channel those forces and shape them to create new life, or simply rain rock and fire upon their foes.",与自然原始之力共鸣的战士，既能引导自然孕育生机，也能召来落石与烈焰吞噬敌人。
+03E8#7,67,1,Knight Commander,神殿騎士長,Sword Saint,剑圣
+03E8#7,67,2,Knight Commander,神殿騎士長,Sword Saint,剑圣
+03E8#7,67,3,"A high-ranking knight of Lodis. Typically given command of 500 to 2000 troops, the Dark Knights Loslorien prefer to attack in smaller numbers (30 to 100) of highly trained elites.",羅迪斯教国的高級騎士爵位。雖擁有能率領５００～２０００人聯隊的能力，但在奉行少数精鋭主義的暗黒騎士団中却只能率領３０～１００人的中隊。,A master of the blade attuned to the energy of the universe. They are able to freely channel that force to perform feats of skill far beyond the grasp of a common soldier.,与宇宙之力合一的剑道宗师，能自如引导天地气息施展出凡人难以企及的绝技。
+03E8#7,68,1,Knight Commander,神殿騎士長,Enchanter,附魔师
+03E8#7,68,2,Knight Commander,神殿騎士長,Enchantress,附魔师
+03E8#7,68,3,"A high-ranking knight of Lodis. Typically given command of 500 to 2000 troops, the Dark Knights Loslorien prefer to attack in smaller numbers (30 to 100) of highly trained elites.",羅迪斯教国的高級騎士爵位。雖擁有能率領５００～２０００人聯隊的能力，但在奉行少数精鋭主義的暗黒騎士団中却只能率領３０～１００人的中隊。,"A scholar dedicated to the study of arcane constructs, animating them with unrivaled skill. As battlefield is the ultimate test of their creations, many are also capable warriors.",潜心研习奥术构装体的学者，能以超凡技艺赋予造物生命；因战场是最佳试炼场，亦多为能战之士。
+03E8#7,69,1,Knight Commander,神殿騎士長,Headhunter,猎头者
+03E8#7,69,2,Knight Commander,神殿騎士長,Headhunter,猎头者
+03E8#7,69,3,"A high-ranking knight of Lodis. Typically given command of 500 to 2000 troops, the Dark Knights Loslorien prefer to attack in smaller numbers (30 to 100) of highly trained elites.",羅迪斯教国的高級騎士爵位。雖擁有能率領５００～２０００人聯隊的能力，但在奉行少数精鋭主義的暗黒騎士団中却只能率領３０～１００人的中隊。,"These hunters of men and monsters are the most at home in the wild. Often accompanied by tamed beasts, they possess a vast array of skills needed to track and subdue their prey.",在荒野如鱼得水的猎人，常携驯服猛兽同行，精通追踪与制服猎物的诸多技艺。
+03E8#7,73,1,Dark Bishop,暗黒司教,Harbinger,灾厄使
+03E8#7,73,2,Dark Bishop,暗黒司教,Furia,复仇女神
+03E8#7,73,3,"A fallen priest who uses his position to realize his own ambition. Though Brantyn is called hierophant, he attained this post through improper use of Lodissian power, and by rights should only be an exarch.",対為了実現野心，自甘堕落的僧侶的称謂。布蘭塔雖然是枢机卿，但這是引入羅迪斯的壓力等不正当的手段得到的聖職位，原本只是司教。,"An arcane archer that carries the blessing of Nestharot, their arrows tearing the very firmament asunder to call forth the nature's calamity. A maiden is usually chosen, but there have been some exceptions.",蒙受涅斯塔洛特祝福的秘法弓手，箭矢撕裂苍穹召来天灾。通常由少女承袭，偶有例外。
+03E8#7,74,1,Assassin,刺客,Commando,突击兵
+03E8#7,74,2,Assassin,刺客,Commando,突击兵
+03E8#7,74,3,A killer-of-men for hire who will use any means at their disposal to claim their mark.,対為了達到目的而不擇手段之“暗殺者”的称呼。是僅為奪取目標性命的冷血戦士。,"An elite mercenary from Balboede, trained in the use of exotic weaponry and equipment.",来自巴尔巴乌达的精锐佣兵，精通各类异域武器与装备。
+03E8#7,75,3,"A corpse-knight, raised from the dead by necromantic means. Their power is augmented by dark magic.",由于尸霊術而再次蘇生的尸人騎士。能力差不多都因魔力而復原·強化了。,"A fallen, demonic knight, sometimes seen leading the endless hordes of shambling, ravenous minions.",堕落的魔化骑士，常率领无穷无尽的饥渴亡灵大军冲锋。
+03E8#7,81,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Warrior.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过战士职业的专门训练。
+03E8#7,82,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of an Archer.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过弓箭手职业的专门训练。
+03E8#7,83,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Wizard.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过魔道士职业的专门训练。
+03E8#7,84,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Cleric.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过僧侣职业的专门训练。
+03E8#7,85,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Spellblade.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过魔法剑士职业的专门训练。
+03E8#7,86,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Knight.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过骑士职业的专门训练。
+03E8#7,87,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Terror Knight.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过恐怖骑士职业的专门训练。
+03E8#7,88,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Berserker.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过狂战士职业的专门训练。
+03E8#7,89,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Swordmaster.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过剑圣职业的专门训练。
+03E8#7,90,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Dragoon.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过龙骑士职业的专门训练。
+03E8#7,91,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Ninja.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过忍者职业的专门训练。
+03E8#7,92,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Rogue.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过盗贼职业的专门训练。
+03E8#7,93,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Fusilier.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过火枪手职业的专门训练。
+03E8#7,94,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Beast Tamer.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过驯兽师职业的专门训练。
+03E8#7,95,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Warlock.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过术士职业的专门训练。
+03E8#7,96,3,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, elites who wield magic with the same ease as they wield their swords.",黒暗騎士団羅斯羅利安的騎士。作為精英的他們，不但擅長剣術，也精通魔法。,"A <FF:95><0201><1366>ormerly living <FF:96>knight of the Dark Knights Loslorien, an elite specially trained in the skills of a Necromancer.",<ZOMBIE>生前曾为</ZOMBIE>暗黑骑士团罗斯罗利安的精锐骑士，受过死灵法师职业的专门训练。
+03E8#7,97,1,Sorcerer,魔法師,Summoner,召唤师
+03E8#7,97,2,Sorceress,魔法師,Strega,女巫
+03E8#7,98,1,Fleeing Villager,四散奔逃的市民,Assassin,刺客
+03E8#7,98,2,Fleeing Villager,四散奔逃的市民,Assassin,刺客
+03E8#7,98,3,"A villager of Golyat, fleeing before the sudden attack of the Dark Knights and the Bakram.",遭到暗黒騎士団和巴庫拉姆軍突然襲撃而四処逃跑的港鎮歌利亜市民。,"A killer-of-men for hire, will use any means at their disposal to claim their mark.",受雇夺命的职业杀手，为达目的不择手段。
+03E8#7,99,1,Fleeing Villager,四散奔逃的市民,False Hierophant,伪教皇
+03E8#7,99,2,Fleeing Villager,四散奔逃的市民,False Hierophant,伪教皇
+03E8#7,99,3,"A villager of Golyat, fleeing before the sudden attack of the Dark Knights and the Bakram.",遭到暗黒騎士団和巴庫拉姆軍突然襲撃而四処逃跑的港鎮歌利亜市民。,"A fallen exarch who chose power over faith, attaining their rank by use of improper means.",弃信仰而逐权欲的堕落司教，借不正当手段窃居高位。
+03E8#7,112,1,Blood Hunter,嗜血猟人,Deadeye,神射手
+03E8#7,112,2,Blood Hunter,嗜血猟人,Deadeye,神射手
+03E8#7,113,1,Death Eater,食死徒,Arcanist,奥术师
+03E8#7,113,2,Death Eater,食死徒,Arcanist,奥术师
+03E8#7,113,3,"A dark mage, said to practice cannibalism. They serve one who must not be named.",被称為食死徒的黒暗魔法使。据説是個不能説出名字的人的手下。,A dark mage that offered their very essence in exchange for limitless knowledge.,献祭自身灵魂以换取无尽知识的暗黑法师。
+03E8#7,114,1,Cenobite,暗黒魔道士,Apostate,叛教者
+03E8#7,114,2,Cenobite,暗黒魔道士,Apostate,叛教者
+03E8#7,115,1,Cannibal,殺勠天使,Hexblade,咒剑士
+03E8#7,115,2,Cannibal,殺勠天使,Hexblade,咒剑士
+03E8#7,115,3,"Though attractive in appearance, this heartless hunter kills men to eat their flesh.",与美麗外表相反，是為食人宍四処狩猟的残忍掠食者。,"A mystic warrior fallen from grace, adept at infusing their blade with dark essence.",堕落的秘法战士，擅长将暗黑之力灌注于兵刃。
+03E8#7,116,1,Shadow Knight,暗黒騎士,Blackguard,黑卫
+03E8#7,116,2,Shadow Knight,暗黒騎士,Blackguard,黑卫
+03E8#7,118,1,Executioner,刽子手,Marauder,掠夺者
+03E8#7,118,2,Executioner,刽子手,Marauder,掠夺者
+03E8#7,118,3,A taker-of-lives who revels in removing heads from their bodies.,執行黒暗裁決的死刑執行者。没有比砍頭更令人期待的了……,A savage raider that revels in removing heads from their bodies.,以斩首取乐的残暴劫掠者。
+03E8#7,119,1,Kill Seeker,猟殺者,Sellsword,雇佣剑客
+03E8#7,119,2,Kill Seeker,猟殺者,Sellsword,雇佣剑客
+03E8#7,120,1,Crimson Uhlan,深紅槍騎士,Slayer,屠戮者
+03E8#7,120,2,Crimson Uhlan,深紅槍騎士,Slayer,屠戮者
+03E8#7,120,3,"A knight, mounted and in crimson armor, bearing a spear. Known to hack down their foemen until their bodies are drenched in blood.",深紅鎧甲的槍騎士。在全身染満鮮血前不会停止殺勠，所以被称為殺人魔。,"An insane hunter of man or beast that kills not for honor, glory or gold. They live but for the sheer enjoyment of spilling blood.",不为荣誉、功名或金钱，只为纯粹享受鲜血飞溅而杀戮的疯魔猎手。
+03E8#7,121,1,Dark Stalker,暗夜潜行者,Stalker,潜行者
+03E8#7,121,2,Dark Stalker,暗夜潜行者,Stalker,潜行者
+03E8#7,122,1,Grim Reaper,死神,Outlaw,亡命徒
+03E8#7,122,2,Grim Reaper,死神,Outlaw,亡命徒
+03E8#7,122,3,"A killer skilled in inflicting so much pain, death feels like an afterthought.",讓人恐怖的有死神之称的暗殺者。擅長使用讓敵人痛苦的技能。,"A bandit skilled in inflicting so much pain, death feels like an afterthought.",擅长施加极致痛苦的凶徒，连死亡在他面前都显得微不足道。
+03E8#7,124,1,Iron Fist,鉄拳,Cannibal,食人魔
+03E8#7,124,2,Iron Fist,鉄拳,Cannibal,食人魔
+03E8#7,124,3,Fighters well-versed in the methods of taking a man's life. Their victims' cries for mercy fall on deaf ears.,擁有豊富多彩殺人技巧的格斗家。就算対手求饒也絶対不会放過。,"A savage master of dragon and beast who craves human flesh, often joining their pets in their gruesome feast.",嗜食人肉的残暴御龙驯兽师，常与宠兽一同享用血腥盛宴。
+03E8#7,125,1,Loremaster,暗黒賢者,Dragonlord,龙王
+03E8#7,125,2,Loremaster,暗黒賢者,Dragonlord,龙王
+03E8#7,125,3,"An evil magus, conversant in all forms of spellcraft. Has the peculiar hobby of taking men's skins to use as covers for spellbooks.",精通各種魔法的邪悪魔導師。有着剥下人皮制作魔道書皮之類的興趣。,"An evil magus, conversant in all forms of spellcraft. Has the peculiar habit of taking men's skins to use as covers for spellbooks.",精通各类法术的邪恶魔导师，有着剥取人皮制作魔道书封皮的怪癖。
+03E8#7,126,1,Witch King,巫王,Occultist,秘术师
+03E8#7,126,2,Witch Queen,巫后,Occultist,秘术师
+03E8#7,126,3,"A vile magic-user, whose power inspires equal parts fear and respect.",被称為魔道士中的魔道士，恐怖的邪悪妖術師。,"A vile master of the dead, inspiring in equal parts fear and respect.",令人又敬又畏的邪恶亡灵主宰。
+03E8#7,130,1,Lich King,巫妖王,Overlord,霸主
+03E8#7,130,2,Lich Queen,巫妖女王,Overlord,霸主
+03E8#7,130,3,"A lich among liches, master of powerful and arcane magic.",習得了高級魔法的巫妖中的巫妖。,"A ruler of the underworld, wielding power without limits.",执掌无尽伟力的冥界统治者。
+03E8#7,131,1,Ethereal Vision,美翼天使,Nephalem,奈非天
+03E8#7,131,2,Ethereal Vision,美翼天使,Nephalem,奈非天
+03E8#7,132,1,Night Crow,夜鴉,Nightwing,夜翼
+03E8#7,132,2,Night Crow,夜鴉,Nightwing,夜翼
+03E8#7,133,1,Blood Gavial,嗜血蜥蜴人,Raptor,迅猛蜥
+03E8#7,133,2,Blood Gavial,嗜血蜥蜴人,Raptor,迅猛蜥
+03E8#7,136,1,Wight,尸妖,Draug,尸鬼
+03E8#7,136,2,Wight,尸妖,Draug,尸鬼
+03E8#7,138,1,Duinshee,妖精,Cherub,智天使
+03E8#7,138,2,Banshee,女妖,Cherub,智天使
+03E8#7,138,3,The wail of this dark faerie calls Death down to claim those who hear it. Banshees possess great intellect and are adept magic-users.,呼喚死亡的妖精。智力很高，能使用各種魔法。,"A corrupted servant of the Divine, its once merely mischievous nature twisted into committing acts of horrible cruelty and suffering.",堕落的神圣仆从，昔日顽皮的天性扭曲为肆意施暴与制造痛苦的残忍本能。
+03E8#7,140,1,Boogeyman,南瓜怪,Scarecrow,稻草人
+03E8#7,151,1,Crystal Dragon,水晶龍,Bjartskular,晶鳞龙
+03E8#7,151,2,Crystal Dragon,水晶龍,Bjartskular,晶鳞龙
+03E8#7,151,3,"This dragon is named for the translucence of its steely scales. The material of its scales is second only to diamond in hardness, and the slight imperfections in its hide catch the light and sparkle like rubies and sapphires, adding to the crystal dragon's breathtaking appearance.",因鱗片稍微透明所以被這様称呼，実際上全身都是鋼玉鱗片。鋼玉擁有僅次于鑚石的硬度，鱗片中帯有的少量雑質，綻放出像紅宝石和藍宝石一様的宝石光彩。所以外形極為美麗。,"This dragon is named for the translucence of its steely scales. The material of its scales is second only to diamond in hardness, and the slight imperfections in its hide catch the light and sparkle like rubies and sapphires, adding to the ancient dragon's breathtaking appearance.",因鳞片微透而得名，实则遍体钢玉鳞甲。钢玉硬度仅次于钻石，鳞中微瑕折射出红蓝宝石般的璀璨光华，令这头古龙美得令人屏息。
+03E8#7,152,1,Onyx Dragon,暗黒龍,Deathwyrm,死翼龙
+03E8#7,152,2,Onyx Dragon,暗黒龍,Deathwyrm,死翼龙
+03E8#7,163,1,Spriggan,守護精霊,Balor,巴洛魔
+03E8#7,163,2,Spriggan,守護精霊,Balor,巴洛魔
+03E8#7,234,1,Vija,維杰,Deva,天神
+03E8#7,234,2,Vija,維杰,Deva,天神
+03E8#7,235,1,Enja,埃尼亜,Icon,圣像
+03E8#7,235,2,Enja,埃尼亜,Icon,圣像
+03E8#7,236,1,Maitreya,弥勒仏,Deva,天神
+03E8#7,236,2,Maitreya,弥勒仏,Deva,天神
+03E8#7,237,1,Ijana,伊拉納,Deva,天神
+03E8#7,237,2,Ijana,伊拉納,Deva,天神
+03E8#7,238,1,Chandra,銭徳拉,Deva,天神
+03E8#7,238,2,Chandra,銭徳拉,Deva,天神
+03E8#7,239,1,Vayu,瓦尤,Icon,圣像
+03E8#7,239,2,Vayu,瓦尤,Icon,圣像
+03E8#7,240,1,Indra,金剛,Deva,天神
+03E8#7,240,2,Indra,金剛,Deva,天神
+03E8#7,241,1,Rakshas,羅刹,Deva,天神
+03E8#7,241,2,Rakshas,羅刹,Deva,天神
+03E8#7,242,1,Ahurama,阿胡拉馬,Deva,天神
+03E8#7,242,2,Ahurama,阿胡拉馬,Deva,天神
+03E8#7,243,1,Asurama,阿斯拉瑪,Deva,天神
+03E8#7,243,2,Asurama,阿斯拉瑪,Deva,天神
+03E8#7,244,1,Aditi,阿底提,Deva,天神
+03E8#7,244,2,Aditi,阿底提,Deva,天神
+03E8#7,245,1,Saranga,薩倫加,Deva,天神
+03E8#7,245,2,Saranga,薩倫加,Deva,天神
+03E8#7,246,1,Kandyce,坎迪斯,Lampada,冥火使
+03E8#7,246,2,Kandyce,坎迪斯,Lampada,冥火使
+03E8#7,247,1,Blackmoor,布莱克黙,Ascendant,升华者
+03E8#7,247,2,Blackmoor,布莱克黙,Ascendant,升华者
+03E8#7,248,1,Sirene,吉蕾奴,Erinys,复仇灵
+03E8#7,248,2,Sirene,吉蕾奴,Erinys,复仇灵
+03E8#7,249,1,Vainateya,維納特亜,Anima,灵体
+03E8#7,249,2,Vainateya,維納特亜,Anima,灵体
+03E8#7,250,1,Nathalork,納薩洛克,Anima,灵体
+03E8#7,250,2,Nathalork,納薩洛克,Anima,灵体
+03E8#7,251,1,Xolotl,索洛托爾,Anima,灵体
+03E8#7,251,2,Xolotl,索洛托爾,Anima,灵体
+03E8#7,252,1,Tlaloc,特拉洛克,Anima,灵体
+03E8#7,252,2,Tlaloc,特拉洛克,Anima,灵体
+03E8#7,253,1,Ifrit,伊夫利特,Anima,灵体
+03E8#7,253,2,Ifrit,伊夫利特,Anima,灵体
+03E8#7,254,1,Lygenstzel,利亨策爾,Anima,灵体
+03E8#7,254,2,Lygenstzel,利亨策爾,Anima,灵体

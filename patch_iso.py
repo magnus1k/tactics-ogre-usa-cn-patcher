@@ -1098,9 +1098,14 @@ def build_patched_iso(usa_iso: Path, wgf_iso: Path, out_iso: Path, eboot_path: P
 
 def main() -> int:
     ap = argparse.ArgumentParser(
-        description="Build Chinese-localized Tactics Ogre USA (ULUS-10565) ISO from clean USA ISO + WGF ISO."
+        description="Build Chinese-localized Tactics Ogre USA (ULUS-10565) or One Vision v1.11d ISO."
     )
-    ap.add_argument("--usa", required=True, type=Path, help="Path to clean USA ISO (ULUS-10565)")
+    ap.add_argument(
+        "--usa",
+        required=True,
+        type=Path,
+        help="Path to clean USA ISO (ULUS-10565) or One Vision v1.11d ISO (when --ov is set)",
+    )
     ap.add_argument("--wgf", required=True, type=Path, help="Path to WGF Chinese ISO (ULJM-05753)")
     ap.add_argument("-o", "--out", required=True, type=Path, help="Output ISO file path")
     ap.add_argument(
@@ -1109,9 +1114,19 @@ def main() -> int:
         default=None,
         help="Optional path to decrypted USA EBOOT.BIN (e.g. ULUS10565.BIN dumped by PPSSPP)",
     )
+    ap.add_argument(
+        "--ov",
+        action="store_true",
+        help="Patch One Vision v1.11d ISO (preserves all OV gameplay/balance data + 2,897 OV Chinese entries)",
+    )
     args = ap.parse_args()
     try:
-        build_patched_iso(args.usa, args.wgf, args.out, args.eboot)
+        if args.ov:
+            import patch_ov
+
+            patch_ov.build_ov_patched_iso(args.usa, args.wgf, args.out, args.eboot)
+        else:
+            build_patched_iso(args.usa, args.wgf, args.out, args.eboot)
         return 0
     except Exception as exc:
         print(f"\nERROR: {exc}", file=sys.stderr)

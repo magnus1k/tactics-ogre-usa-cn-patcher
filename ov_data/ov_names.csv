@@ -1,0 +1,1196 @@
+﻿序号,出现行号(参考),OV新增英文名,中文译名(初译待审校)
+1,5,Silver Talons,白银利爪
+2,6,Cat Claws,猫爪
+3,7,Beast Claws,兽爪
+4,8,Katar,拳刃
+5,10,Bagh Nakh,虎爪刃
+6,11,Razor Bagh Nakh,利刃虎爪
+7,13,Crucible Talons,淬火利爪
+8,14,Al Dhih,阿尔迪赫
+9,15,Makoto,诚
+10,16,Kang Admi,康阿德米
+11,17,Saurian,蜥蜴利爪
+12,18,Azhi Dahaka,阿兹达哈卡
+13,19,Hatyaara,哈提亚拉
+14,21,Nue Bristles,鵺刺爪
+15,22,Kerberos Fangs,地狱犬牙
+16,23,Jarnglofar,雷神铁手
+17,27,Argetlahm,银之手
+18,28,Shank,尖刺短刃
+19,29,Kard,卡德短剑
+20,32,Silver Point,白银短剑
+21,34,Sundang,巽他短剑
+22,35,Jambiya,詹比亚匕首
+23,36,Khanjar,坎扎尔匕首
+24,38,Crucible Spike,淬火短刺
+25,40,Kotetsu,虎彻
+26,41,Darktongue,暗舌匕首
+27,42,Chidori,千鸟
+28,43,Scarlet Fury,绯红之怒
+29,44,Aura's Dagger,奥拉的匕首
+30,45,Carnwennan,卡恩温南
+31,46,Dew Point,露点
+32,47,Tinkledeath,叮铃死刃
+33,50,Setan Kober,塞坦科贝尔
+34,51,Windbreaker,破风短剑
+35,52,Mordred's Song,莫德雷德之歌
+36,55,Sabre,军刀
+37,57,Silver Brand,白银剑
+38,59,Falchion,弯刀
+39,61,Estoc,破甲剑
+40,63,Aruval,阿鲁瓦尔
+41,65,Crucible Brand,淬火长剑
+42,66,Ulfberht,乌尔夫伯特
+43,67,Verloren,维洛伦
+44,68,Barbarossa,巴巴罗萨
+45,69,Fragarach,弗拉加拉赫
+46,70,Sum Manus,萨姆马努斯
+47,71,Cortana,科塔娜
+48,73,Kali,迦梨
+49,75,Nephrite,翠玉剑
+50,78,Legion Waster,军团破阵剑
+51,82,Crissaegrim,真空刃
+52,85,Caliburn,卡利班
+53,86,Longsword,长剑
+54,88,War Blade,战刃
+55,90,Silver Slayer,白银巨剑
+56,91,Espadon,双手大剑
+57,92,Linebreaker,破阵巨剑
+58,94,Greatsword,巨剑
+59,96,Slasher,斩裂巨剑
+60,98,Crucible Reaver,淬火大剑
+61,99,Nergal,涅伽尔
+62,100,Bakunawa,巴库纳瓦
+63,101,Sigmund,齐格蒙德
+64,103,Gilgamesh,吉尔伽美什
+65,104,Stasis Blade,凝滞之刃
+66,105,Terminus Est,终结之刃
+67,106,Runeblade,符文之刃
+68,107,Dragon Slayer,屠龙剑
+69,109,Megiddo,米吉多
+70,112,Caladbolg,卡拉德波加
+71,117,Silver Hawk,白银战斧
+72,119,Sparth Axe,斯帕斯战斧
+73,121,Sagaris,萨加里斯
+74,122,Labrys,双刃斧
+75,125,Parashu,帕拉舒
+76,127,Tornak,托纳克
+77,128,Stormchaser,逐风战斧
+78,129,Pangaea,盘古
+79,130,Sekhret,塞赫雷特
+80,131,Urdarbrunn,乌尔德之泉
+81,132,Varangian,瓦兰吉战斧
+82,139,Durga,杜尔迦
+83,140,Light Spear,轻矛
+84,142,Hasta,罗马长矛
+85,143,Baldur Lance,魔铁长枪
+86,144,Silver Prong,白银长枪
+87,145,Atgeir,维京长戟
+88,146,Glaive,长柄刀
+89,147,Winged Pike,翼矛
+90,148,Spetum,三叉矛
+91,149,Partisan,阔刃枪
+92,150,Halberd,战戟
+93,151,Damasc Lance,大马士革枪
+94,153,Finial,尖顶长枪
+95,155,Osric's Spear,奥斯里克之枪
+96,156,Brionac,布里欧纳克
+97,157,Orochi,大蛇
+98,158,Keldaran,凯尔达兰
+99,161,Narok,纳罗克
+100,163,Longinus,朗基努斯
+101,166,Gae Bolg,迦耶伯格
+102,167,Saskia,萨斯基亚
+103,168,Morningstar,晨星锤
+104,"169,380",Maul,重锤
+105,170,Flail,连枷
+106,171,Baldur Maul,魔铁重锤
+107,172,Silver Flail,白银连枷
+108,174,Martel de Fer,铁战锤
+109,175,Steelhead,钢头锤
+110,176,Zealot Hammer,狂热者战锤
+111,177,Pernach,羽状锤
+112,178,Grandhammer,巨战锤
+113,179,Damasc Maul,大马士革锤
+114,180,Coronal Mace,冠冕战锤
+115,181,Briareos,布里阿瑞俄斯
+116,182,Volendrung,沃伦德隆
+117,183,Redeemer,救赎者
+118,184,Stygian Pick,冥河战镐
+119,186,Gehenna,格赫纳
+120,187,Bai Ze,白泽
+121,190,Emberwake,余烬之醒
+122,193,Veritas,真理之锤
+123,194,Tanto,短刀
+124,195,Kodachi,小太刀
+125,198,Magesilver Blade,魔银刀
+126,200,Ninjato,忍者刀
+127,202,Moon Scythe,新月镰刀
+128,204,Manji Sai,卍字钗
+129,206,Hakuro Blade,白露刀
+130,207,The Goddess Bound,缚神之刃
+131,208,Matsukaze,松风
+132,209,Agni,阿耆尼
+133,210,Varunastra,伐楼拿之刃
+134,211,The Goddess Scorned,嗔神之刃
+135,212,Urvi,乌尔维
+136,213,Amaterasu,天照
+137,214,Ravana,罗波那
+138,215,The Goddess Unleashed,解放神刃
+139,216,Barapha,巴拉帕
+140,"217,890",Kamaitachi,镰鼬
+141,220,Masamune,正宗
+142,222,Uchigatana,打刀
+143,225,Silver Spiritblade,白银灵刀
+144,227,Shikomizue,仕込杖
+145,228,Dadao,大刀
+146,229,Changdao,长刀
+147,230,Nagamaki,长卷
+148,231,Zanbato,斩马刀
+149,233,Meteoric Blade,陨铁太刀
+150,234,Sui-Feng,碎蜂
+151,235,Ataraxia,宁静之刃
+152,236,Time and Tide,岁月如潮
+153,237,Mugenjin,无限刃
+154,238,Hotaru,萤
+155,239,Lotus Eater,食莲者
+156,240,Banryu,蛮龙
+157,241,Fulgora,富尔戈拉
+158,244,Samehada,鲛肌
+159,245,Angol Moa,安哥尔摩亚
+160,246,Kusanagi,草薙剑
+161,247,Muramasa,村正
+162,248,Short Staff,短杖
+163,249,Iron Staff,铁杖
+164,250,Baldur Rod,魔铁魔杖
+165,251,Silver Staff,白银法杖
+166,252,Elder Staff,长老法杖
+167,253,Archon Staff,执政官法杖
+168,255,Warlock Staff,术士法杖
+169,256,Damasc Rod,大马士革杖
+170,257,Crucible Staff,淬火法杖
+171,258,Amphisbaena,双头蛇杖
+172,259,Caduceus,商神杖
+173,260,Graven Ash,刻灰法杖
+174,261,Hraesvelg,赫拉斯瓦尔格
+175,262,Thyrsus,酒神杖
+176,263,Murakumo,丛云
+177,264,Jingu Bang,金箍棒
+178,265,Sharur,沙鲁尔
+179,266,Kalbia,卡尔比亚
+180,267,Lifegiver,赐命法杖
+181,268,Khatvanga,骷髅杖
+182,271,Lazarus,拉撒路
+183,272,Jormungand,耶梦加得
+184,274,Chain Whip,铁链鞭
+185,275,Scourge,苦刑鞭
+186,277,Rosebud,玫瑰鞭
+187,278,Avernalis,冥渊鞭
+188,280,Grimalkin,妖猫鞭
+189,281,Aegir,埃吉尔
+190,282,Rudra's Braid,鲁陀罗之辫
+191,286,Biblion Draconis,龙族魔典
+192,291,Biblion Anatomie,解剖魔典
+193,294,Tambourine,手鼓
+194,296,Seperewa,塞佩雷瓦琴
+195,298,Triton Horn,特里同号角
+196,301,Livela's Tanbur,利维拉弹布尔
+197,302,Bragi's Harp,布拉吉竖琴
+198,304,Wyvern Blowgun,飞龙吹箭
+199,306,Mora Blowgun,莫拉吹箭
+200,307,Nymph Blowgun,宁芙吹箭
+201,308,Kirin Blowgun,麒麟吹箭
+202,309,Djinn Blowgun,巨灵吹箭
+203,313,War Bow,战弓
+204,317,Silver Arch,白银长弓
+205,318,Recurve Bow,反曲弓
+206,319,Siege Bow,攻城弓
+207,321,Laminated Bow,复合弓
+208,323,Crucible Arch,淬火长弓
+209,324,Beira,贝拉
+210,325,Nimbus Bow,灵云弓
+211,326,Suzumebachi,雀蜂
+212,328,Cupid Bow,丘比特之弓
+213,329,Gandiva,甘狄拔
+214,330,Tundra Storm,冻原风暴
+215,331,Nagavanshi,那伽万希
+216,333,Miriam,米莉亚姆
+217,335,Shenyi's Gaze,神羿之瞳
+218,336,Icarus Bow,伊卡洛斯之弓
+219,337,Legion Span,军团长弓
+220,338,Ytiva,伊蒂瓦
+221,344,Boltcaster,劲弩
+222,345,Cranequin,绞盘弩
+223,346,Black Widow,黑寡妇
+224,347,Barong Knife,巴朗刀
+225,348,Batangas,巴坦加斯
+226,349,Ballista,弩炮
+227,351,Railgun,磁轨炮
+228,352,Lynskein,林斯凯恩
+229,353,Vaskania,瓦斯坎尼亚
+230,354,Shooting Star,流星弩
+231,355,Banshee's Keen,女妖哀嚎
+232,357,Arakaali,阿拉卡莉
+233,358,Kalina Ann,卡琳娜·安
+234,359,Icarus Bowgun,伊卡洛斯弩
+235,360,Zerda,泽达
+236,363,Marid,马里德
+237,365,Astra,阿斯特拉
+238,366,Bars,巴斯
+239,367,Kubur,库布尔
+240,368,Patilla,帕蒂拉
+241,369,Arquebus,火绳枪
+242,371,Belter,贝尔特枪
+243,372,Caliver,卡利弗枪
+244,374,Jezzail,杰扎伊尔枪
+245,375,Dragonet,龙息短枪
+246,376,Rifle,步枪
+247,378,Bane,灾厄
+248,379,Blindside,盲区突袭
+249,381,Smash,猛击
+250,387,Throw Item,投掷道具
+251,388,Shuriken,手里剑
+252,389,Throw Stone,投石
+253,390,Malediction,诅咒
+254,391,Lob Boulder,投掷巨石
+255,395,Longhorn,长角
+256,396,Hyperion,许珀里翁
+257,398,Kite Shield,鸢盾
+258,399,Targe,圆盾
+259,401,Heavy Scutum,重型方盾
+260,403,Shard Shield,碎片盾
+261,405,Silver Ward,白银盾
+262,407,Escutcheon,纹章盾
+263,409,Crucible Ward,淬火盾
+264,410,Mirror Aspis,镜面圆盾
+265,411,Power Fist,动力拳套
+266,412,Main Gauche,左手短剑
+267,414,Wyrmscale Guard,龙鳞护盾
+268,415,Flame and Void,烈焰与虚空
+269,416,Mana Totem,魔力图腾
+270,417,Adamantine Shield,精金盾
+271,418,Utmost Ward,极致之盾
+272,419,Adamantine Tower,精金塔盾
+273,420,Merkava Ram,梅卡瓦撞角
+274,421,Cameria's Fist,卡梅莉亚之拳
+275,422,Adamantine Sallet,精金轻盔
+276,426,Gorgon Shield,戈耳工之盾
+277,429,Wizard Hat,巫师帽
+278,430,Sallet,轻盔
+279,432,Enchanter Hat,附魔师帽
+280,433,Burgonet,勃艮第盔
+281,435,Scout Band,斥候头带
+282,436,Blind Guardian,盲眼守卫
+283,439,Legion Helm,军团头盔
+284,442,Archon Helm,执政官头盔
+285,444,Leather Vest,皮背心
+286,445,Mail Hauberk,锁子甲
+287,446,Wizard Robe,巫师长袍
+288,447,Gambeson,棉甲
+289,449,Warlock Robe,术士长袍
+290,450,Plated Vest,板甲背心
+291,451,Heavy Lorica,重型环甲
+292,454,Damasc Armor,大马士革甲
+293,455,Scout Vest,斥候轻甲
+294,456,Dynamo Plate,动力板甲
+295,457,Raider Vest,掠夺者轻甲
+296,458,Phantom Cloak,幻影斗篷
+297,460,Legion Armor,军团铠甲
+298,461,Tailwind Robes,顺风长袍
+299,462,Quicksand Robes,流沙长袍
+300,463,Stormrider Robes,暴风长袍
+301,464,Estuary Robes,渊流法袍
+302,465,Infernal Robes,炼狱法袍
+303,466,Blizzard Robes,暴雪法袍
+304,467,Radiant Robes,圣辉法袍
+305,468,Fuligin Robes,墨暗法袍
+306,469,Adamantine Vest,精金背心
+307,470,Tyrant Laminar,暴君层甲
+308,471,Adamantine Armor,精金铠甲
+309,472,Machina Harness,机巧胸甲
+310,473,Adamantine Boots,精金长靴
+311,474,Adamantine Helm,精金头盔
+312,475,Adamantine Greaves,精金护胫
+313,476,Sniper Ghillie,狙击吉利服
+314,477,Agnea,阿格妮亚
+315,478,Wyrmscale Vest,龙鳞背心
+316,479,Raven Corona,渡鸦冠冕
+317,"480,483,506,831,832,833,836,841,929,1296,1304,1349,1403,1413,1428,1447,1452,1458,1459,1460,1462,1464,1465,1467,1468,1469,1470,1474,1475,1477,1479,1483,1484,1485,1488,1489,1492,1493,1494,1495,1497,1498,1499,1500,1503,1504,1505,1507,1508,1509,1510,1513,1514,1515,1532,1543,1559,1560,1562,1564,1567,1573,1576,1579,1716,1722,1724,1761,1769,1832,1852,2180,2362",REMOVED,已移除
+318,481,Mirage Cloak,幻影斗篷
+319,482,Alexander,亚历山大
+320,490,Rune Gloves,符文手套
+321,493,Ritual Gloves,祭祀手套
+322,494,Vagrant Sleeves,浪客护袖
+323,496,Arcane Gloves,奥术手套
+324,497,Scale Armguards,鳞甲护臂
+325,498,Damasc Gauntlets,大马士革护手
+326,499,Scout Gloves,斥候手套
+327,500,Bracer Hook,钩爪护腕
+328,501,Snake Charmers,弄蛇护手
+329,503,Sage's Mitts,贤者手套
+330,505,Legion Guards,军团护手
+331,507,Thunderfists,雷霆拳套
+332,508,Hellforge Mitts,狱铸护手
+333,509,Luminant Guards,光辉护手
+334,510,Shaper's Touch,造物之触
+335,511,Sniper Gloves,狙击手套
+336,513,Mail Chausses,锁链护腿
+337,514,Padded Leggings,棉衬护腿
+338,515,Baldur Greaves,魔铁护胫
+339,516,Shagreen Boots,鲨皮长靴
+340,517,Scale Leggings,鳞甲护腿
+341,518,Damasc Greaves,大马士革护胫
+342,519,Scout Leggings,斥候护腿
+343,520,Armored Hakama,武装袴
+344,521,Wyrmscale Greaves,龙鳞护胫
+345,529,Worldtree Roots,世界树之根
+346,530,Tidal Waders,踏潮长靴
+347,531,Hoarfrost Trails,严霜行靴
+348,532,Shadow Tramplers,踏影战靴
+349,534,Sniper Medal,狙击勋章
+350,538,Mantis Earring,螳螂耳环
+351,540,Defender's Band,守护者指环
+352,541,Ring of Might,力量之戒
+353,542,Seal of Might,力量之印
+354,543,Ring of Vigor,活力之戒
+355,544,Seal of Vigor,活力之印
+356,545,Ring of Finesse,灵巧之戒
+357,546,Seal of Finesse,灵巧之印
+358,548,Seal of Alacrity,迅捷之印
+359,549,Mandrake Leash,曼德拉草绳
+360,550,Aurora Borealis,北极光
+361,552,Seal of Intellect,智力之印
+362,553,Ring of Wisdom,智慧之戒
+363,554,Seal of Wisdom,智慧之印
+364,555,Ring of Wards,结界之戒
+365,556,Seal of Wards,结界之印
+366,557,Ring of Fortune,幸运之戒
+367,558,Seal of Fortune,幸运之印
+368,559,Wolf's Earring,狼之耳环
+369,560,Cat's Earring,猫之耳环
+370,561,Owl's Earring,枭之耳环
+371,562,Godhand,神之手
+372,563,Mateus,马提乌斯
+373,564,Ars Goetia,戈提亚魔典
+374,565,Fafnir,法夫纳
+375,566,A'Tuin,阿图因
+376,567,Orm Embar,奥姆·恩巴尔
+377,568,Sekhem,塞赫姆
+378,569,Marlene,玛琳
+379,570,Valaraukar,瓦拉劳卡
+380,571,Wukong Blade,悟空之刃
+381,572,Cuchulainn,库丘林
+382,573,Cipher Shard,密文碎片
+383,575,Vritra,弗栗多
+384,581,Glacial Choker,冰川颈环
+385,582,Hallowed Choker,神圣颈环
+386,583,Cursed Choker,诅咒颈环
+387,584,Cloud Ring,云之戒
+388,585,Angel Ring,天使之戒
+389,587,Inferno Ring,炼狱之戒
+390,588,Kraken Ring,海怪之戒
+391,593,Assegai,阿塞盖枪
+392,595,Chakan,查坎
+393,596,Bloodwing,血翼
+394,598,Lancea,朗西亚矛
+395,600,Somai,索迈
+396,603,Ripper,撕裂者
+397,604,Valkenheim,瓦尔肯海姆
+398,605,Spiked Bola,尖刺流星索
+399,606,Meteor Bola,陨星流星索
+400,608,Flicker,闪影
+401,609,Void Ring,虚空之戒
+402,610,Zeromus,泽罗姆斯
+403,611,Shemhazai,谢姆哈扎
+404,612,Soul Reaver,噬魂者
+405,613,Hashmal,哈修马尔
+406,614,Belias,贝利亚斯
+407,615,Astral Cord,星界之索
+408,616,Dumas,杜马斯
+409,617,Zalera,扎莱拉
+410,618,Adrammelech,阿德拉梅莱克
+411,619,Ultima,阿尔蒂玛
+412,620,Leviathan,利维坦
+413,621,Elidibus,艾里迪布斯
+414,622,Famfrit,法姆弗里特
+415,623,Rofocale,罗福卡勒
+416,624,Cherubis,智天使
+417,625,Exodus,艾克斯迪司
+418,626,Solas,索拉斯
+419,669,Wind Blade,疾风刃
+420,672,Typhon,堤丰
+421,673,Air Raid,空袭
+422,674,Scathe,溃灭
+423,675,Scathe II,溃灭 II
+424,"676,1113",Grace,恩典
+425,677,Hover Draft,浮空气流
+426,678,Headwind,逆风
+427,679,Sky Burial,天葬
+428,680,Magma Orb,熔岩球
+429,681,Magma Orb II,熔岩球 II
+430,682,Magma Orb III,熔岩球 III
+431,683,Magma Orb IV,熔岩球 IV
+432,687,Local Quake,局部地震
+433,690,Graviton,重力子
+434,691,Phase Shift,相位转移
+435,692,Tremor,震颤
+436,693,Tremor II,震颤 II
+437,694,Bulwark,磐石壁垒
+438,695,Razorback,棘背术
+439,696,Lodestone,磁石
+440,698,Shocklance,雷枪
+441,699,Shocklance II,雷枪 II
+442,700,Shocklance III,雷枪 III
+443,701,Shocklance IV,雷枪 IV
+444,705,Steam Flash,蒸汽闪光
+445,706,Stormcrow,风暴鸦
+446,707,Stormcrow II,风暴鸦 II
+447,708,Arclite,电弧光
+448,"709,941",Storm Call,唤雷术
+449,710,Blitz,雷击
+450,711,Blitz II,雷击 II
+451,713,Overcharge,过载
+452,715,Rattle,震慑
+453,723,Pyroclasm,炽岩爆发
+454,726,Tidal Wave,巨浪
+455,727,Star Ocean,星之海洋
+456,728,Ripple,涟漪
+457,729,Ripple II,涟漪 II
+458,730,Haze,迷雾
+459,731,Purify,净化
+460,732,Corrosion,腐蚀
+461,741,Meta Morph,变形术
+462,745,Clear Skies,晴空
+463,746,Blaze,烈焰
+464,747,Blaze II,烈焰 II
+465,748,Enrage,激怒
+466,749,Soulspark,灵火
+467,750,Melta,熔融术
+468,752,Impale,穿刺
+469,753,Impale II,穿刺 II
+470,754,Impale III,穿刺 III
+471,755,Impale IV,穿刺 IV
+472,"759,1858",Flashbang,闪光弹
+473,763,Frozen Throne,冰封王座
+474,766,Solidify,凝固
+475,767,Winter Siege,寒冬围城
+476,768,Frostbite,冻伤
+477,769,Timestop,时间停止
+478,770,Sunspear,太阳枪
+479,771,Sunspear II,太阳枪 II
+480,772,Sunspear III,太阳枪 III
+481,773,Celestial Aria,天界咏叹调
+482,"777,1859",Tear Gas,催泪弹
+483,778,Wisp,光灵
+484,779,Wisp II,光灵 II
+485,780,Starion,星芒
+486,781,Starion II,星芒 II
+487,784,Halo,光环
+488,785,Halo II,光环 II
+489,786,Resolve,坚毅
+490,787,Haste,加速
+491,789,Mute,沉默
+492,790,Oblivion,遗忘
+493,795,Torana,托拉纳
+494,796,Snow Blind,雪盲
+495,799,Bravery,勇气
+496,803,Balefire,灾火
+497,805,Allheal,全体治愈
+498,806,Allheal II,全体治愈 II
+499,807,Storm's End,风暴终结
+500,808,Auraheal,灵气治愈
+501,809,Spirit Bomb,灵力弹
+502,810,Painside,苦痛波
+503,811,Painside II,苦痛波 II
+504,812,Painside III,苦痛波 III
+505,813,Painside IV,苦痛波 IV
+506,814,Dark Star,暗星
+507,815,Dark Star II,暗星 II
+508,816,Dark Star III,暗星 III
+509,"817,1860",Mustard Bomb,芥子毒弹
+510,818,Cerberos,地狱犬
+511,819,Cerberos II,地狱犬 II
+512,820,Hades,哈迪斯
+513,821,Hades II,哈迪斯 II
+514,825,Shadowfax,影疾
+515,826,Shadowfax II,影疾 II
+516,"827,938",Charge,充能
+517,828,Accelerator,加速器
+518,829,Lancet,龙剑
+519,830,Nightmare,梦魇
+520,834,Decay,腐朽
+521,837,Infesta,寄生疫
+522,839,Wormhole,虫洞
+523,843,Vortex Cut,旋风斩
+524,844,Terra,大地
+525,845,Terra Break,大地崩裂
+526,846,Arc,电弧
+527,847,Arc Smash,电弧粉碎
+528,848,Acid,酸液
+529,849,Acid Bite,酸蚀咬
+530,850,Flare,耀斑
+531,851,Flare Spiral,耀斑螺旋
+532,852,Rime,寒霜
+533,853,Rime Hew,寒霜斩
+534,854,Aura,灵气
+535,855,Aura Blast,灵气爆
+536,856,Demon,恶魔
+537,857,Demon Rage,恶魔之怒
+538,858,Emmeth,艾梅特
+539,859,Agony,剧痛
+540,"862,1625",Arbiter,仲裁者
+541,863,Soul Harvest,灵魂收割
+542,865,Protection,防护
+543,866,Spellguard,魔防结界
+544,867,Discipline,戒律
+545,868,Blasphemy,亵渎
+546,869,Warcraft,战技
+547,870,Thaumaturgy,奇术
+548,872,Martyrdom,殉道
+549,873,Miasma,瘴气
+550,874,Living Dead,活死人
+551,877,Frenzy,狂乱
+552,878,Rebuild,重建
+553,882,Torment,折磨
+554,891,Kamaitachi II,镰鼬 II
+555,892,Ogumo,大蜘蛛
+556,893,Kamaitachi III,镰鼬 III
+557,894,Ogumo II,大蜘蛛 II
+558,895,Ogumo III,大蜘蛛 III
+559,896,Barren Soul,荒芜之魂
+560,897,Core Collapse,核心坍缩
+561,898,Acid Cloud,酸云
+562,"899,1415",Grim Dawn,恐怖黎明
+563,901,Galaxy Stop,银河静止
+564,903,Deadlock,死锁
+565,904,Escalade,强攻
+566,909,Removed,已移除
+567,911,Pixie Dance,妖精之舞
+568,913,Liberty Dance,自由之舞
+569,914,Tremor Dance,震颤之舞
+570,915,Lingering Dance,萦绕之舞
+571,916,Macabre Dance,骷髅之舞
+572,918,Black Swan,黑天鹅
+573,919,White Witch,白魔女
+574,920,Dragon's Child,龙之子
+575,921,Silent Goddess,沉默女神
+576,922,Circle of Life,生命之环
+577,923,Secret of Mana,魔力之秘
+578,924,Blaze of Glory,荣耀之焰
+579,927,Ahriman,阿里曼
+580,928,Refund,返还
+581,930,Heal +,治愈 +
+582,931,Shoot,射击
+583,"932,1410",Windshot,疾风射击
+584,933,Burial,埋葬
+585,934,Heal ++,治愈 ++
+586,"935,1409",Bullseye,正中靶心
+587,936,Remedy,疗伤
+588,939,Charge +,充能 +
+589,940,Vitalize,活化
+590,942,Bind Air,风之束缚
+591,943,Bind Earth,土之束缚
+592,944,Bind Storm,雷之束缚
+593,945,Bind Water,水之束缚
+594,946,Bind Flame,火之束缚
+595,947,Bind Frost,冰之束缚
+596,948,Bind Light,光之束缚
+597,949,Bind Shadow,暗之束缚
+598,"950,1404",Rally,集结
+599,951,Her Blessing,她的祝福
+600,952,Draw Out,拔刀术
+601,954,Nullify Slow,解除减速
+602,955,Wake Body,唤醒躯体
+603,958,Innerve Body,振奋躯体
+604,"963,1763,2611",Meat Shield,肉盾
+605,967,Lifeline,生命线
+606,968,Full Lifeline,完全生命线
+607,"975,1482",Leyline,魔脉
+608,976,Leech,吸血
+609,"979,2432",Precision,精准
+610,980,Silverado,银光射击
+611,982,Flank,侧击
+612,"984,1743",Encase,禁锢
+613,"985,2440",Ward,结界守护
+614,"986,2641",Feint,佯攻
+615,"991,2425",Feeblemind,失智术
+616,993,Rupture,撕裂
+617,"994,1045",Blind,致盲
+618,"997,1002",Daze,眩晕
+619,1003,Suffocate,窒息
+620,1004,Chlorine,毒氯雾
+621,"1005,1522",Alchaka,阿尔查卡
+622,1006,Levin Array,雷电阵
+623,"1007,1594",Fumerolle,灼热喷汽
+624,"1008,1487",Feral Remedy,野性治愈
+625,"1009,1416",Shellbust,破甲击
+626,1010,Ossuary Gate,骸骨之门
+627,1016,Uplift,振作
+628,1017,Fly,飞行
+629,"1018,2413",Warp,瞬移
+630,1019,Emblaze,燃火
+631,1020,Amphibia,水陆两栖
+632,1047,Boltstrike,雷霆击
+633,1049,Stormrider,驭风者
+634,1050,Smite,惩戒
+635,1051,Purgatory,炼狱
+636,1052,Blazing Grasp,烈焰之握
+637,1053,Omnistrike,全能斩
+638,1055,Vendetta,复仇
+639,1056,Conduit,魔导
+640,1057,Heartbreaker,碎心击
+641,1058,Mesmerize,迷魂
+642,1059,Twin Fangs,双牙斩
+643,1060,Overload,超载
+644,1062,Rushing Gale,疾风突袭
+645,1063,Bad Blood,血仇
+646,1064,Sakura Demon,樱鬼斩
+647,1068,Thunderbeast,雷兽
+648,1069,Kuiper Belt,柯伊伯带
+649,1072,Driving Cut,推进斩
+650,1074,Bear Claw,熊爪击
+651,1083,Wind Scythe,风镰
+652,1085,Charybdis,卡律布狄斯
+653,1087,Tyrant's Fist,暴君之拳
+654,1089,Dying Sun,垂暮烈日
+655,1090,Mjollnir,雷神之锤
+656,1092,Demise,终焉
+657,1094,Soulstrike,灵魂冲击
+658,1095,Discord,不谐之音
+659,"1096,1412",Fusrodah,龙吼
+660,1097,Nightblade,夜刃
+661,1098,Ikazuchi,雷鸣
+662,1099,Swallowtail,燕尾斩
+663,1102,Mist Finer,雾刃斩
+664,1103,Iainuki,居合拔刀
+665,1104,Phantom,幻影
+666,1107,Crystallize,结晶化
+667,1108,Arhythmia,乱律
+668,1109,Gate of Truth,真理之门
+669,1110,Jihad,圣战
+670,1112,Might,巨力
+671,"1114,1414",Blood Magic,血魔法
+672,1115,Wisdom,智慧
+673,1116,Vigor,活力
+674,1117,Tidal Bore,怒潮涌
+675,1118,Constrictor,绞杀
+676,1119,Flagellation,鞭笞
+677,1122,Annihilate,歼灭
+678,1123,Obliterate,抹杀
+679,1124,Liquidate,清算
+680,1127,Sultry Performance,魅惑演出
+681,1128,Desperate Aria,绝望咏叹
+682,1129,Love Chemistry,爱之化学
+683,1130,Final Fortissimo,终末强音
+684,1132,Frostmourne,霜之哀伤
+685,1133,Scorpio Sting,天蝎毒刺
+686,1134,Heaven to Hell,天堂地狱
+687,1135,Implosion,内爆
+688,1137,Dead Anchor,死锚
+689,1138,Morpheus,梦神
+690,1140,Absolute Zero,绝对零度
+691,1143,Rivet,铆钉击
+692,1144,Quillrain,羽箭雨
+693,1147,Fata Morgana,海市蜃楼
+694,1148,Gimlet,螺旋刺
+695,1149,Blunderbuss,喇叭铳
+696,1152,Witch Hunt,猎巫
+697,1154,Creeping Doom,蔓延厄运
+698,1155,Riot Buster,镇暴击
+699,1156,Fatal Fury,致命狂怒
+700,1159,Atropos,阿特罗波斯
+701,"1164,1584",Gambit,孤注一掷
+702,"1168,1588",Momentum,蓄势
+703,"1170,1590",Storm Brand,风暴烙印
+704,1174,Dracul,德古拉
+705,"1182,1602",Lockdown,封锁
+706,"1203,1623",Mindblast,心灵冲击
+707,"1204,1624",Rolling Stone,滚石
+708,"1208,1628",Fell Seal,邪印
+709,"1211,1631",Blade Focus,剑意集中
+710,"1214,1634",Wild Hunt,狂猎
+711,"1215,1635,2603",Extend,延伸
+712,"1216,1636",Fervor,狂热
+713,"1224,1644",Devour,吞噬
+714,"1228,1648",Righteous Fire,正义之火
+715,"1231,1651",Fated Circle,命运之环
+716,"1232,1652",Covenant,圣约
+717,"1233,1653",Palladium,守护神盾
+718,"1237,1657",Healing Strike,治愈之击
+719,"1239,1659",Torinoko,烟雾弹
+720,"1240,1660",Last Rites,临终圣礼
+721,"1241,1661",Tabula Rasa,归零之境
+722,"1243,1663",Armata Strigoi,血族军团
+723,"1246,1666",Limelight,聚光灯
+724,"1248,1668,2598",Double Strike,二连击
+725,"1250,1670",Superstar,超级巨星
+726,"1254,1674",Disembowel,破腹斩
+727,"1255,1675",Liftoff,升空
+728,"1256,1676",Dragonfly,蜻蜓斩
+729,"1260,1680",Shadow Walk,暗影步
+730,"1261,1681",Bloody Mary,血腥玛丽
+731,"1266,1686",Vanguard,先锋
+732,"1270,1690",Consecrate,祝圣
+733,"1271,1691",Beckon,召唤
+734,"1272,1692",Last Resort,最后手段
+735,"1273,1693",Turn Undead,驱散亡灵
+736,"1275,1695",Time of Need,危急时刻
+737,"1278,1698",Conviction,信念
+738,"1280,1700",Blood Brothers,血盟兄弟
+739,"1282,1702",Beastheart,兽心
+740,"1283,1703",Dragonheart,龙心
+741,"1287,1707",Entomb,埋葬
+742,1288,n UNDEAD.,亡灵。
+743,"1292,1712",Hydro Press,水压冲击
+744,"1293,1713",Piledriver,打桩机
+745,"1294,1714",Hurricane,飓风
+746,"1299,1719",Cross Chop,十字劈
+747,"1301,1721",Tainted Kiss,污秽之吻
+748,"1303,1723",Bad Breath,臭气吐息
+749,"1306,1726",Storm Front,暴风前线
+750,"1307,1727",Vile Breath,剧毒吐息
+751,"1308,1728",Baleful Mist,灾厄之雾
+752,"1311,1731",Fault Line,断层线
+753,"1313,1733",Infernal Kiss,地狱之吻
+754,"1315,1735",Sacred Breath,神圣吐息
+755,"1316,1736",Holy War,圣战
+756,"1319,1739",Delirium Haze,迷乱之雾
+757,"1321,1741",Radiant Gale,光辉疾风
+758,"1322,1742",Talon Dive,利爪俯冲
+759,"1323,1502",Holy Spirit,圣灵
+760,"1328,1748",Crimson Note,猩红音符
+761,"1329,1749",Bloodbath,血浴
+762,"1331,1751",Vampiric Kiss,吸血之吻
+763,"1334,1754",Total Whiteout,极寒白茫
+764,"1337,1757",Stone Circle,巨石阵
+765,"1340,1760",Cloud Kill,死云术
+766,"1343,1490",Jolly Roger,海盗旗
+767,"1344,1764",Forsaken Kiss,弃绝之吻
+768,"1345,1765",Lariat,套索猛击
+769,"1347,1767",Evil Dead,恶灵亡者
+770,1378,Sidearms,副武器
+771,1405,Distill Life,生命提炼
+772,1406,Distill Mind,精神提炼
+773,1407,Distill Power,力量提炼
+774,1411,Distill Remedy,灵药提炼
+775,1429,Art of War,兵法
+776,1430,RMVD,已移除
+777,1434,Instill Storm,雷电付与
+778,1436,Instill Flame,火焰付与
+779,1437,Instill Frost,冰霜付与
+780,1448,Counterhit I,反击 I
+781,1449,Counterhit II,反击 II
+782,1450,Counterhit III,反击 III
+783,1453,Bash I,猛击 I
+784,1454,Bash II,猛击 II
+785,1455,Bash III,猛击 III
+786,1457,Power Core,动力核心
+787,1463,Hard Core,坚硬核心
+788,1472,Trailblazer,开拓者
+789,1473,Void Core,虚空核心
+790,1478,Anima Core,魂灵核心
+791,1491,foes.,敌人。
+792,1517,Clarity I,明晰 I
+793,1518,Clarity II,明晰 II
+794,1519,Clarity III,明晰 III
+795,1520,Clarity IV,明晰 IV
+796,1523,Efficacy I,增效 I
+797,1524,Efficacy II,增效 II
+798,1525,Efficacy III,增效 III
+799,1527,Stone Ward,石化耐性
+800,1528,Stun Ward,麻痹耐性
+801,1529,Sleep Ward,睡眠耐性
+802,1530,Charm Ward,魅惑耐性
+803,1531,Fool Ward,愚钝耐性
+804,1533,Silence Ward,沉默耐性
+805,1534,Slow Ward,减速耐性
+806,1535,Stop Ward,停止耐性
+807,1536,Lead Ward,铅化耐性
+808,1537,Fear Ward,恐惧耐性
+809,1538,Venom Ward,剧毒耐性
+810,1539,Curse Ward,诅咒耐性
+811,1540,Full Ward,全异常耐性
+812,1542,Swiftfoot,疾步
+813,1546,Wade,涉水
+814,1547,Heron,鹭步
+815,1553,Dual Wield,双持
+816,1554,Perception,洞察
+817,1568,Opportunist,投机者
+818,1574,Reflect Damage,伤害反射
+819,1577,Reflect Magic,魔法反射
+820,1580,Absorb MP,吸收MP
+821,1783,Gold Nugget,金块
+822,1784,Meteorite,陨石
+823,1785,Diamond Dust,钻石星尘
+824,1787,Ceremonial Mail,礼仪链甲
+825,1788,Ceremonial Axe,礼仪战斧
+826,1789,Eau de Cologne,古龙水
+827,1791,Eye of the Tiger,虎眼石
+828,1792,Ancient Artifact,古代遗物
+829,1793,Necronomicon,死灵之书
+830,1795,Ginseng,人参
+831,1796,War Bonds,战争债券
+832,1797,Golden Snitch,金色飞贼
+833,1798,Panacea,万能药
+834,1800,Jade Carving,玉雕
+835,1801,Focus Crystal,聚能水晶
+836,1802,Aphrodisiac,迷情药
+837,1803,Dragon Scroll,龙之卷轴
+838,1804,Arbiter Arcana,仲裁秘典
+839,1805,Death March,死亡行军
+840,1806,Emmeth Arcana,真理秘典
+841,1807,Stratovarius,斯特拉迪瓦里
+842,1808,Miasma Arcana,瘴气秘典
+843,1809,Domination Scroll,支配卷轴
+844,1810,Stardust Infusion,星尘浸剂
+845,1811,Ammonia Salts,嗅盐
+846,1813,Zolia Essence,佐利亚精华
+847,1819,Ambrosia,仙酒
+848,1823,Lifeline Gem,生命线宝石
+849,1824,Salvation Gem,救赎宝石
+850,1840,Swain,斯温
+851,1841,Amber Shard,琥珀碎片
+852,1842,Signet Ring,印戒
+853,1843,Saltflake,盐片
+854,1844,Saint's Fingerbone,圣人指骨
+855,1861,Purple Heart,紫心勋章
+856,1862,Tempest's Mark,暴风之证
+857,1863,Fiend's Mark,魔神之证
+858,1864,Stalker's Mark,潜行者之证
+859,1865,Pit Viper,蝰蛇
+860,1881,Angel's Feather,天使之羽
+861,1905,Exile's Mark,流亡者之证
+862,1906,Merc's Mark,佣兵之证
+863,1907,Druid's Mark,德鲁伊之证
+864,1908,Artificer's Mark,工匠之证
+865,1909,Arcian,阿尔西安
+866,1910,Black Yarn,黑纱线
+867,1918,Dodo Feather,渡渡鸟羽
+868,1919,Primal Gale,原初疾风
+869,1920,Primal Stone,原初巨岩
+870,1921,Primal Spark,原初雷光
+871,1922,Primal Flood,原初洪流
+872,1923,Primal Flame,原初烈焰
+873,1924,Primal Ice,原初寒冰
+874,1925,Primal Dawn,原初黎明
+875,1926,Primal Dusk,原初黄昏
+876,1933,Deadshot Arcana,死射秘典
+877,1934,Deadshot II Arcana,死射 II 秘典
+878,1935,Deadshot III Arcana,死射 III 秘典
+879,1936,Deadshot IV Arcana,死射 IV 秘典
+880,1937,Tornado Arcana,龙卷秘典
+881,1938,Tornado II Arcana,龙卷 II 秘典
+882,1939,Tornado III Arcana,龙卷 III 秘典
+883,1940,Botany Primer,植物学入门
+884,1941,Sylphide Arcana,风精秘典
+885,1942,Sylphide II Arcana,风精 II 秘典
+886,1943,Typhon Arcana,台风秘典
+887,1944,Air Raid Arcana,空袭秘典
+888,1945,Scathe Arcana,创伤秘典
+889,1946,Scathe II Arcana,创伤 II 秘典
+890,1947,Grace Arcana,恩典秘典
+891,1948,Hover Draft Arcana,浮空气流秘典
+892,1949,Headwind Arcana,逆风秘典
+893,1950,Sky Burial Arcana,天葬秘典
+894,1951,Magma Orb Arcana,熔岩球秘典
+895,1952,Magma Orb II Arcana,熔岩球 II 秘典
+896,1953,Magma Orb III Arcana,熔岩球 III 秘典
+897,1954,Magma Orb IV Arcana,熔岩球 IV 秘典
+898,1955,Cragfall Arcana,落岩秘典
+899,1956,Cragfall II Arcana,落岩 II 秘典
+900,1957,Cragfall III Arcana,落岩 III 秘典
+901,1958,Geology Primer,地质学入门
+902,1959,Gnome Arcana,地精咒文书
+903,1960,Gnome II Arcana,地精咒文书 II
+904,1961,Graviton Arcana,引力波咒文书
+905,1962,Phase Shift Arcana,相位转移咒文书
+906,1963,Tremor Arcana,地动咒文书
+907,1964,Tremor II Arcana,地动咒文书 II
+908,1965,Bulwark Arcana,壁垒咒文书
+909,1966,Razorback Arcana,锐棘甲咒文书
+910,1967,Lodestone Arcana,磁石咒文书
+911,1968,Petrifog Arcana,石化雾咒文书
+912,1969,Shocklance Arcana,雷枪咒文书
+913,1970,Shocklance II Arcana,雷枪咒文书 II
+914,1971,Shocklance III Arcana,雷枪咒文书 III
+915,1972,Shocklance IV Arcana,雷枪咒文书 IV
+916,1973,Thunderflare Arcana,雷闪咒文书
+917,1974,Thunderflare II Arcana,雷闪咒文书 II
+918,1975,Thunderflare III Arcana,雷闪咒文书 III
+919,1976,Hydrology Primer,水文学入门
+920,1977,Stormcrow Arcana,雷鸦咒文书
+921,1978,Stormcrow II Arcana,雷鸦咒文书 II
+922,1979,Arclite Arcana,电弧光咒文书
+923,1980,Storm Call Arcana,召雷术咒文书
+924,1981,Blitz Arcana,迅雷咒文书
+925,1982,Blitz II Arcana,迅雷咒文书 II
+926,1983,Galvanize Arcana,电激咒文书
+927,1984,Overcharge Arcana,过载咒文书
+928,1985,Stunbomb Arcana,震雷弹咒文书
+929,1986,Rattle Arcana,震颤咒文书
+930,1987,Aquablast Arcana,水爆咒文书
+931,1988,Aquablast II Arcana,水爆咒文书 II
+932,1989,Aquablast III Arcana,水爆咒文书 III
+933,1990,Aquablast IV Arcana,水爆咒文书 IV
+934,1991,Acid Rain Arcana,酸雨咒文书
+935,1992,Acid Rain II Arcana,酸雨咒文书 II
+936,1993,Acid Rain III Arcana,酸雨咒文书 III
+937,1994,Volcanology Primer,火山学入门
+938,1995,Undine Arcana,水灵咒文书
+939,1996,Undine II Arcana,水灵咒文书 II
+940,1997,Tidal Wave Arcana,海啸咒文书
+941,1998,Star Ocean Arcana,星海咒文书
+942,1999,Ripple Arcana,涟漪咒文书
+943,2000,Ripple II Arcana,涟漪咒文书 II
+944,2001,Haze Arcana,迷雾咒文书
+945,2002,Purify Arcana,净化咒文书
+946,2003,Corrosion Arcana,腐蚀咒文书
+947,2004,Sludgebind Arcana,泥沼束缚咒文书
+948,2005,Sparksphere Arcana,火球咒文书
+949,2006,Sparksphere II Arcana,火球咒文书 II
+950,2007,Sparksphere III Arcana,火球咒文书 III
+951,2008,Sparksphere IV Arcana,火球咒文书 IV
+952,2009,Firestorm Arcana,烈焰风暴咒文书
+953,2010,Firestorm II Arcana,烈焰风暴咒文书 II
+954,2011,Firestorm III Arcana,烈焰风暴咒文书 III
+955,2012,Morphology Primer,形态学入门
+956,2013,Salamander Arcana,火精咒文书
+957,2014,Salamander II Arcana,火精咒文书 II
+958,2015,Supernova Arcana,超新星咒文书
+959,2016,Clear Skies Arcana,晴空咒文书
+960,2017,Blaze Arcana,炽焰咒文书
+961,2018,Blaze II Arcana,炽焰咒文书 II
+962,2019,Enrage Arcana,激怒咒文书
+963,2020,Soulspark Arcana,灵火咒文书
+964,2021,Melta Arcana,熔毁咒文书
+965,2022,Brimstone Arcana,硫磺火咒文书
+966,2023,Impale Arcana,冰锥咒文书
+967,2024,Impale II Arcana,冰锥咒文书 II
+968,2025,Impale III Arcana,冰锥咒文书 III
+969,2026,Impale IV Arcana,冰锥咒文书 IV
+970,2027,Avalanche Arcana,雪崩咒文书
+971,2028,Avalanche II Arcana,雪崩咒文书 II
+972,2029,Avalanche III Arcana,雪崩咒文书 III
+973,2030,Flashbang Manual,闪光弹手册
+974,2031,Wendigo Arcana,冰灵咒文书
+975,2032,Wendigo II Arcana,冰灵咒文书 II
+976,2033,Ice Requiem Arcana,冰霜安魂咒文书
+977,2034,Frozen Throne Arcana,冰封王座咒文书
+978,2035,Iceover Arcana,结冰咒文书
+979,2036,Iceover II Arcana,结冰咒文书 II
+980,2037,Solidify Arcana,凝固化咒文书
+981,2038,Winter Siege Arcana,寒冬围城咒文书
+982,2039,Frostbite Arcana,冻伤咒文书
+983,2040,Timestop Arcana,时间停止咒文书
+984,2041,Sunspear Arcana,日炎枪咒文书
+985,2042,Sunspear II Arcana,日炎枪咒文书 II
+986,2043,Sunspear III Arcana,日炎枪咒文书 III
+987,2044,Celestial Aria Score,天界咏叹乐谱
+988,2045,Judgement Arcana,天裁咒文书
+989,2046,Judgement II Arcana,天裁咒文书 II
+990,2047,Judgement III Arcana,天裁咒文书 III
+991,2048,Tear Gas Manual,催泪弹手册
+992,2049,Wisp Arcana,光精咒文书
+993,2050,Wisp II Arcana,光精咒文书 II
+994,2051,Starion Arcana,星辉咒文书
+995,2052,Starion II Arcana,星辉咒文书 II
+996,2053,Exorcism Arcana,除灵咒文书
+997,2054,Exorcism II Arcana,除灵咒文书 II
+998,2055,Halo Arcana,光环咒文书
+999,2056,Halo II Arcana,光环咒文书 II
+1000,2057,Resolve Arcana,坚定咒文书
+1001,2058,Haste Arcana,加速咒文书
+1002,2059,Dispel Arcana,驱散咒文书
+1003,2060,Mute Arcana,沉默咒文书
+1004,2061,Oblivion Arcana,忘却咒文书
+1005,2062,Awaken Arcana,觉醒咒文书
+1006,2063,Cleanse Arcana,洁净咒文书
+1007,2064,Innervate Arcana,激活咒文书
+1008,2065,Liberate Arcana,解放咒文书
+1009,2066,Torana Arcana,托拉纳咒文书
+1010,2067,Glaciology Primer,冰川学入门
+1011,2068,Unburden Arcana,减负咒文书
+1012,2069,Hearten Arcana,鼓舞咒文书
+1013,2070,Bravery Arcana,勇气咒文书
+1014,2071,Ease Arcana,舒缓咒文书
+1015,2072,Heal Arcana,回复咒文书
+1016,2073,Heal II Arcana,回复咒文书 II
+1017,2074,Balefire Arcana,邪火咒文书
+1018,2075,Requiem Score,安魂曲乐谱
+1019,2076,Allheal Arcana,群体回复咒文书
+1020,2077,Allheal II Arcana,群体回复咒文书 II
+1021,2078,Storm's End Arcana,止岚咒文书
+1022,2079,Auraheal Arcana,灵气回复咒文书
+1023,2080,Spirit Bomb Arcana,元气弹咒文书
+1024,2081,Painside Arcana,苦痛咒文书
+1025,2082,Painside II Arcana,苦痛咒文书 II
+1026,2083,Painside III Arcana,苦痛咒文书 III
+1027,2084,Painside IV Arcana,苦痛咒文书 IV
+1028,2085,Dark Star Arcana,暗星咒文书
+1029,2086,Dark Star II Arcana,暗星咒文书 II
+1030,2087,Dark Star III Arcana,暗星咒文书 III
+1031,2088,Mustard Bomb Manual,芥子气弹手册
+1032,2089,Cerberos Arcana,暗精咒文书
+1033,2090,Cerberos II Arcana,暗精咒文书 II
+1034,2091,Hades Arcana,冥王咒文书
+1035,2092,Hades II Arcana,冥王咒文书 II
+1036,2093,Drain Heart Arcana,生命汲取咒文书
+1037,2094,Drain Mind Arcana,魔力汲取咒文书
+1038,2095,Drain Power Arcana,力量汲取咒文书
+1039,2096,Shadowfax Arcana,暗影步咒文书
+1040,2097,Shadowfax II Arcana,暗影步咒文书 II
+1041,2098,Charge Arcana,充能咒文书
+1042,2099,Accelerator Arcana,加速器咒文书
+1043,2100,Lancet Arcana,柳叶刀咒文书
+1044,2101,Nightmare Arcana,噩梦咒文书
+1045,2102,Palsy Skein Arcana,麻痹丝咒文书
+1046,"2103,2105",Decay Arcana,腐朽咒文书
+1047,2104,Decay II Arcana,腐朽咒文书 II
+1048,2106,Charm Arcana,魅惑咒文书
+1049,2107,Stasis Arcana,停滞咒文书
+1050,2108,Infesta Arcana,侵蚀咒文书
+1051,"2109,2112",Abyss Arcana,深渊咒文书
+1052,2110,Wormhole Arcana,虫洞咒文书
+1053,2111,Deadscream Arcana,死嚎咒文书
+1054,2113,Vortex Arcana,漩涡咒文书
+1055,2114,Vortex Cut Arcana,漩涡斩咒文书
+1056,2115,Terra Arcana,大地咒文书
+1057,2116,Terra Break Arcana,裂地咒文书
+1058,2117,Arc Arcana,电弧咒文书
+1059,2118,Arc Smash Arcana,电弧击咒文书
+1060,2119,Acid Arcana,强酸咒文书
+1061,2120,Acid Bite Arcana,酸蚀咬咒文书
+1062,2121,Flare Arcana,核爆咒文书
+1063,2122,Flare Spiral Arcana,炎旋咒文书
+1064,2123,Rime Arcana,白霜咒文书
+1065,2124,Rime Hew Arcana,霜斩咒文书
+1066,2125,Aura Arcana,灵气咒文书
+1067,2126,Aura Blast Arcana,灵气爆咒文书
+1068,2127,Demon Arcana,恶魔咒文书
+1069,2128,Demon Rage Arcana,恶魔之怒咒文书
+1070,2130,Agony Arcana,极痛咒文书
+1071,2131,Springboard Arcana,跳板咒文书
+1072,2132,Teleport Arcana,传送咒文书
+1073,2134,Soul Harvest Arcana,灵魂收割咒文书
+1074,2135,Renewal Arcana,再生咒文书
+1075,2136,Protection Arcana,守护咒文书
+1076,2137,Spellguard Arcana,魔盾咒文书
+1077,2138,Discipline Arcana,戒律咒文书
+1078,2139,Blasphemy Arcana,亵渎咒文书
+1079,2140,Warcraft Arcana,战技咒文书
+1080,2141,Thaumaturgy Arcana,奇术咒文书
+1081,2142,Holy Shield Arcana,圣盾咒文书
+1082,2143,Martyrdom Arcana,殉道咒文书
+1083,2145,Living Dead Arcana,活死人咒文书
+1084,2146,Banish Arcana,放逐咒文书
+1085,2147,Curse Arcana,诅咒咒文书
+1086,2148,Frenzy Arcana,狂乱咒文书
+1087,2149,Rebuild Arcana,重构咒文书
+1088,2150,Tainted Love Arcana,污秽之爱咒文书
+1089,2153,Torment Arcana,折磨咒文书
+1090,2154,Life Force Arcana,生命力咒文书
+1091,2155,Putrify Arcana,腐化咒文书
+1092,2156,Putrify II Arcana,腐化咒文书 II
+1093,2157,Brainrot Arcana,蚀脑咒文书
+1094,2159,Black Plume Arcana,黑羽咒文书
+1095,2160,Styx Shift Arcana,冥河转移咒文书
+1096,2161,Arach Wisp Scroll,蛛灵卷轴
+1097,2162,Arach Spirit Scroll,蛛魂卷轴
+1098,2163,Arach Lord Scroll,蛛王卷轴
+1099,2164,Scythe Wisp Scroll,镰灵卷轴
+1100,2165,Scythe Spirit Scroll,镰魂卷轴
+1101,2166,Scythe Lord Scroll,镰王卷轴
+1102,2167,Barren Soul Arcana,枯魂咒文书
+1103,2168,Core Collapse Arcana,核心崩塌咒文书
+1104,2169,Acid Cloud Arcana,酸云咒文书
+1105,2170,Grim Dawn Arcana,恐怖黎明咒文书
+1106,2171,Discharge Scroll,释魔卷轴
+1107,2172,Galaxy Stop Arcana,星系停止咒文书
+1108,2173,Shadow Scroll,影之卷轴
+1109,2175,Monkey Scroll,猿之卷轴
+1110,2176,Strider Scroll,踏水卷轴
+1111,2177,Bodyswap Scroll,替身卷轴
+1112,2178,Garrotte Scroll,绞索卷轴
+1113,2179,Paralysis Scroll,麻痹卷轴
+1114,2182,Treatise on Grace,优雅秘帖
+1115,2185,Treatise on Stability,稳固秘帖
+1116,2189,Somber Score,幽暗乐谱
+1117,2191,Kaiser Score,帝王乐谱
+1118,2192,Divine Score,神圣乐谱
+1119,2193,Blooming Score,繁花乐谱
+1120,2194,Arcane Score,奥术乐谱
+1121,2195,Elated Score,欢欣乐谱
+1122,2201,Monk's Mark,武僧证
+1123,2202,Spellblade's Mark,魔法剑士证
+1124,2209,Rogue's Mark,盗贼证
+1125,2212,Hexer's Mark,咒术师证
+1126,2213,Necromancer's Mark,死灵法师证
+1127,2214,Hoplite's Mark,重装步兵证
+1128,2215,Destroyer's Mark,破坏士证
+1129,2225,Lightwyrm's Mark,光龙证
+1130,2226,Darkwyrm's Mark,暗龙证
+1131,2227,Godhand's Mark,神手证
+1132,2228,Imp's Mark,小魔证
+1133,2229,Homunculus's Mark,人造人证
+1134,2230,Dovahkiin's Mark,龙裔证
+1135,2233,Sybil's Mark,女祭司证
+1136,2238,Windrider's Mark,驭风者证
+1137,2239,Champion's Mark,勇者证
+1138,2240,Shaman's Mark,萨满证
+1139,2246,Angostria,安戈斯特里亚
+1140,2247,Wild Card,万能牌
+1141,2248,Abaniko,阿巴尼科
+1142,2249,Alterite,幻变矿
+1143,2250,Onyx Web,玛瑙织网
+1144,2251,Hell Fruit,地狱果酒
+1145,2252,Monkey Paw,猴爪
+1146,2253,Pendulum,灵摆
+1147,2254,Refined Ore,精炼矿石
+1148,2260,Purified Ore,提纯矿石
+1149,2331,Melee Combat I,近战武器炼成书 I
+1150,2332,Melee Combat II,近战武器炼成书 II
+1151,2346,The Exotics,异域武器炼成书
+1152,2347,Magica Enchiridion,魔具炼成古文书
+1153,2350,Musical Instruments,乐器加工术书
+1154,2351,Instrument Enchiridion,乐器炼成古文书
+1155,2352,Ranged Combat I,远程武器炼成书 I
+1156,2353,Ranged Combat II,远程武器炼成书 II
+1157,2354,Ways of the Wild,荒野技艺秘传书
+1158,2361,Thrown Weapons,投掷武器炼成书
+1159,2372,Jewelry I,饰品雕金技法书 I
+1160,2373,Jewelry II,饰品雕金技法书 II
+1161,2374,Jewelry Enchiridion,饰品雕金古文书
+1162,2377,Codex of Life,生命素材加工书
+1163,2378,Herbalism,草药调和术书
+1164,2379,Forgery,伪造秘术书
+1165,2380,Ars Magna,大炼金术典
+1166,2381,Equilibrium,均衡秘典
+1167,2414,Levitate,浮空移动
+1168,2415,Flight,飞行移动
+1169,2431,Ruptured,魔防破裂
+1170,2433,Blinded,致盲
+1171,2441,Dazed,晕眩
+1172,2442,Air-bringer,风属性附加
+1173,2443,Earth-bringer,土属性附加
+1174,2444,Lightning-bringer,雷属性附加
+1175,2445,Water-bringer,水属性附加
+1176,2446,Fire-bringer,火属性附加
+1177,2447,Ice-bringer,冰属性附加
+1178,2448,Light-bringer,光属性附加
+1179,2449,Dark-bringer,暗属性附加
+1180,2453,Resist Air,风属性耐性
+1181,2454,Resist Earth,土属性耐性
+1182,2455,Resist Lightning,雷属性耐性
+1183,2456,Resist Water,水属性耐性
+1184,2457,Resist Fire,火属性耐性
+1185,2458,Resist Ice,冰属性耐性
+1186,2459,Resist Light,光属性耐性
+1187,2460,Resist Dark,暗属性耐性
+1188,2597,Surestrike,必中强击
+1189,2600,Sureshot,必中射击
+1190,2610,Adrenaline,肾上腺素
+1191,2612,Blade Spirit,剑魂
+1192,2632,Taunt,挑衅
+1193,2639,Instinct,直觉
+1194,2640,Spike Skin,尖刺皮肤
+1195,2852,Avatar,圣灵化身

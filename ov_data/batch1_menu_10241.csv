@@ -1,0 +1,90 @@
+﻿table,row,col,usa_en,wgf_zh,ov_en,ov_zh
+10241#7,56,0,Blowguns,吹箭,Sidearms,副武器
+10241#7,60,0,Thrown,投擲,Lobber,投掷器
+10241#7,70,0,Reagents,触媒,Treasure,秘宝
+10241#7,91,0,War Dances,武士舞,Art of War,兵法
+10241#7,227,0,War Dances,武士舞,Art of War,兵法
+10241#7,227,1,Perform a war dance. Requires reagents.,使用武士舞。需要特定触媒才能使用。,Perform a feat of skill or guile.,施展技艺或谋略的绝技。
+10241#7,325,0,War Dances,武士舞,Art of War,兵法
+10241#7,325,1,Perform magical dances that have a variety of effects on nearby units. Requires reagents.,揮動舞扇為周囲角色附加状態効果的魔法類型。需要特定触媒才能発動。,"Perform a feat of skill or guile with varied effects on nearby units. Requires TP.",施展技艺或谋略的绝技，对周围单位产生多种效果。需要消耗TP。
+10241#8,35,0,DEBUFF RESIST,STATUS DEFENSE,PASSIVE BONUS,PASSIVE BONUS
+10241#8,36,0,EFFECT,ITEM ABILITY,ON USE,ON USE
+10241#8,174,0,Tactics Ogre: Let Us Cling Together,皇家騎士団　命運之輪,Tactics Ogre: One Vision v1.11d,皇家骑士团 命运之轮 One Vision v1.11d
+10241#8,177,0,Tactics Ogre: Let Us Cling Together,皇家騎士団　命運之輪,Tactics Ogre: One Vision v1.11d,皇家骑士团 命运之轮 One Vision v1.11d
+10241#8,180,0,Tactics Ogre: Let Us Cling Together,皇家騎士団　命運之輪,Tactics Ogre: One Vision v1.11d,皇家骑士团 命运之轮 One Vision v1.11d
+10241#8,186,0,Tactics Ogre: Let Us Cling Together,皇家騎士団　命運之輪,Tactics Ogre: One Vision v1.11d,皇家骑士团 命运之轮 One Vision v1.11d
+10241#9,2,1,Weapon Type: Fists\nFists are melee weapons worn on the hands to bolster hand-to-hand attacks.,“格斗”類武器:\n　近戦用武器類。\n　装備在拳頭上実施格斗攻撃。,"Weapon Type: Fists\n[LIGHT] Weapons for hand to hand combat, often laced with potent poison.",武器类型：格斗\n[轻型] 近身格斗武器，常涂有烈性剧毒。
+10241#9,3,1,Weapon Type: Daggers\nDaggers are melee weapons used to slash and stab.,“短剣”類武器:\n　近戦用武器類。\n　以短剣実施突刺或切砍攻撃。,"Weapon Type: Daggers\n[LIGHT] Short blades, used for fast assaults.",武器类型：短剑\n[轻型] 短小锋刃，适合快速突袭。
+10241#9,4,1,Weapon Type: Swords (1H)\nOne-handed swords are melee weapons used primarily for slashing attacks.,“単手剣”類武器:\n　近戦用武器類。\n　以剣主要実施切砍攻撃。,"Weapon Type: Swords (1H)\n[HEAVY] Medium length blades, light enough to be used with one hand.",武器类型：单手剑\n[重型] 中等长度刀剑，轻便到足以单手挥舞。
+10241#9,5,1,Weapon Type: Swords (2H)\nTwo-handed swords are melee weapons used primarily for slashing attacks.,“双手剣”類武器:\n　近戦用武器類。\n　以剣主要実施切砍攻撃。,Weapon Type: Swords (2H)\n[HEAVY] Long blades that require both hands to be used effectively.,武器类型：双手剑\n[重型] 需要双手才能充分发挥威力的长剑。
+10241#9,6,1,Weapon Type: Axes\nAxes are melee weapons used primarily for slashing attacks.,“斧”類武器:\n　近戦用武器類。\n　以斧主要実施切砍攻撃。,"Weapon Type: Axes\n[HEAVY] Large cleaving blades, deadly in all situations.",武器类型：斧\n[重型] 沉重劈砍利器，在任何战局下都极具杀伤力。
+10241#9,8,1,Weapon Type: Spears\nSpears are melee weapons capable of piercing targets up to two tiles away.,“槍”類武器:\n　近戦用武器類。\n　以槍在２格内実施貫穿攻撃。,"Weapon Type: Spears\n[HEAVY] Long melee weapons, capable of piercing multiple foes in a line.",武器类型：枪\n[重型] 长柄近战武器，可贯穿直线上的多名敌人。
+10241#9,9,1,Weapon Type: Hammers\nHammers are melee weapons used to deliver crushing attacks.,“錘”類武器:\n　近戦用武器類。\n　以錘実施揮打攻撃。,"Weapon Type: Hammers\n[HEAVY] Massive blunt weapons, effective against armor.",武器类型：锤\n[重型] 沉重钝器，对重甲敌人尤为有效。
+10241#9,11,1,Weapon Type: Katana (1H)\nOne-handed katana are melee weapons used primarily for slashing attacks.,“単手刀”類武器:\n　近戦用武器類。\n　以刀主要実施切砍攻撃。,"Weapon Type: Katana (1H)\n[LIGHT] Short exotic blades, used to strike the target's vital points.",武器类型：单手刀\n[轻型] 异域短刀，专攻敌人要害。
+10241#9,12,1,Weapon Type: Katana (2H)\nTwo-handed katana are melee weapons used primarily for slashing attacks.,“双手刀”類武器:\n　近戦用武器類。\n　以刀主要実施切砍攻撃。,"Weapon Type: Katana (2H)\n[LIGHT] Long duelist blades, razor sharp and expertly balanced.",武器类型：双手刀\n[轻型] 锋利无比、平衡极佳的决斗长刀。
+10241#9,13,1,Weapon Type: Cudgels\nCudgels are melee weapons used to deliver crushing attacks.,“棍”類武器:\n　近戦用武器類。\n　以棍実施揮打攻撃。,"Weapon Type: Cudgels\n[FOCUS] Blunt pole weapons, used to augment magic ability.",武器类型：棍\n[法器] 长柄钝器，用于增幅魔法威力。
+10241#9,15,1,Weapon Type: Whips\nWhips are melee weapons capable of delivering crushing attacks to targets up to two tiles away.,“鞭”類武器:\n　近戦用武器類。\n　以鞭在２格内実施揮打攻撃。,"Weapon Type: Whips\n[LIGHT] Light, flexible weapons, capable of accurately hitting targets behind obstacles.",武器类型：鞭\n[轻型] 轻巧柔韧的武器，可越过障碍精准打击目标。
+10241#9,16,1,Weapon Type: Spellbooks\nSpellbooks are melee weapons used to deliver crushing attacks.,“魔道書”類武器:\n　近戦用武器類。\n　舞動魔道書実施揮打攻撃。,"Weapon Type: Spellbooks\n[FOCUS] Ancient manuscripts, able to send telekinetic blasts.",武器类型：魔道书\n[法器] 古代典籍，能够释放念力冲击波。
+10241#9,17,1,Weapon Type: Instruments\nMusical instruments are melee weapons used to deliver crushing attacks.,“楽器”類武器:\n　近戦用武器類。\n　舞動楽器実施揮打攻撃。,"Weapon Type: Instruments\n[FOCUS] Reinforced implements of art, used to mesmerize the audience.",武器类型：乐器\n[法器] 经强化的艺术器具，能令听众沉醉迷惑。
+10241#9,18,1,Weapon Type: Blowguns\nBlowguns are ranged weapons with a straight trajectory. Many blowguns also inflict debuffs.,“吹箭”類武器:\n　遠程攻撃用武器類。很多武器擁有特殊効果。\n　対目標実施直線型遠程攻撃。,Weapon Type: Sidearms\n[LIGHT] Ranged weapons carried by skirmishers or as backup to a melee weapon of choice.,武器类型：副武器\n[轻型] 游击兵随身携带、或作为近战武器备用的轻型远程武器。
+10241#9,19,1,Weapon Type: Bows\nBows are ranged weapons with an arched trajectory that varies with the distance and terrain cover of the target.,“弓”類武器:\n　遠程攻撃用武器類。\n　按距離或遮蔽物情況対目標実施抛線型遠程攻撃。,Weapon Type: Bows\n[LIGHT] Ranged weapons with an arched trajectory that varies with the distance and elevation difference.,武器类型：弓\n[轻型] 抛物线弹道远程武器，射程受距离与高低差影响。
+10241#9,20,1,Weapon Type: Crossbows\nCrossbows are ranged weapons with a straight trajectory.,“弩”類武器:\n　遠程攻撃用武器類。\n　対目標実施直線型遠程攻撃。,"Weapon Type: Crossbows\n[LIGHT] Powerful, straight trajectory ranged weapons.",武器类型：弩\n[轻型] 威力强劲的直线弹道远程武器。
+10241#9,21,1,Weapon Type: Fusils\nFusils are ranged weapons with a straight trajectory.,“銃”類武器:\n　遠程攻撃用武器類。\n　対目標実施直線型遠程攻撃。,Weapon Type: Fusils\n[LIGHT] Powerful ranged weapons that use blackpowder.,武器类型：铳\n[轻型] 使用黑火药的强力远程火器。
+10241#9,22,1,Weapon Type: Thrown\nThrown weapons travel in an arched trajectory that varies with the distance and terrain cover of the target. Thrown items are removed from the party's inventory.,“投擲”類武器:\n　投擲用武器類。消耗物品実施投擲。\n　按距離或遮蔽物情況対目標実施抛線型遠程攻撃。,Weapon Type: Lobber\nSpecialized gloves used to deliver curatives to distant targets. With higher alchemy skill they can also be used to dispense explosive charges.,武器类型：投掷器\n用于向远处目标投送恢复道具的专用手套。提升炼金技能后亦可投掷爆裂物。
+10241#9,23,1,"Armor Type: Shields\nShields are held in one hand. In addition to raising defense (DEF), shields can also deliver crushing attacks.",“盾”類防具:\n　単手用防具類。\n　不但能提升防御力，還可実施攻撃。,Armor Type: Shields\n[BASH] Shields are held in one hand. They can be used to defend or to deliver crushing attacks.,防具类型：盾\n[盾击] 单手持握的防具，既可用于防御也可发动打击攻击。
+10241#9,37,1,Deals CRUSHING damage.,指“打撃”型攻撃。,CRUSHING damage %bonus,打击伤害加成(%)
+10241#9,38,1,Deals SLASHING damage.,指“切断”型攻撃。,SLASHING damage %bonus,切断伤害加成(%)
+10241#9,39,1,Deals PIERCING damage.,指“貫通”型攻撃。,PIERCING damage %bonus,贯通伤害加成(%)
+10241#9,52,1,Deals additional damage to HUMAN units.,指“人類”種族的特殊攻撃効果。,Base damage %bonus against HUMAN units.,对“人类”单位的基础伤害加成(%)。
+10241#9,53,1,Deals additional damage to BEAST units.,指“魔獣”種族的特殊攻撃効果。,Base damage %bonus against BEAST units.,对“魔兽”单位的基础伤害加成(%)。
+10241#9,54,1,Deals additional damage to REPTILE units.,指“爬虫”種族的特殊攻撃効果。,Base damage %bonus against REPTILE units.,对“爬虫”单位的基础伤害加成(%)。
+10241#9,55,1,Deals additional damage to DRAGON units.,指“龍類”種族的特殊攻撃効果。,Base damage %bonus against DRAGON units.,对“龙类”单位的基础伤害加成(%)。
+10241#9,56,1,Deals additional damage to DIVINE units.,指“聖霊”種族的特殊攻撃効果。,Base damage %bonus against DIVINE units.,对“圣灵”单位的基础伤害加成(%)。
+10241#9,57,1,Deals additional damage to UMBRA units.,指“悪魔”種族的特殊攻撃効果。,Base damage %bonus against UMBRA units.,对“恶魔”单位的基础伤害加成(%)。
+10241#9,58,1,Deals additional damage to FAERIE units.,指“精霊”種族的特殊攻撃効果。,Base damage %bonus against FAERIE units.,对“精灵”单位的基础伤害加成(%)。
+10241#9,59,1,Deals additional damage to PHANTOM units.,指“死霊”種族的特殊攻撃効果。,Base damage %bonus against PHANTOM units.,对“死灵”单位的基础伤害加成(%)。
+10241#9,60,1,Deals additional damage to GOLEM units.,指“巨像”種族的特殊攻撃効果。,Base damage %bonus against GOLEM units.,对“巨像”单位的基础伤害加成(%)。
+10241#9,190,1,Weight\nThe amount by which a piece of equipment increases RT. A red number indicates RT will decrease.,重量:\n　装備武器后加算于WT値上的重量。\n　数値為紅色時指WT値会減少。,Weight\nThe unit's base RT is increased by this amount. A red number indicates negative weight.,重量\n装备后会增加角色的基础RT。红色数字表示负重量（减少RT）。
+10241#9,191,1,RT Delay\nThe amount by which an action will increase a unit's RT (Recovery Time).,加算WT:\n　加算行動的WT値。,RT Delay\nUsing the weapon or skill/spell will add this amount to the RT counter.,行动RT\n使用该武器、技能或魔法时会追加到行动槽的RT值。
+10241#9,192,1,"ATK (Attack)\nThe equipment's base attack power. The higher the number, the greater the damage.",攻撃力:\n　武具本身的攻撃力。\n　数値越大，造成的傷害越高。,ATK (Attack)\nThe amount of extra damage added to the unit's melee or ranged attacks.,ATK（攻击力）\n附加到角色近战或远程攻击上的额外伤害值。
+10241#9,193,1,"DEF (Defense)\nThe equipment's base defense. The higher the number, the greater the damage reduction.",防御力:\n　武具本身的防御力。\n　数値越大，受到的傷害越低。,DEF (Defense)\nThe amount of damage removed from all incoming attacks and spells.,DEF（防御力）\n抵减所有受到的物理与魔法伤害的数值。
+10241#9,197,1,STR (Strength)\nAffects melee and ranged PHYSICAL ATTACK.,STR:\n　指“力量”数値。\n　主要影響近戦·遠程的物理攻撃力。,Strength\n++ HEAVY ATTACK\n+ LIGHT ATTACK  + DEFENSE,力量 (STR)\n++ 重型攻击\n+ 轻型攻击  + 物理防御
+10241#9,198,1,VIT (Vitality)\nAffects DEFENSE against attacks.,VIT:\n　指“耐力”数値。\n　主要影響物理防御力。,Vitality\n++ DEFENSE,耐力 (VIT)\n++ 物理防御
+10241#9,199,1,DEX (Dexterity)\nAffects melee and ranged ACCURACY and ATTACK.,DEX:\n　指“技巧”数値。\n　主要影響近戦·遠程物理攻撃的命中率。,Dexterity\n++ LIGHT ATTACK\n+ HEAVY/FOCUS ATTACK  + ACC + EVADE,技巧 (DEX)\n++ 轻型攻击\n+ 重型/法器攻击  + 命中  + 回避
+10241#9,200,1,AGIL (Agility)\nAffects the ACCURACY of attacks.,AGI:\n　指“速度”数値。\n　主要影響攻撃的命中率。,Agility\n++ ACCURACY,敏捷 (AGIL)\n++ 物理命中
+10241#9,201,1,AVD (Avoidance)\nAffects the ability to AVOID ATTACKS while defending.,AVD:\n　指“回避”数値。\n　主要影響物理防御的回避率。,Avoidance\n++ EVADE  ++ SPELL EVADE,回避 (AVD)\n++ 物理回避  ++ 魔法回避
+10241#9,202,1,INT (Intelligence)\nAffects the strength of OFFENSIVE MAGIC.,INT:\n　指“智力”数値。\n　主要影響魔法攻撃力。,Intelligence\n++ SPELL DAMAGE\n+ SPELL ACC  + FOCUS ATTACK,智力 (INT)\n++ 魔法伤害\n+ 魔法命中  + 法器攻击
+10241#9,203,1,MIND (Mind)\nAffects the success of SPECIAL SKILLS and offensive and defensive MAGIC.,MND:\n　指“精神”数値。\n　主要影響魔法的攻守或特技的威力。,Mind\n++ SPELL ACCURACY  + FOCUS ATTACK\n+ SPELL DAMAGE  + SPELL EVADE  + SPELL DEF,精神 (MIND)\n++ 魔法命中  + 法器攻击\n+ 魔法伤害  + 魔法回避  + 魔法防御
+10241#9,204,1,RES (Resistance)\nAffects the ability to RESIST MAGIC.,RES:\n　指“抗性”数値。\n　主要影響魔法抵抗力。,Resistance\n++ SPELL DEFENSE,抗性 (RES)\n++ 魔法防御
+10241#9,207,1,Debuff Resist\nDebuffs nullified by the equipment.,状態防御:\n　此武具防御的状態効果。,Passive Bonus\nEffect gained by equipping the item,被动加成\n装备此物品后获得的被动效果。
+10241#9,239,1,"HP (Current/Max)\nThe unit's HEALTH POINTS. If HP reaches 0, the unit is INCAPACITATED.",HP:\n　指角色体力値）当前値/最大値　。\n　HP為０的角色无法戦斗。,"HP (Health Points)\nIf HP reaches 0, the unit is INCAPACITATED.",HP（生命值）\nHP降为0时，角色将进入无法战斗状态。
+10241#9,240,1,MP (Current/Max)\nThe unit's MAGIC POINTS. Units accumulate MP slowly over the course of a battle.,MP:\n　指角色魔力値）当前値/最大値　。\n　随戦斗時WT輪替而積累。,MP (Magic Points)\nUnits accumulate MP slowly over time or by use of items and skills.,MP（魔力值）\n随时间推移或使用道具、技能逐渐积累。
+10241#9,241,1,TP (Current/Max)\nThe unit's TACTICAL POINTS. Units accumulate TP slowly over the course of a battle and as they deal and receive damage.,TP:\n　指角色気力値）当前値/最大値　。\n　随戦斗時WT輪替，造成或受到傷害而積累。,TP (Tactical Points)\nUnits accumulate TP slowly over time and by dealing or receiving damage from basic attacks.,TP（气力值）\n随时间推移，以及普通攻击造成或受到伤害时积累。
+10241#9,244,1,Unit's base stats before modifying for class level. Gain levels and use tarot cards to raise a unit's stats.,不依托職業等級，角色本身的基礎能力値。\n会随職業等級提升或獲得塔羅牌而成長。,Unit's base stats before modifying for class level. Pick up tarot and use monster food to raise base stats.,不受职业等级影响的角色基础能力值。拾取塔罗牌或食用魔物料理可提升基础能力。
+10241#9,246,1,Melee Attack\nCombined melee attack derived from equipment and class.,近戦攻撃力:\n　装備的物品性能与角色能力畳加后的直接攻撃力。,Melee Attack\nThe sum of base DAMAGE from stats and weapon/class ATK.,近战攻击\n属性基础伤害与武器/职业攻击力之和。
+10241#9,247,1,Ranged Attack\nCombined range attack derived from equipment and class.,遠程攻撃力:\n　装備的物品性能与角色能力畳加后的投射攻撃力。,Ranged Attack\nThe sum of base DAMAGE from stats and weapon/class ATK.,远程攻击\n属性基础伤害与武器/职业攻击力之和。
+10241#9,248,1,Magic\nCombined magic derived from equipment and class.,魔法攻撃力:\n　装備的物品性能与角色能力畳加后的魔法攻撃力。,Magic Power\nThe unit's base DAMAGE when using spells.,魔法威力\n角色施放魔法时的基础伤害值。
+10241#9,249,1,Defense\nCombined defense from equipment and class.,物理防御力:\n　装備的物品性能与角色能力畳加后的物理防御力。,Defense\nDEFENSE total from stats and gear/class.,物理防御\n属性与装备/职业提供的总物理防御力。
+10241#9,250,1,Magic Resist\nCombined magic resist from equipment and class.,魔法抵抗力:\n　装備的物品性能与角色能力畳加后的魔法防御力。,Magic Defense\nMAGIC DEFENSE total from stats and gear/class.,魔法防御\n属性与装备/职业提供的总魔法防御力。
+10241#9,366,1,Resistant to AIR.,指対“風”属性的耐性。,AIR %resistance.,风属性耐性(%)。
+10241#9,367,1,Resistant to EARTH.,指対“土”属性的耐性。,EARTH %resistance.,土属性耐性(%)。
+10241#9,368,1,Resistant to LIGHTNING.,指対“雷”属性的耐性。,LIGHTNING %resistance.,雷属性耐性(%)。
+10241#9,369,1,Resistant to WATER.,指対“水”属性的耐性。,WATER %resistance.,水属性耐性(%)。
+10241#9,370,1,Resistant to FIRE.,指対“火”属性的耐性。,FIRE %resistance.,火属性耐性(%)。
+10241#9,371,1,Resistant to ICE.,指対“冰”属性的耐性。,ICE %resistance.,冰属性耐性(%)。
+10241#9,372,1,Strength in the Light provides resistance to DARK.,指光属性得到加強后対“暗”属性的耐性。,LIGHT %resistance.,光属性耐性(%)。
+10241#9,373,1,Strength in the Dark provides resistance to LIGHT.,指暗属性得到加強后対“光”属性的耐性。,DARK %resistance.,暗属性耐性(%)。
+10241#9,376,1,Resistant to CRUSHING damage.,指対“打撃”型攻撃的耐性。,CRUSHING damage %resistance.,打击伤害耐性(%)。
+10241#9,377,1,Resistant to SLASHING damage.,指対“切断”型攻撃的耐性。,SLASHING damage %resistance.,切断伤害耐性(%)。
+10241#9,378,1,Resistant to PIERCING damage.,指対“貫通”型攻撃的耐性。,PIERCING damage %resistance.,贯通伤害耐性(%)。
+10241#18,1,1,PROCESS_TYPE_001,減少HP。HP変為０后会進入“无法戦斗”状態）不死角色是仮死　。,Additional hit.,追加打击。
+10241#18,2,1,PROCESS_TYPE_002,回復HP。不能超過最大値。,HP Restore.,恢复HP。
+10241#18,4,1,PROCESS_TYPE_004,減少MP。,MP Damage.,减少MP。
+10241#18,5,1,PROCESS_TYPE_005,回復MP。不能超過最大値。,MP Restore.,恢复MP。
+10241#18,6,1,PROCESS_TYPE_006,重置MP為０。,MP Reset.,重置MP为0。
+10241#18,8,1,PROCESS_TYPE_008,減少TP。,TP damage.,减少TP。
+10241#18,9,1,PROCESS_TYPE_009,回復TP。不能超過最大値。,TP restore.,恢复TP。
+10241#18,10,1,PROCESS_TYPE_010,重置TP為０。,TP reset.,重置TP为0。
+10241#18,12,0,RT Increased,WT加算,RT Delay,RT延迟
+10241#18,12,1,PROCESS_TYPE_012,加算WT会延緩行動回合。,Delays RT count.,延后行动RT。
+10241#18,14,1,PROCESS_TYPE_014,重置WT為最大値后会厳重延緩行動回合。,Resets RT count.,重置行动RT。
