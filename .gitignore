@@ -1,0 +1,20 @@
+# Never commit copyrighted ROMs, ISOs, or extracted binary assets
+*.iso
+*.ISO
+*.cso
+*.CSO
+*.bin
+*.BIN
+*.elf
+*.ELF
+*.prx
+*.PRX
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.spec
