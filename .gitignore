@@ -5,6 +5,7 @@
 *.CSO
 *.bin
 *.BIN
+!ov_data/ov_glyphs.bin
 *.elf
 *.ELF
 *.prx
