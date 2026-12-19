@@ -108,6 +108,17 @@ ULUS10565 = true
 
 ---
 
+## 后记与致谢
+
+这个项目我想做很久了，直到最近才借着几个契机真正完成：
+
+- 首先感谢 **PPSSPP 2.0** 对 Debugger 的大幅改进。之前的版本在我的 Mac 上只要下断点就会直接死机，直到最近才终于能够顺畅地进行实机调试。
+- 其次感谢 **Gemini Neon**。这个项目之前先后尝试过 Deepseek v4 flash 和 ChatGPT 6.1 sol，推进得都相当艰难，最终是 Gemini Neon 出色的工程能力拯救了这个项目。
+- 感谢我的好友 **小龙**，在百忙之中抽空帮我审校了 One Vision Mod 的翻译文本，找出了好几个我自己绝对发现不了的问题。
+- 最后，感谢 **WGF 汉化组** 当年倾力完成的经典汉化，感谢 **Raics** 打造了 One Vision 这一神级改版，也感谢 **Square Enix** 带来了如此优秀的游戏。
+
+---
+
 ## License
 
 - 补丁工具脚本与 OV 中文增量译文：MIT License. See [LICENSE](LICENSE).
