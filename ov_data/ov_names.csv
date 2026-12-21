@@ -189,8 +189,8 @@
 188,280,Grimalkin,妖猫鞭
 189,281,Aegir,埃吉尔
 190,282,Rudra's Braid,鲁陀罗之辫
-191,286,Biblion Draconis,龙族魔典
-192,291,Biblion Anatomie,解剖魔典
+191,286,Biblion Draconis,龙族解剖学书
+192,291,Biblion Anatomie,人体解剖学书
 193,294,Tambourine,手鼓
 194,296,Seperewa,塞佩雷瓦琴
 195,298,Triton Horn,特里同号角
@@ -600,8 +600,8 @@
 599,951,Her Blessing,她的祝福
 600,952,Draw Out,拔刀术
 601,954,Nullify Slow,解除减速
-602,955,Wake Body,唤醒躯体
-603,958,Innerve Body,振奋躯体
+602,955,Wake Body,解除魅惑
+603,958,Innerve Body,解除麻痹
 604,"963,1763,2611",Meat Shield,肉盾
 605,967,Lifeline,生命线
 606,968,Full Lifeline,完全生命线
@@ -625,7 +625,7 @@
 624,"1008,1487",Feral Remedy,野性治愈
 625,"1009,1416",Shellbust,破甲击
 626,1010,Ossuary Gate,骸骨之门
-627,1016,Uplift,振作
+627,1016,Uplift,浮空
 628,1017,Fly,飞行
 629,"1018,2413",Warp,瞬移
 630,1019,Emblaze,燃火
@@ -775,9 +775,9 @@
 774,1411,Distill Remedy,灵药提炼
 775,1429,Art of War,兵法
 776,1430,RMVD,已移除
-777,1434,Instill Storm,雷电付与
-778,1436,Instill Flame,火焰付与
-779,1437,Instill Frost,冰霜付与
+777,1434,Instill Storm,惠雷
+778,1436,Instill Flame,惠火
+779,1437,Instill Frost,惠冰
 780,1448,Counterhit I,反击 I
 781,1449,Counterhit II,反击 II
 782,1450,Counterhit III,反击 III
@@ -805,7 +805,7 @@
 804,1533,Silence Ward,沉默耐性
 805,1534,Slow Ward,减速耐性
 806,1535,Stop Ward,停止耐性
-807,1536,Lead Ward,铅化耐性
+807,1536,Lead Ward,沉重耐性
 808,1537,Fear Ward,恐惧耐性
 809,1538,Venom Ward,剧毒耐性
 810,1539,Curse Ward,诅咒耐性
@@ -836,11 +836,11 @@
 835,1801,Focus Crystal,聚能水晶
 836,1802,Aphrodisiac,迷情药
 837,1803,Dragon Scroll,龙之卷轴
-838,1804,Arbiter Arcana,仲裁秘典
+838,1804,Arbiter Arcana,仲裁咒文书
 839,1805,Death March,死亡行军
-840,1806,Emmeth Arcana,真理秘典
+840,1806,Emmeth Arcana,真理咒文书
 841,1807,Stratovarius,斯特拉迪瓦里
-842,1808,Miasma Arcana,瘴气秘典
+842,1808,Miasma Arcana,瘴气咒文书
 843,1809,Domination Scroll,支配卷轴
 844,1810,Stardust Infusion,星尘浸剂
 845,1811,Ammonia Salts,嗅盐
@@ -874,31 +874,31 @@
 873,1924,Primal Ice,原初寒冰
 874,1925,Primal Dawn,原初黎明
 875,1926,Primal Dusk,原初黄昏
-876,1933,Deadshot Arcana,死射秘典
-877,1934,Deadshot II Arcana,死射 II 秘典
-878,1935,Deadshot III Arcana,死射 III 秘典
-879,1936,Deadshot IV Arcana,死射 IV 秘典
-880,1937,Tornado Arcana,龙卷秘典
-881,1938,Tornado II Arcana,龙卷 II 秘典
-882,1939,Tornado III Arcana,龙卷 III 秘典
+876,1933,Deadshot Arcana,死射咒文书
+877,1934,Deadshot II Arcana,死射咒文书 II
+878,1935,Deadshot III Arcana,死射咒文书 III
+879,1936,Deadshot IV Arcana,死射咒文书 IV
+880,1937,Tornado Arcana,龙卷咒文书
+881,1938,Tornado II Arcana,龙卷咒文书 II
+882,1939,Tornado III Arcana,龙卷咒文书 III
 883,1940,Botany Primer,植物学入门
-884,1941,Sylphide Arcana,风精秘典
-885,1942,Sylphide II Arcana,风精 II 秘典
-886,1943,Typhon Arcana,台风秘典
-887,1944,Air Raid Arcana,空袭秘典
-888,1945,Scathe Arcana,创伤秘典
-889,1946,Scathe II Arcana,创伤 II 秘典
-890,1947,Grace Arcana,恩典秘典
-891,1948,Hover Draft Arcana,浮空气流秘典
-892,1949,Headwind Arcana,逆风秘典
-893,1950,Sky Burial Arcana,天葬秘典
-894,1951,Magma Orb Arcana,熔岩球秘典
-895,1952,Magma Orb II Arcana,熔岩球 II 秘典
-896,1953,Magma Orb III Arcana,熔岩球 III 秘典
-897,1954,Magma Orb IV Arcana,熔岩球 IV 秘典
-898,1955,Cragfall Arcana,落岩秘典
-899,1956,Cragfall II Arcana,落岩 II 秘典
-900,1957,Cragfall III Arcana,落岩 III 秘典
+884,1941,Sylphide Arcana,风精咒文书
+885,1942,Sylphide II Arcana,风精咒文书 II
+886,1943,Typhon Arcana,台风咒文书
+887,1944,Air Raid Arcana,空袭咒文书
+888,1945,Scathe Arcana,创伤咒文书
+889,1946,Scathe II Arcana,创伤咒文书 II
+890,1947,Grace Arcana,恩典咒文书
+891,1948,Hover Draft Arcana,浮空气流咒文书
+892,1949,Headwind Arcana,逆风咒文书
+893,1950,Sky Burial Arcana,天葬咒文书
+894,1951,Magma Orb Arcana,熔岩球咒文书
+895,1952,Magma Orb II Arcana,熔岩球咒文书 II
+896,1953,Magma Orb III Arcana,熔岩球咒文书 III
+897,1954,Magma Orb IV Arcana,熔岩球咒文书 IV
+898,1955,Cragfall Arcana,落岩咒文书
+899,1956,Cragfall II Arcana,落岩咒文书 II
+900,1957,Cragfall III Arcana,落岩咒文书 III
 901,1958,Geology Primer,地质学入门
 902,1959,Gnome Arcana,地精咒文书
 903,1960,Gnome II Arcana,地精咒文书 II
@@ -1120,7 +1120,7 @@
 1119,2193,Blooming Score,繁花乐谱
 1120,2194,Arcane Score,奥术乐谱
 1121,2195,Elated Score,欢欣乐谱
-1122,2201,Monk's Mark,武僧证
+1122,2201,Monk's Mark,僧侣证
 1123,2202,Spellblade's Mark,魔法剑士证
 1124,2209,Rogue's Mark,盗贼证
 1125,2212,Hexer's Mark,咒术师证
@@ -1135,7 +1135,7 @@
 1134,2230,Dovahkiin's Mark,龙裔证
 1135,2233,Sybil's Mark,女祭司证
 1136,2238,Windrider's Mark,驭风者证
-1137,2239,Champion's Mark,勇者证
+1137,2239,Champion's Mark,白骑士证
 1138,2240,Shaman's Mark,萨满证
 1139,2246,Angostria,安戈斯特里亚
 1140,2247,Wild Card,万能牌
@@ -1194,3 +1194,11 @@
 1193,2639,Instinct,直觉
 1194,2640,Spike Skin,尖刺皮肤
 1195,2852,Avatar,圣灵化身
+1196,956,Rouse Mind,解除睡眠
+1197,957,Restore Mind,解除失智
+1198,959,Restore Voice,解除沉默
+1199,960,Nullify Stone,解除石化
+1200,961,Nullify Bonds,解除束缚
+1201,962,Nullify Poison,解除中毒
+1202,964,Free Movement,解除跛足
+1203,965,Lift Curse,解除诅咒
