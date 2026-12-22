@@ -324,7 +324,7 @@
 323,693,A spell that deals CRUSHING EARTH damage in an AREA around the caster. Inflicts AIR AVERSE.,在施法者周围范围内造成土属性打击伤害的魔法，并赋予风属性弱化。
 324,694,An INDIRECT spell that grants FORTIFY and RESIST EARTH in an AREA.,在范围内赋予防御强化与土属性耐性的放射魔法。
 325,695,An INDIRECT spell that readies SPIKE SKIN on a single target by covering them in thorny vines.,以荆棘藤蔓覆盖单个目标，使其进入荆棘之肤预备状态的放射魔法。
-326,696,An INDIRECT spell that inflicts BLIND and STAGGER in an AREA.,在范围内造成致盲与踉跄的放射魔法。
+326,696,An INDIRECT spell that inflicts BLIND and STAGGER in an AREA.,在范围内造成致盲与回避降低的放射魔法。
 327,697,An INDIRECT spell that inflicts PETRIFY on a SINGLE TARGET by channeling volcanic gasses from the depths.,引导地底火山毒气，使单个目标石化的放射魔法。
 328,698,Launches a MISSILE dealing LIGHTNING damage to a SINGLE TARGET. Inflicts WATER AVERSE.,发射投射魔法，对单个目标造成雷属性伤害，并赋予水属性弱化。
 329,702,"A SIGN spell that removes all TP from ENEMIES in the AREA, deals the removed amount as damage and inflicts POISON with a malignant mist.",印记魔法，以恶毒迷雾清空范围内敌人的全部TP，造成等同于被清除TP值的伤害并附加中毒。
@@ -412,7 +412,7 @@
 411,828,"An INDIRECT spell that sets the RT of a SINGLE TARGET to zero by drawing upon the knowledge of scholars from the abyss, allowing it to act immediately.",借用深渊学者之智，将单个目标的RT归零并使其立即行动的放射魔法。
 412,829,An INDIRECT spell that transfers some of the caster's HP to a SINGLE TARGET.,将施法者的部分HP转移给单个目标的放射魔法。
 413,830,An INDIRECT spell that deals DARK damage and may inflict SLEEP.,造成暗属性伤害并有几率附加睡眠的放射魔法。
-414,831,An INDIRECT spell that STUNS and STAGGERS a SINGLE TARGET with dark energy.,以黑暗能量使单个目标陷入麻痹与踉跄的放射魔法。
+414,831,An INDIRECT spell that STUNS and STAGGERS a SINGLE TARGET with dark energy.,以黑暗能量使单个目标陷入麻痹与回避降低的放射魔法。
 415,832,An INDIRECT spell that inflicts POISON and WEAKEN in an AREA.,在范围内造成中毒与攻击弱化的放射魔法。
 416,833,An INDIRECT AREA spell that deals DARK damage and inflicts POISON/WEAKEN.,造成暗属性伤害并附加中毒/攻击弱化的范围放射魔法。
 417,834,An INDIRECT spell that deals DARK damage and may inflict POISON/WEAKEN.,造成暗属性伤害并有几率附加中毒/攻击弱化的放射魔法。
@@ -546,7 +546,7 @@
 545,"969,1825",Grants STRENGTHEN to a SINGLE UNIT.,赋予单个单位攻击强化。
 546,"971,1826",Grants FORTIFY to a SINGLE UNIT.,赋予单个单位防御强化。
 547,"973,1827",Grants SPELLCRAFT to a SINGLE UNIT.,赋予单个单位魔攻强化。
-548,975,Inflicts RUPTURE/STAGGER on ENEMIES in a line.,对直线上的敌人造成撕裂/踉跄。
+548,975,Inflicts RUPTURE/STAGGER on ENEMIES in a line.,对直线上的敌人造成撕裂/回避降低。
 549,"977,1829",Grants RESILIENCE to a SINGLE UNIT.,赋予单个单位魔防强化。
 550,"979,1830",Grants PRECISION to a SINGLE UNIT.,赋予单个单位命中强化。
 551,"981,1831",Grants DODGE to a SINGLE UNIT.,赋予单个单位回避强化。
@@ -559,7 +559,7 @@
 558,"992,1848",Inflicts SPOILHEAL on a SINGLE TARGET.,对单个目标造成治疗弱化。
 559,"993,1849",Inflicts RUPTURE on a SINGLE TARGET.,对单个目标造成撕裂。
 560,994,Inflicts BLINDED on a SINGLE TARGET.,对单个目标造成致盲。
-561,"995,1851",Inflicts STAGGER on a SINGLE TARGET.,对单个目标附加踉跄状态。
+561,"995,1851",Inflicts STAGGER on a SINGLE TARGET.,对单个目标附加回避降低状态。
 562,"996,1852",Inflicts FALSEFLIGHT on a SINGLE TARGET.,对单个目标附加失准状态。
 563,997,Inflicts DAZED on a SINGLE TARGET.,对单个目标附加恍惚状态。
 564,"998,1854",Inflicts SPELLSLIP on a SINGLE TARGET.,对单个目标附加失法状态。
@@ -608,7 +608,7 @@
 607,1043,Inflicts WEAKEN on ALL ENEMIES.,对所有敌人附加虚弱状态。
 608,1044,Inflicts BREACH on ALL ENEMIES.,对所有敌人附加破防状态。
 609,1045,Inflicts BLINDED on ALL ENEMIES.,对所有敌人附加致盲状态。
-610,1046,Inflicts STAGGER on ALL ENEMIES.,对所有敌人附加踉跄状态。
+610,1046,Inflicts STAGGER on ALL ENEMIES.,对所有敌人附加回避降低状态。
 611,1047,Grants BATTERING RAM to the USER.,赋予使用者破阵状态。
 612,1049,Permanently increases STRENGTH and VITALITY by 0.2 points.,永久提升0.2点STR与VIT。
 613,1050,Permanently increases DEXTERITY and AGILITY by 0.2 points.,永久提升0.2点DEX与AGIL。
@@ -791,7 +791,7 @@
 790,"1260,1680",Enables the user to WARP anywhere within their movement range and activates SNEAK ATTACK.,使使用者可瞬移至移动范围内的任意位置，并发动偷袭。
 791,1261,Grants STUN-BRINGER to the user.,赋予使用者麻痹赋予状态。
 792,"1262,1682",Restores some HP and removes one DEBUFF.,回复一定量HP并解除一个减益状态。
-793,"1263,1683",Can STAGGER units or remove OBSTACLES.,可令单位陷入踉跄状态或清除障碍物。
+793,"1263,1683",Can STAGGER units or remove OBSTACLES.,可令单位陷入回避降低状态或清除障碍物。
 794,1264,Upgrades the next ATTACK to a guaranteed hit that deals extra damage to BEASTS.       .,使下一次攻击升级为必定命中且对魔兽造成额外伤害。
 795,"1265,1685",Increases the MELEE ATTACK damage dealt to BEAST units by allies in the AREA.,提升范围内友军对魔兽单位造成的近战攻击伤害。
 796,"1266,1686",Grants DODGE to allies in the AREA with advice on battle formations.,通过阵型指导，赋予范围内友军回避状态。
@@ -848,7 +848,7 @@
 847,"1320,1740",A short-range breath attack that deals SLASHING AIR damage in a LINE and inflicts SILENCE/RUPTURE by creating a small vacuum pocket.,短距离吐息攻击，制造小型真空区域对直线上目标造成风属性斩击伤害，并附加沉默与魔防降低。
 848,"1321,1741",A short-range breath attack that deals SLASHING AIR damage in an AREA and inflicts SILENCE/RUPTURE with a heavy implosion.,短距离吐息攻击，引发剧烈内爆对范围内目标造成风属性斩击伤害，并附加沉默与魔防降低。
 849,"1322,1742",A melee-range attack that deals SLASHING damage to a SINGLE TARGET and can inflict STUN with razor sharp talons.,近战攻击，以剃刀般锋利的利爪对单体目标造成斩击伤害，并有几率附加麻痹。
-850,1323,"Inflicts STAGGER on the USER by consuming one dose of SPIRITS, while granting them QUICKEN and FORTIFY.",消耗一份烈酒使自身陷入失衡，同时赋予自身加速与物防强化。
+850,1323,"Inflicts STAGGER on the USER by consuming one dose of SPIRITS, while granting them QUICKEN and FORTIFY.",消耗一份烈酒使自身陷入回避降低，同时赋予自身加速与物防强化。
 851,"1324,1744","A medium-range attack that deals VOID damage in an AREA and can inflict LEADEN by dropping a giant, festering pumpkin from a great height.",中距离攻击，从高空砸下腐烂的巨型南瓜，对范围内目标造成无属性伤害，并有几率附加沉重。
 852,"1325,1745","Drops a shower of pumpkin pies on ALLIES in an AREA doubling their HP, up to the max.",向范围内的友军降下南瓜派雨，使其HP翻倍（不超过上限）。
 853,"1326,1746",Detonates a Jack-o'-Lantern to deal VOID damage in the AREA around it.,引爆南瓜灯，对周围范围内造成无属性伤害。
@@ -918,7 +918,7 @@
 917,1472,"Raises RESISTANCE, grants Emblaze.",提升RES，并赋予炽焰状态。
 918,1473,Increases DEFENSE against SPELLS.,提升对抗魔法攻击的防御力。
 919,1478,Increases ACCURACY.,提升命中率。
-920,1482,Inflicts RUPTURE/STAGGER in a line,对直线上目标附加魔防降低与失衡。
+920,1482,Inflicts RUPTURE/STAGGER in a line,对直线上目标附加魔防降低与回避降低。
 921,1487,Heals 10-50% of max HP to ALLIES.,为友军回复10-50%最大HP。
 922,1490,"Advances the RT of allies, delays foes.",加快友军的RT，延缓敌人的RT。
 923,1502,"Grants Holy Spirit, MAGIC AVD +",赋予圣灵状态，提升魔法AVD。
@@ -1039,7 +1039,7 @@
 1038,1893,Grants DODGE on use. Slightly raises AVOIDANCE when picked up.,使用时赋予回避强化。拾取时小幅提升AVD。
 1039,1894,Inflicts BLIND on use. Slightly raises VITALITY when picked up.,使用时附加失明。拾取时小幅提升VIT。
 1040,1895,Inflicts WEAKEN on use. Temporarily raises or lowers LUCK when picked up.,使用时附加虚弱。拾取时暂时提升或降低幸运。
-1041,1896,Inflicts STAGGER on use. Slightly raises RESISTANCE when picked up.,使用时附加失衡。拾取时小幅提升RES。
+1041,1896,Inflicts STAGGER on use. Slightly raises RESISTANCE when picked up.,使用时附加回避降低。拾取时小幅提升RES。
 1042,1897,Inflicts FEEBLEMIND on use. Temporarily raises or lowers LUCK when picked up.,使用时附加智力降低。拾取时暂时提升或降低幸运。
 1043,1898,Inflicts DAZE on use. Slightly raises VITALITY when picked up.,使用时附加目眩。拾取时小幅提升VIT。
 1044,1899,Grants WARP on use. Slightly raises DEXTERITY when picked up.,使用时赋予传送状态。拾取时小幅提升DEX。
@@ -1095,7 +1095,7 @@
 1094,1964,"Contains the arcana TREMOR II, a BURST spell that delivers an EARTH element IMPACT to ENEMIES in the AREA. Inflicts AIR AVERSE.",记载着秘法「震颤 II」，一种爆发魔法，对范围内敌人施加土属性冲击，并附加风属性弱点。
 1095,1965,"Contains the arcana BULWARK, an INDIRECT spell that grants FORTIFY and RESIST EARTH in an AREA.",记载着秘法「磐石壁垒」，一种放射魔法，为范围内赋予物防强化与土属性抗性。
 1096,1966,"Contains the arcana RAZORBACK, an INDIRECT spell that readies SPIKE SKIN on a single target by covering them in thorny vines.",记载着秘法「棘背術」，一种放射魔法，以带刺藤蔓覆盖单体目标，使其就绪棘刺之肤。
-1097,1967,"Contains the arcana LODESTONE, an INDIRECT spell that inflicts BLIND and STAGGER in an AREA.",记载着秘法「磁石」，一种放射魔法，对范围内附加失明与失衡。
+1097,1967,"Contains the arcana LODESTONE, an INDIRECT spell that inflicts BLIND and STAGGER in an AREA.",记载着秘法「磁石」，一种放射魔法，对范围内附加失明与回避降低。
 1098,1968,"Contains the arcana PETRIFOG, an INDIRECT spell that inflicts PETRIFY on a SINGLE TARGET by channeling volcanic gasses from the depths.",记载着秘法「邪石」，一种放射魔法，引导地底火山毒气，对单体目标附加石化。
 1099,1969,"Contains the arcana SHOCKLANCE, a MISSILE spell that deals LIGHTNING damage to a SINGLE TARGET. Inflicts WATER AVERSE.",记载着秘法「雷槍」，一种投射魔法，对单体目标造成雷属性伤害，并附加水属性弱点。
 1100,1970,"Contains the arcana SHOCKLANCE II, a MISSILE spell that deals LIGHTNING damage to a SINGLE TARGET. Inflicts WATER AVERSE.",记载着秘法「雷槍 II」，一种投射魔法，对单体目标造成雷属性伤害，并附加水属性弱点。
@@ -1204,10 +1204,10 @@
 1203,2073,"Contains the arcana HEAL II, an INDIRECT spell that RESTORES HP to a SINGLE TARGET by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「生命Ⅱ」的魔法书。借由慈悲女神之力恢复单一目标HP的放射魔法，对亡灵造成伤害。
 1204,2074,"Contains the arcana BALEFIRE, a LINE spell that randomly deals FIRE damage. UNDEAD targets are always dealt additional LIGHT damage.",记载着秘法「災火」的魔法书。随机造成火属性伤害的直线魔法，对亡灵目标必定额外造成光属性伤害。
 1205,2075,"A music sheet for REQUIEM, a rueful rite in the divine tongue that deals LIGHT damage to UNDEAD in the AREA and destroys their remains if stilled.",「镇魂曲」的乐谱。以神圣古语咏唱的悲怆仪典，对范围内的亡灵造成光属性伤害，并彻底净化倒下的亡灵遗骸。
-1206,2076,"Contains the arcana ALLHEAL, an INDIRECT spell that RESTORES HP in an AREA by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「全体治愈」的魔法书。借由慈悲女神之力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
-1207,2077,"Contains the arcana ALLHEAL II, an INDIRECT spell that RESTORES HP in an AREA by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「全体治愈 II」的魔法书。借由慈悲女神之力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
+1206,2076,"Contains the arcana ALLHEAL, an INDIRECT spell that RESTORES HP in an AREA by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「全体生命」的魔法书。借由慈悲女神之力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
+1207,2077,"Contains the arcana ALLHEAL II, an INDIRECT spell that RESTORES HP in an AREA by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「全体生命Ⅱ」的魔法书。借由慈悲女神之力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
 1208,2078,"Contains the arcana STORM'S END, an INDIRECT spell that deals LIGHTNING damage to targets in an AREA with a chance to halve their TP.",记载着秘法「风暴終結」的魔法书。对范围内的目标造成雷属性伤害，并有几率使其TP减半的放射魔法。
-1209,2079,"Contains the arcana AURAHEAL, an INDIRECT spell that RESTORES HP in the AREA by radiating spiritual energy. Deals damage to UNDEAD.",记载着秘法「灵气治愈」的魔法书。散发灵力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
+1209,2079,"Contains the arcana AURAHEAL, an INDIRECT spell that RESTORES HP in the AREA by radiating spiritual energy. Deals damage to UNDEAD.",记载着秘法「灵气生命」的魔法书。散发灵力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
 1210,2080,"Contains the arcana SPIRIT BOMB, an INDIRECT spell that targets a stilled UNDEAD, EXORCISING and damaging nearby UNDEAD with LIGHT.",记载着秘法「灵力弹」的魔法书。以倒下的亡灵为目标，将其净化并以光属性伤害波及周围亡灵的放射魔法。
 1211,2081,"Contains the arcana PAINSIDE, a MISSILE spell that deals DARK damage to a SINGLE LIVING TARGET. Inflicts LIGHT AVERSE.",记载着秘法「苦痛波」的魔法书。对单一存活目标造成暗属性伤害的投射魔法，并附加光耐性下降。
 1212,2082,"Contains the arcana PAINSIDE II, a MISSILE spell that deals DARK damage to a SINGLE LIVING TARGET. Inflicts LIGHT AVERSE.",记载着秘法「苦痛波 II」的魔法书。对单一存活目标造成暗属性伤害的投射魔法，并附加光耐性下降。
@@ -1230,7 +1230,7 @@
 1229,2099,"Contains the arcana ACCELERATOR, an INDIRECT spell that sets the RT of a SINGLE TARGET to zero by drawing upon the knowledge of scholars from the abyss, allowing it to act immediately.",记载着秘法「加速器」的魔法书。汲取深渊学者的知识，将单一目标的RT归零使其立即行动的放射魔法。
 1230,2100,"Contains the arcana LANCET, an INDIRECT spell that transfers some of the caster's HP to a SINGLE TARGET.",记载着秘法「龙剑」的魔法书。将施法者的部分HP转移给单一目标的放射魔法。
 1231,2101,"Contains the arcana NIGHTMARE, an INDIRECT spell that deals DARK damage and may inflict SLEEP.",记载着秘法「梦魇」的魔法书。造成暗属性伤害并有几率附加睡眠的放射魔法。
-1232,2102,"Contains the arcana PALSY SKEIN, an INDIRECT spell that STUNS and STAGGERS a SINGLE TARGET with dark energy.",记载着秘法「麻痹暗丝」的魔法书。以暗黑能量对单一目标附加麻痹与踉跄的放射魔法。
+1232,2102,"Contains the arcana PALSY SKEIN, an INDIRECT spell that STUNS and STAGGERS a SINGLE TARGET with dark energy.",记载着秘法「麻痹暗丝」的魔法书。以暗黑能量对单一目标附加麻痹与回避降低的放射魔法。
 1233,2103,"Contains the arcana DECAY, an INDIRECT AREA spell that deals DARK damage and inflicts POISON/WEAKEN.",记载着秘法「腐朽」的魔法书。对范围内的目标造成暗属性伤害并附加中毒与攻击下降的放射魔法。
 1234,2104,"Contains the arcana DECAY II, an INDIRECT AREA spell that deals DARK damage and inflicts POISON/WEAKEN.",记载着秘法「腐朽 II」的魔法书。对范围内的目标造成暗属性伤害并附加中毒与攻击下降的放射魔法。
 1235,2105,"Contains the arcana DECAY, an INDIRECT spell that deals DARK damage and may inflict POISON/WEAKEN.",记载着秘法「腐朽」的魔法书。造成暗属性伤害并有几率附加中毒与攻击下降的放射魔法。

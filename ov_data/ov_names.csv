@@ -495,10 +495,10 @@
 494,796,Snow Blind,雪盲
 495,799,Bravery,勇气
 496,803,Balefire,灾火
-497,805,Allheal,全体治愈
-498,806,Allheal II,全体治愈 II
+497,805,Allheal,全体生命
+498,806,Allheal II,全体生命Ⅱ
 499,807,Storm's End,风暴终结
-500,808,Auraheal,灵气治愈
+500,808,Auraheal,灵气生命
 501,809,Spirit Bomb,灵力弹
 502,810,Painside,苦痛波
 503,811,Painside II,苦痛波 II
@@ -579,11 +579,11 @@
 578,924,Blaze of Glory,荣耀之焰
 579,927,Ahriman,阿里曼
 580,928,Refund,返还
-581,930,Heal +,治愈 +
+581,930,Heal +,生命 +
 582,931,Shoot,射击
 583,"932,1410",Windshot,疾风射击
 584,933,Burial,埋葬
-585,934,Heal ++,治愈 ++
+585,934,Heal ++,生命 ++
 586,"935,1409",Bullseye,正中靶心
 587,936,Remedy,疗伤
 588,939,Charge +,充能 +
@@ -603,8 +603,8 @@
 602,955,Wake Body,解除魅惑
 603,958,Innerve Body,解除麻痹
 604,"963,1763,2611",Meat Shield,肉盾
-605,967,Lifeline,生命线
-606,968,Full Lifeline,完全生命线
+605,967,Lifeline,无法战斗者复活
+606,968,Full Lifeline,无法战斗者完全复活
 607,"975,1482",Leyline,魔脉
 608,976,Leech,吸血
 609,"979,2432",Precision,精准
@@ -1017,10 +1017,10 @@
 1016,2073,Heal II Arcana,生命Ⅱ咒文书
 1017,2074,Balefire Arcana,災火咒文书
 1018,2075,Requiem Score,安魂曲乐谱
-1019,2076,Allheal Arcana,全体治愈咒文书
-1020,2077,Allheal II Arcana,全体治愈 II咒文书
+1019,2076,Allheal Arcana,全体生命咒文书
+1020,2077,Allheal II Arcana,全体生命Ⅱ咒文书
 1021,2078,Storm's End Arcana,风暴終結咒文书
-1022,2079,Auraheal Arcana,灵气治愈咒文书
+1022,2079,Auraheal Arcana,灵气生命咒文书
 1023,2080,Spirit Bomb Arcana,灵力弹咒文书
 1024,2081,Painside Arcana,苦痛波咒文书
 1025,2082,Painside II Arcana,苦痛波 II咒文书
