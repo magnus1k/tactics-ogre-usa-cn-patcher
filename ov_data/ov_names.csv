@@ -836,9 +836,9 @@
 835,1801,Focus Crystal,聚能水晶
 836,1802,Aphrodisiac,迷情药
 837,1803,Dragon Scroll,龙之卷轴
-838,1804,Arbiter Arcana,仲裁咒文书
+838,1804,Arbiter Arcana,仲裁者咒文书
 839,1805,Death March,死亡行军
-840,1806,Emmeth Arcana,真理咒文书
+840,1806,Emmeth Arcana,艾梅特咒文书
 841,1807,Stratovarius,斯特拉迪瓦里
 842,1808,Miasma Arcana,瘴气咒文书
 843,1809,Domination Scroll,支配卷轴
@@ -874,238 +874,238 @@
 873,1924,Primal Ice,原初寒冰
 874,1925,Primal Dawn,原初黎明
 875,1926,Primal Dusk,原初黄昏
-876,1933,Deadshot Arcana,死射咒文书
-877,1934,Deadshot II Arcana,死射咒文书 II
-878,1935,Deadshot III Arcana,死射咒文书 III
-879,1936,Deadshot IV Arcana,死射咒文书 IV
-880,1937,Tornado Arcana,龙卷咒文书
-881,1938,Tornado II Arcana,龙卷咒文书 II
-882,1939,Tornado III Arcana,龙卷咒文书 III
+876,1933,Deadshot Arcana,烈波咒文书
+877,1934,Deadshot II Arcana,烈波Ⅱ咒文书
+878,1935,Deadshot III Arcana,烈波Ⅲ咒文书
+879,1936,Deadshot IV Arcana,烈波Ⅳ咒文书
+880,1937,Tornado Arcana,暴风咒文书
+881,1938,Tornado II Arcana,暴风Ⅱ咒文书
+882,1939,Tornado III Arcana,暴风Ⅲ咒文书
 883,1940,Botany Primer,植物学入门
 884,1941,Sylphide Arcana,风精咒文书
-885,1942,Sylphide II Arcana,风精咒文书 II
-886,1943,Typhon Arcana,台风咒文书
+885,1942,Sylphide II Arcana,风精Ⅱ咒文书
+886,1943,Typhon Arcana,堤丰咒文书
 887,1944,Air Raid Arcana,空袭咒文书
-888,1945,Scathe Arcana,创伤咒文书
-889,1946,Scathe II Arcana,创伤咒文书 II
+888,1945,Scathe Arcana,溃滅咒文书
+889,1946,Scathe II Arcana,溃滅 II咒文书
 890,1947,Grace Arcana,恩典咒文书
 891,1948,Hover Draft Arcana,浮空气流咒文书
 892,1949,Headwind Arcana,逆风咒文书
 893,1950,Sky Burial Arcana,天葬咒文书
 894,1951,Magma Orb Arcana,熔岩球咒文书
-895,1952,Magma Orb II Arcana,熔岩球咒文书 II
-896,1953,Magma Orb III Arcana,熔岩球咒文书 III
-897,1954,Magma Orb IV Arcana,熔岩球咒文书 IV
-898,1955,Cragfall Arcana,落岩咒文书
-899,1956,Cragfall II Arcana,落岩咒文书 II
-900,1957,Cragfall III Arcana,落岩咒文书 III
+895,1952,Magma Orb II Arcana,熔岩球 II咒文书
+896,1953,Magma Orb III Arcana,熔岩球 III咒文书
+897,1954,Magma Orb IV Arcana,熔岩球 IV咒文书
+898,1955,Cragfall Arcana,巨岩咒文书
+899,1956,Cragfall II Arcana,巨岩Ⅱ咒文书
+900,1957,Cragfall III Arcana,巨岩Ⅲ咒文书
 901,1958,Geology Primer,地质学入门
 902,1959,Gnome Arcana,地精咒文书
-903,1960,Gnome II Arcana,地精咒文书 II
-904,1961,Graviton Arcana,引力波咒文书
+903,1960,Gnome II Arcana,地精Ⅱ咒文书
+904,1961,Graviton Arcana,重力子咒文书
 905,1962,Phase Shift Arcana,相位转移咒文书
-906,1963,Tremor Arcana,地动咒文书
-907,1964,Tremor II Arcana,地动咒文书 II
-908,1965,Bulwark Arcana,壁垒咒文书
-909,1966,Razorback Arcana,锐棘甲咒文书
+906,1963,Tremor Arcana,震颤咒文书
+907,1964,Tremor II Arcana,震颤 II咒文书
+908,1965,Bulwark Arcana,磐石壁垒咒文书
+909,1966,Razorback Arcana,棘背術咒文书
 910,1967,Lodestone Arcana,磁石咒文书
-911,1968,Petrifog Arcana,石化雾咒文书
-912,1969,Shocklance Arcana,雷枪咒文书
-913,1970,Shocklance II Arcana,雷枪咒文书 II
-914,1971,Shocklance III Arcana,雷枪咒文书 III
-915,1972,Shocklance IV Arcana,雷枪咒文书 IV
-916,1973,Thunderflare Arcana,雷闪咒文书
-917,1974,Thunderflare II Arcana,雷闪咒文书 II
-918,1975,Thunderflare III Arcana,雷闪咒文书 III
+911,1968,Petrifog Arcana,邪石咒文书
+912,1969,Shocklance Arcana,雷槍咒文书
+913,1970,Shocklance II Arcana,雷槍 II咒文书
+914,1971,Shocklance III Arcana,雷槍 III咒文书
+915,1972,Shocklance IV Arcana,雷槍 IV咒文书
+916,1973,Thunderflare Arcana,天裂咒文书
+917,1974,Thunderflare II Arcana,天裂Ⅱ咒文书
+918,1975,Thunderflare III Arcana,天裂Ⅲ咒文书
 919,1976,Hydrology Primer,水文学入门
-920,1977,Stormcrow Arcana,雷鸦咒文书
-921,1978,Stormcrow II Arcana,雷鸦咒文书 II
-922,1979,Arclite Arcana,电弧光咒文书
-923,1980,Storm Call Arcana,召雷术咒文书
-924,1981,Blitz Arcana,迅雷咒文书
-925,1982,Blitz II Arcana,迅雷咒文书 II
-926,1983,Galvanize Arcana,电激咒文书
-927,1984,Overcharge Arcana,过载咒文书
-928,1985,Stunbomb Arcana,震雷弹咒文书
-929,1986,Rattle Arcana,震颤咒文书
-930,1987,Aquablast Arcana,水爆咒文书
-931,1988,Aquablast II Arcana,水爆咒文书 II
-932,1989,Aquablast III Arcana,水爆咒文书 III
-933,1990,Aquablast IV Arcana,水爆咒文书 IV
-934,1991,Acid Rain Arcana,酸雨咒文书
-935,1992,Acid Rain II Arcana,酸雨咒文书 II
-936,1993,Acid Rain III Arcana,酸雨咒文书 III
+920,1977,Stormcrow Arcana,风暴鸦咒文书
+921,1978,Stormcrow II Arcana,风暴鸦 II咒文书
+922,1979,Arclite Arcana,電弧光咒文书
+923,1980,Storm Call Arcana,喚雷術咒文书
+924,1981,Blitz Arcana,雷击咒文书
+925,1982,Blitz II Arcana,雷击 II咒文书
+926,1983,Galvanize Arcana,雷升咒文书
+927,1984,Overcharge Arcana,過載咒文书
+928,1985,Stunbomb Arcana,電缚咒文书
+929,1986,Rattle Arcana,震慑咒文书
+930,1987,Aquablast Arcana,水塊咒文书
+931,1988,Aquablast II Arcana,水塊Ⅱ咒文书
+932,1989,Aquablast III Arcana,水塊Ⅲ咒文书
+933,1990,Aquablast IV Arcana,水塊Ⅳ咒文书
+934,1991,Acid Rain Arcana,魔雨咒文书
+935,1992,Acid Rain II Arcana,魔雨Ⅱ咒文书
+936,1993,Acid Rain III Arcana,魔雨Ⅲ咒文书
 937,1994,Volcanology Primer,火山学入门
 938,1995,Undine Arcana,水灵咒文书
-939,1996,Undine II Arcana,水灵咒文书 II
-940,1997,Tidal Wave Arcana,海啸咒文书
-941,1998,Star Ocean Arcana,星海咒文书
+939,1996,Undine II Arcana,水灵Ⅱ咒文书
+940,1997,Tidal Wave Arcana,巨浪咒文书
+941,1998,Star Ocean Arcana,星之海洋咒文书
 942,1999,Ripple Arcana,涟漪咒文书
-943,2000,Ripple II Arcana,涟漪咒文书 II
+943,2000,Ripple II Arcana,涟漪 II咒文书
 944,2001,Haze Arcana,迷雾咒文书
 945,2002,Purify Arcana,净化咒文书
 946,2003,Corrosion Arcana,腐蚀咒文书
-947,2004,Sludgebind Arcana,泥沼束缚咒文书
-948,2005,Sparksphere Arcana,火球咒文书
-949,2006,Sparksphere II Arcana,火球咒文书 II
-950,2007,Sparksphere III Arcana,火球咒文书 III
-951,2008,Sparksphere IV Arcana,火球咒文书 IV
-952,2009,Firestorm Arcana,烈焰风暴咒文书
-953,2010,Firestorm II Arcana,烈焰风暴咒文书 II
-954,2011,Firestorm III Arcana,烈焰风暴咒文书 III
+947,2004,Sludgebind Arcana,泥缚咒文书
+948,2005,Sparksphere Arcana,炎弹咒文书
+949,2006,Sparksphere II Arcana,炎弹Ⅱ咒文书
+950,2007,Sparksphere III Arcana,炎弹Ⅲ咒文书
+951,2008,Sparksphere IV Arcana,炎弹Ⅳ咒文书
+952,2009,Firestorm Arcana,紅蓮咒文书
+953,2010,Firestorm II Arcana,紅蓮Ⅱ咒文书
+954,2011,Firestorm III Arcana,紅蓮Ⅲ咒文书
 955,2012,Morphology Primer,形态学入门
 956,2013,Salamander Arcana,火精咒文书
-957,2014,Salamander II Arcana,火精咒文书 II
-958,2015,Supernova Arcana,超新星咒文书
+957,2014,Salamander II Arcana,火精Ⅱ咒文书
+958,2015,Supernova Arcana,灼光咒文书
 959,2016,Clear Skies Arcana,晴空咒文书
-960,2017,Blaze Arcana,炽焰咒文书
-961,2018,Blaze II Arcana,炽焰咒文书 II
+960,2017,Blaze Arcana,烈焰咒文书
+961,2018,Blaze II Arcana,烈焰 II咒文书
 962,2019,Enrage Arcana,激怒咒文书
 963,2020,Soulspark Arcana,灵火咒文书
-964,2021,Melta Arcana,熔毁咒文书
-965,2022,Brimstone Arcana,硫磺火咒文书
-966,2023,Impale Arcana,冰锥咒文书
-967,2024,Impale II Arcana,冰锥咒文书 II
-968,2025,Impale III Arcana,冰锥咒文书 III
-969,2026,Impale IV Arcana,冰锥咒文书 IV
+964,2021,Melta Arcana,熔融術咒文书
+965,2022,Brimstone Arcana,獄烟咒文书
+966,2023,Impale Arcana,穿刺咒文书
+967,2024,Impale II Arcana,穿刺 II咒文书
+968,2025,Impale III Arcana,穿刺 III咒文书
+969,2026,Impale IV Arcana,穿刺 IV咒文书
 970,2027,Avalanche Arcana,雪崩咒文书
-971,2028,Avalanche II Arcana,雪崩咒文书 II
-972,2029,Avalanche III Arcana,雪崩咒文书 III
+971,2028,Avalanche II Arcana,雪崩Ⅱ咒文书
+972,2029,Avalanche III Arcana,雪崩Ⅲ咒文书
 973,2030,Flashbang Manual,闪光弹手册
 974,2031,Wendigo Arcana,冰灵咒文书
-975,2032,Wendigo II Arcana,冰灵咒文书 II
-976,2033,Ice Requiem Arcana,冰霜安魂咒文书
+975,2032,Wendigo II Arcana,冰灵Ⅱ咒文书
+976,2033,Ice Requiem Arcana,波凍咒文书
 977,2034,Frozen Throne Arcana,冰封王座咒文书
-978,2035,Iceover Arcana,结冰咒文书
-979,2036,Iceover II Arcana,结冰咒文书 II
-980,2037,Solidify Arcana,凝固化咒文书
+978,2035,Iceover Arcana,冰碎咒文书
+979,2036,Iceover II Arcana,冰碎Ⅱ咒文书
+980,2037,Solidify Arcana,凝固咒文书
 981,2038,Winter Siege Arcana,寒冬围城咒文书
-982,2039,Frostbite Arcana,冻伤咒文书
-983,2040,Timestop Arcana,时间停止咒文书
-984,2041,Sunspear Arcana,日炎枪咒文书
-985,2042,Sunspear II Arcana,日炎枪咒文书 II
-986,2043,Sunspear III Arcana,日炎枪咒文书 III
+982,2039,Frostbite Arcana,凍傷咒文书
+983,2040,Timestop Arcana,時间停止咒文书
+984,2041,Sunspear Arcana,太陽槍咒文书
+985,2042,Sunspear II Arcana,太陽槍 II咒文书
+986,2043,Sunspear III Arcana,太陽槍 III咒文书
 987,2044,Celestial Aria Score,天界咏叹乐谱
 988,2045,Judgement Arcana,天裁咒文书
-989,2046,Judgement II Arcana,天裁咒文书 II
-990,2047,Judgement III Arcana,天裁咒文书 III
+989,2046,Judgement II Arcana,天裁Ⅱ咒文书
+990,2047,Judgement III Arcana,天裁Ⅲ咒文书
 991,2048,Tear Gas Manual,催泪弹手册
-992,2049,Wisp Arcana,光精咒文书
-993,2050,Wisp II Arcana,光精咒文书 II
-994,2051,Starion Arcana,星辉咒文书
-995,2052,Starion II Arcana,星辉咒文书 II
+992,2049,Wisp Arcana,光灵咒文书
+993,2050,Wisp II Arcana,光灵 II咒文书
+994,2051,Starion Arcana,星芒咒文书
+995,2052,Starion II Arcana,星芒 II咒文书
 996,2053,Exorcism Arcana,除灵咒文书
-997,2054,Exorcism II Arcana,除灵咒文书 II
-998,2055,Halo Arcana,光环咒文书
-999,2056,Halo II Arcana,光环咒文书 II
-1000,2057,Resolve Arcana,坚定咒文书
+997,2054,Exorcism II Arcana,除灵Ⅱ咒文书
+998,2055,Halo Arcana,光環咒文书
+999,2056,Halo II Arcana,光環 II咒文书
+1000,2057,Resolve Arcana,堅毅咒文书
 1001,2058,Haste Arcana,加速咒文书
-1002,2059,Dispel Arcana,驱散咒文书
-1003,2060,Mute Arcana,沉默咒文书
-1004,2061,Oblivion Arcana,忘却咒文书
+1002,2059,Dispel Arcana,解魔咒文书
+1003,2060,Mute Arcana,沈默咒文书
+1004,2061,Oblivion Arcana,遺忘咒文书
 1005,2062,Awaken Arcana,觉醒咒文书
-1006,2063,Cleanse Arcana,洁净咒文书
-1007,2064,Innervate Arcana,激活咒文书
-1008,2065,Liberate Arcana,解放咒文书
-1009,2066,Torana Arcana,托拉纳咒文书
+1006,2063,Cleanse Arcana,解毒咒文书
+1007,2064,Innervate Arcana,解痺咒文书
+1008,2065,Liberate Arcana,流刻咒文书
+1009,2066,Torana Arcana,托拉納咒文书
 1010,2067,Glaciology Primer,冰川学入门
-1011,2068,Unburden Arcana,减负咒文书
-1012,2069,Hearten Arcana,鼓舞咒文书
+1011,2068,Unburden Arcana,轻身咒文书
+1012,2069,Hearten Arcana,勇心咒文书
 1013,2070,Bravery Arcana,勇气咒文书
-1014,2071,Ease Arcana,舒缓咒文书
-1015,2072,Heal Arcana,回复咒文书
-1016,2073,Heal II Arcana,回复咒文书 II
-1017,2074,Balefire Arcana,邪火咒文书
+1014,2071,Ease Arcana,净化咒文书
+1015,2072,Heal Arcana,生命咒文书
+1016,2073,Heal II Arcana,生命Ⅱ咒文书
+1017,2074,Balefire Arcana,災火咒文书
 1018,2075,Requiem Score,安魂曲乐谱
-1019,2076,Allheal Arcana,群体回复咒文书
-1020,2077,Allheal II Arcana,群体回复咒文书 II
-1021,2078,Storm's End Arcana,止岚咒文书
-1022,2079,Auraheal Arcana,灵气回复咒文书
-1023,2080,Spirit Bomb Arcana,元气弹咒文书
-1024,2081,Painside Arcana,苦痛咒文书
-1025,2082,Painside II Arcana,苦痛咒文书 II
-1026,2083,Painside III Arcana,苦痛咒文书 III
-1027,2084,Painside IV Arcana,苦痛咒文书 IV
+1019,2076,Allheal Arcana,全体治愈咒文书
+1020,2077,Allheal II Arcana,全体治愈 II咒文书
+1021,2078,Storm's End Arcana,风暴終結咒文书
+1022,2079,Auraheal Arcana,灵气治愈咒文书
+1023,2080,Spirit Bomb Arcana,灵力弹咒文书
+1024,2081,Painside Arcana,苦痛波咒文书
+1025,2082,Painside II Arcana,苦痛波 II咒文书
+1026,2083,Painside III Arcana,苦痛波 III咒文书
+1027,2084,Painside IV Arcana,苦痛波 IV咒文书
 1028,2085,Dark Star Arcana,暗星咒文书
-1029,2086,Dark Star II Arcana,暗星咒文书 II
-1030,2087,Dark Star III Arcana,暗星咒文书 III
+1029,2086,Dark Star II Arcana,暗星 II咒文书
+1030,2087,Dark Star III Arcana,暗星 III咒文书
 1031,2088,Mustard Bomb Manual,芥子气弹手册
-1032,2089,Cerberos Arcana,暗精咒文书
-1033,2090,Cerberos II Arcana,暗精咒文书 II
-1034,2091,Hades Arcana,冥王咒文书
-1035,2092,Hades II Arcana,冥王咒文书 II
-1036,2093,Drain Heart Arcana,生命汲取咒文书
-1037,2094,Drain Mind Arcana,魔力汲取咒文书
-1038,2095,Drain Power Arcana,力量汲取咒文书
-1039,2096,Shadowfax Arcana,暗影步咒文书
-1040,2097,Shadowfax II Arcana,暗影步咒文书 II
+1032,2089,Cerberos Arcana,地獄犬咒文书
+1033,2090,Cerberos II Arcana,地獄犬 II咒文书
+1034,2091,Hades Arcana,哈迪斯咒文书
+1035,2092,Hades II Arcana,哈迪斯 II咒文书
+1036,2093,Drain Heart Arcana,吸精咒文书
+1037,2094,Drain Mind Arcana,吸魔咒文书
+1038,2095,Drain Power Arcana,吸能咒文书
+1039,2096,Shadowfax Arcana,影疾咒文书
+1040,2097,Shadowfax II Arcana,影疾 II咒文书
 1041,2098,Charge Arcana,充能咒文书
 1042,2099,Accelerator Arcana,加速器咒文书
-1043,2100,Lancet Arcana,柳叶刀咒文书
-1044,2101,Nightmare Arcana,噩梦咒文书
+1043,2100,Lancet Arcana,龙剑咒文书
+1044,2101,Nightmare Arcana,梦魇咒文书
 1045,2102,Palsy Skein Arcana,麻痹丝咒文书
 1046,"2103,2105",Decay Arcana,腐朽咒文书
 1047,2104,Decay II Arcana,腐朽咒文书 II
-1048,2106,Charm Arcana,魅惑咒文书
+1048,2106,Charm Arcana,幻惑咒文书
 1049,2107,Stasis Arcana,停滞咒文书
-1050,2108,Infesta Arcana,侵蚀咒文书
+1050,2108,Infesta Arcana,寄生疫咒文书
 1051,"2109,2112",Abyss Arcana,深渊咒文书
 1052,2110,Wormhole Arcana,虫洞咒文书
-1053,2111,Deadscream Arcana,死嚎咒文书
-1054,2113,Vortex Arcana,漩涡咒文书
-1055,2114,Vortex Cut Arcana,漩涡斩咒文书
+1053,2111,Deadscream Arcana,恐慌咒文书
+1054,2113,Vortex Arcana,弹雷咒文书
+1055,2114,Vortex Cut Arcana,旋风斬咒文书
 1056,2115,Terra Arcana,大地咒文书
-1057,2116,Terra Break Arcana,裂地咒文书
-1058,2117,Arc Arcana,电弧咒文书
-1059,2118,Arc Smash Arcana,电弧击咒文书
-1060,2119,Acid Arcana,强酸咒文书
+1057,2116,Terra Break Arcana,大地崩裂咒文书
+1058,2117,Arc Arcana,電弧咒文书
+1059,2118,Arc Smash Arcana,電弧粉碎咒文书
+1060,2119,Acid Arcana,酸液咒文书
 1061,2120,Acid Bite Arcana,酸蚀咬咒文书
-1062,2121,Flare Arcana,核爆咒文书
-1063,2122,Flare Spiral Arcana,炎旋咒文书
-1064,2123,Rime Arcana,白霜咒文书
-1065,2124,Rime Hew Arcana,霜斩咒文书
+1062,2121,Flare Arcana,耀斑咒文书
+1063,2122,Flare Spiral Arcana,耀斑螺旋咒文书
+1064,2123,Rime Arcana,寒霜咒文书
+1065,2124,Rime Hew Arcana,寒霜斬咒文书
 1066,2125,Aura Arcana,灵气咒文书
 1067,2126,Aura Blast Arcana,灵气爆咒文书
 1068,2127,Demon Arcana,恶魔咒文书
 1069,2128,Demon Rage Arcana,恶魔之怒咒文书
-1070,2130,Agony Arcana,极痛咒文书
-1071,2131,Springboard Arcana,跳板咒文书
-1072,2132,Teleport Arcana,传送咒文书
+1070,2130,Agony Arcana,劇痛咒文书
+1071,2131,Springboard Arcana,跳躍咒文书
+1072,2132,Teleport Arcana,转移咒文书
 1073,2134,Soul Harvest Arcana,灵魂收割咒文书
-1074,2135,Renewal Arcana,再生咒文书
-1075,2136,Protection Arcana,守护咒文书
-1076,2137,Spellguard Arcana,魔盾咒文书
+1074,2135,Renewal Arcana,HP回复咒文书
+1075,2136,Protection Arcana,防護咒文书
+1076,2137,Spellguard Arcana,魔防結界咒文书
 1077,2138,Discipline Arcana,戒律咒文书
-1078,2139,Blasphemy Arcana,亵渎咒文书
+1078,2139,Blasphemy Arcana,褻渎咒文书
 1079,2140,Warcraft Arcana,战技咒文书
-1080,2141,Thaumaturgy Arcana,奇术咒文书
-1081,2142,Holy Shield Arcana,圣盾咒文书
+1080,2141,Thaumaturgy Arcana,奇術咒文书
+1081,2142,Holy Shield Arcana,圣守咒文书
 1082,2143,Martyrdom Arcana,殉道咒文书
 1083,2145,Living Dead Arcana,活死人咒文书
-1084,2146,Banish Arcana,放逐咒文书
-1085,2147,Curse Arcana,诅咒咒文书
+1084,2146,Banish Arcana,救魂咒文书
+1085,2147,Curse Arcana,詛咒咒文书
 1086,2148,Frenzy Arcana,狂乱咒文书
-1087,2149,Rebuild Arcana,重构咒文书
-1088,2150,Tainted Love Arcana,污秽之爱咒文书
+1087,2149,Rebuild Arcana,重建咒文书
+1088,2150,Tainted Love Arcana,心奪咒文书
 1089,2153,Torment Arcana,折磨咒文书
-1090,2154,Life Force Arcana,生命力咒文书
-1091,2155,Putrify Arcana,腐化咒文书
-1092,2156,Putrify II Arcana,腐化咒文书 II
-1093,2157,Brainrot Arcana,蚀脑咒文书
-1094,2159,Black Plume Arcana,黑羽咒文书
-1095,2160,Styx Shift Arcana,冥河转移咒文书
+1090,2154,Life Force Arcana,生魔咒文书
+1091,2155,Putrify Arcana,活腐咒文书
+1092,2156,Putrify II Arcana,活腐Ⅱ咒文书
+1093,2157,Brainrot Arcana,衰弱咒文书
+1094,2159,Black Plume Arcana,黑翼咒文书
+1095,2160,Styx Shift Arcana,转送咒文书
 1096,2161,Arach Wisp Scroll,蛛灵卷轴
 1097,2162,Arach Spirit Scroll,蛛魂卷轴
 1098,2163,Arach Lord Scroll,蛛王卷轴
 1099,2164,Scythe Wisp Scroll,镰灵卷轴
 1100,2165,Scythe Spirit Scroll,镰魂卷轴
 1101,2166,Scythe Lord Scroll,镰王卷轴
-1102,2167,Barren Soul Arcana,枯魂咒文书
-1103,2168,Core Collapse Arcana,核心崩塌咒文书
+1102,2167,Barren Soul Arcana,荒芜之魂咒文书
+1103,2168,Core Collapse Arcana,核心坍縮咒文书
 1104,2169,Acid Cloud Arcana,酸云咒文书
 1105,2170,Grim Dawn Arcana,恐怖黎明咒文书
 1106,2171,Discharge Scroll,释魔卷轴
-1107,2172,Galaxy Stop Arcana,星系停止咒文书
+1107,2172,Galaxy Stop Arcana,銀河静止咒文书
 1108,2173,Shadow Scroll,影之卷轴
 1109,2175,Monkey Scroll,猿之卷轴
 1110,2176,Strider Scroll,踏水卷轴
