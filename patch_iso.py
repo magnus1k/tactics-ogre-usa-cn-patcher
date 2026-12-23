@@ -774,46 +774,36 @@ def patch_usa_eboot(raw_elf: bytes) -> bytes:
         raise ValueError("Unexpected instruction at EBOOT slot5 RVA 0x205AAC")
     struct.pack_into("<I", data, 0x205B6C, 0x2404FFFF)
 
-    # 2) Disable font VRAM eviction in get_evict_mask (RVA 0x204F90, file 0x205050):
-    #    Total font VRAM is only 790 KB (0x0413CB60..0x04200000), safely above every framebuffer.
-    if struct.unpack_from("<2I", data, 0x205050) != (0x27BDFFE0, 0xAFB00000):
-        raise ValueError("Unexpected instructions at EBOOT get_evict_mask RVA 0x204F90")
-    struct.pack_into("<2I", data, 0x205050, 0x03E00008, 0x00001025)
+    # 2) Keep get_evict_mask (RVA 0x204F90) intact so World Map blur & scene transitions safely
+    #    back up font VRAM pages to RAM instead of overwriting Page 2 / slot 0 with noise.
+    #    Clamp all 4 slot loops from 6 -> 5 (get_evict_mask, calc_evict_bytes, evict_fonts, restore_fonts)
+    #    because bit 0x20 (1<<5) is overloaded by 816(fmgr) and slot 5 shares slot 1's pages_arr/ge_list;
+    #    without clamping all 4 loops, evicting 816(fmgr) double-evicts & double-frees slot 1!
+    for rva, exp, rep in (
+        (0x205028, 0x2A840006, 0x2A840005),  # get_evict_mask:   slti a0, s4, 6 -> 5
+        (0x205124, 0x29660006, 0x29660005),  # calc_evict_bytes: slti a2, t3, 6 -> 5
+        (0x205324, 0x2A640006, 0x2A640005),  # evict_fonts:      slti a0, s3, 6 -> 5
+        (0x205514, 0x2A640006, 0x2A640005),  # restore_fonts:    slti a0, s3, 6 -> 5
+    ):
+        if struct.unpack_from("<I", data, ELF_LOAD0_OFFSET + rva)[0] != exp:
+            raise ValueError(f"Unexpected slot-loop bound at RVA 0x{rva:X}")
+        struct.pack_into("<I", data, ELF_LOAD0_OFFSET + rva, rep)
 
-    # 3) Hook epilogue of bind_font_slot (RVA 0x20393C, file 0x2039FC) -> reloc-free cave at RVA 0x204FE0
+    # 3) Hook epilogue of bind_font_slot (RVA 0x20393C) -> reloc-free cave inside build_font_ge_list (RVA 0x204C8C)
     #    Copies slot 1 (id=60) 64-byte descriptor to slot 5 (id=140) right after slot 1 binds.
-    #    Uses PC-relative bgezal to read the kernel-relocated offset from RVA 0x203930 (base-address independent
-    #    on both real PSP hardware CFWs and PPSSPP).
-    if struct.unpack_from("<2I", data, 0x2039FC) != (0x8FB00000, 0x8FB10004):
+    #    build_font_ge_list returns s0 (= g_fmgr + slot*64) in v0, avoiding `bgezal zero, +1`
+    #    (which PPSSPP 1.x legacy x86_64 JIT optimizes away without writing ra).
+    if struct.unpack_from("<2I", data, ELF_LOAD0_OFFSET + 0x20393C) != (0x8FB00000, 0x8FB10004):
         raise ValueError("Unexpected instructions at EBOOT bind_font_slot epilogue RVA 0x20393C")
-    struct.pack_into("<2I", data, 0x2039FC, 0x100005A8, 0x00000000)
+    struct.pack_into("<2I", data, ELF_LOAD0_OFFSET + 0x20393C, 0x100004D3, 0x00000000)  # b 0x204C8C; nop
 
-    cave_insns = [
-        0x24080001,  # 0x204FE0: addiu  t0, zero, 1
-        0x1608000C,  # 0x204FE4: bne    s0, t0, done (0x205018)
-        0x00000000,  # 0x204FE8: nop
-        0x04110001,  # 0x204FEC: bgezal zero, +1 (ra = runtime 0x204FF4)
-        0x00000000,  # 0x204FF0: nop
-        0x87E8E93C,  # 0x204FF4: lh     t0, -0x16C4(ra)  # kernel-relocated low16 of lw @ 0x203930
-        0x02284021,  # 0x204FF8: addu   t0, s1, t0       # &g_fmgr (works at any ELF load base)
-        0x8D080000,  # 0x204FFC: lw     t0, 0(t0)        # g_fmgr
-        0x24090040,  # 0x205000: addiu  t1, zero, 64     # 64 bytes (16 words)
-        0x2529FFFC,  # 0x205004: addiu  t1, t1, -4       # loop:
-        0x01095021,  # 0x205008: addu   t2, t0, t1
-        0x8D4B015C,  # 0x20500C: lw     t3, 0x015C(t2)   # slot 1
-        0x1520FFFC,  # 0x205010: bne    t1, zero, loop
-        0xAD4B025C,  # 0x205014: sw     t3, 0x025C(t2)   # slot 5 (delay slot)
-        0x8FB00000,  # 0x205018: lw     s0, 0(sp)        # done:
-        0x1000FA49,  # 0x20501C: b      0x203944
-        0x8FB10004,  # 0x205020: lw     s1, 4(sp)        # delay slot
-    ]
-    struct.pack_into(f"<{len(cave_insns)}I", data, 0x2050A0, *cave_insns)
-
-    # 4) Standard PSP GE TEXADDR0 font page switching (eliminates PPSSPP compat.ini / FakeMipmapChange):
-    #    Replaces all 14 dynamic GE_CMD_TEXLEVEL (0xC8) mipmap page switches with PC-relative `bal` calls
-    #    to a 24-word helper at RVA 0x205024..0x205084 (0 PRX relocation collisions) that emits inline
-    #    TEXBUFWIDTH0 (0xA8) + TEXADDR0 (0xA0) + TFLUSH (0xCB), and disables mipmapping in the static
-    #    font GE init list (TMODE maxMipmapLevel 7->0, TFILTER LINEAR_MIPMAP_NEAREST->LINEAR).
+    # 4) Standard PSP GE TEXADDR0 font page switching (works out-of-the-box on all PPSSPP versions & real PSP):
+    #    - Disables mipmapping in the static font GE init list (TMODE maxMipmapLevel 7->0, TFILTER LINEAR).
+    #    - Compacts build_font_ge_list tail (0x204C38..0x204C8C) to emit level 0 only, keep slot 5's ge_list
+    #      pointer in sync when slot 1 is rebuilt during evict/restore, and return s0 in v0.
+    #    - Places slot5_cave (0x204C8C..0x204CB8) and emit_font_page (0x204CB8..0x204D18, with write_tex0 at 0x204CE0)
+    #      entirely inside build_font_ge_list's freed tail (0 PRX reloc collisions, no other functions touched).
+    #    - Replaces all 14 dynamic GE_CMD_TEXLEVEL (0xC8) sites with PC-relative `bal 0x204CB8`.
     if struct.unpack_from("<I", data, ELF_LOAD0_OFFSET + 0x2B3A14)[0] != 0xC2070001:
         raise ValueError("Unexpected TMODE instruction at RVA 0x2B3A14")
     if struct.unpack_from("<I", data, ELF_LOAD0_OFFSET + 0x2B3A24)[0] != 0xC6000105:
@@ -821,14 +811,45 @@ def patch_usa_eboot(raw_elf: bytes) -> bytes:
     struct.pack_into("<I", data, ELF_LOAD0_OFFSET + 0x2B3A14, 0xC2000001)
     struct.pack_into("<I", data, ELF_LOAD0_OFFSET + 0x2B3A24, 0xC6000101)
 
-    if struct.unpack_from("<3I", data, ELF_LOAD0_OFFSET + 0x204CD4) != (0x254900B8, 0x00094E00, 0x35290909):
-        raise ValueError("Unexpected instructions in build_font_ge_list at RVA 0x204CD4")
-    if struct.unpack_from("<I", data, ELF_LOAD0_OFFSET + 0x204CF8)[0] != 0x1520FFD8:
-        raise ValueError("Unexpected loop branch in build_font_ge_list at RVA 0x204CF8")
-    struct.pack_into("<I", data, ELF_LOAD0_OFFSET + 0x204CC0, 0xAD00000C)  # sw zero, 12(t0) -> NOP
-    struct.pack_into("<I", data, ELF_LOAD0_OFFSET + 0x204CD0, 0xAD000010)  # sw zero, 16(t0) -> NOP
-    struct.pack_into("<3I", data, ELF_LOAD0_OFFSET + 0x204CD4, 0x3C09C800, 0x25290001, 0x00000000)  # TEXLEVEL=0
-    struct.pack_into("<I", data, ELF_LOAD0_OFFSET + 0x204CF8, 0x00000000)  # stop after page 0
+    if struct.unpack_from("<2I", data, ELF_LOAD0_OFFSET + 0x204C38) != (0x34070000, 0x9204013C):
+        raise ValueError("Unexpected instructions in build_font_ge_list tail at RVA 0x204C38")
+    build_ge_and_caves = [
+        # --- Compact build_font_ge_list tail (0x204C38..0x204C8C, 21 words) ---
+        0x8E060138,  # 0x204C38: lw    a2, 312(s0)        # pages_arr
+        0x10C0000A,  # 0x204C3C: beq   a2, zero, 0x204C68 # NULL guard for empty slots
+        0x00402825,  # 0x204C40: or    a1, v0, zero       # delay slot: a1 = list_ptr
+        0x8E080238,  # 0x204C44: lw    t0, 568(s0)        # slot(i+4).pages_arr
+        0x50C80001,  # 0x204C48: beql  a2, t0, 0x204C50   # if slot 1 -> slot 5 shares pages_arr
+        0xAE02021C,  # 0x204C4C: sw    v0, 540(s0)        #   sync slot 5's ge_list ptr (delay slot)
+        0x04110023,  # 0x204C50: bal   0x204CE0           # write_tex0(a1=list_ptr, a2=vram_addr)
+        0x8CC60010,  # 0x204C54: lw    a2, 16(a2)         # delay slot: a2 = vram_addr (Page 0)
+        0x3C04B800,  # 0x204C58: lui   a0, 0xB800
+        0x34840909,  # 0x204C5C: ori   a0, a0, 0x0909     # TEXSIZE0 (512x512)
+        0xACA40008,  # 0x204C60: sw    a0, 8(a1)
+        0x24A5000C,  # 0x204C64: addiu a1, a1, 12         # advance a1 past 3 commands
+        0x3C04CB00,  # 0x204C68: lui   a0, 0xCB00         # empty: TFLUSH
+        0xACA40000,  # 0x204C6C: sw    a0, 0(a1)
+        0x3C040B00,  # 0x204C70: lui   a0, 0x0B00         # RET
+        0xACA40004,  # 0x204C74: sw    a0, 4(a1)
+        0x02001025,  # 0x204C78: or    v0, s0, zero       # return slot ptr (g_fmgr + slot*64) in v0
+        0x8FB00000,  # 0x204C7C: lw    s0, 0(sp)
+        0x8FBF0004,  # 0x204C80: lw    ra, 4(sp)
+        0x03E00008,  # 0x204C84: jr    ra
+        0x27BD0010,  # 0x204C88: addiu sp, sp, 16
+        # --- slot5_cave (0x204C8C..0x204CB8, 11 words) ---
+        0x24080001,  # 0x204C8C: addiu t0, zero, 1
+        0x16080006,  # 0x204C90: bne   s0, t0, 0x204CAC
+        0x24090040,  # 0x204C94: addiu t1, zero, 64      # delay slot
+        0x2529FFFC,  # 0x204C98: addiu t1, t1, -4        # loop:
+        0x00495021,  # 0x204C9C: addu  t2, v0, t1        # v0 = g_fmgr + 0x40
+        0x8D4B011C,  # 0x204CA0: lw    t3, 0x011C(t2)    # slot 1
+        0x1520FFFC,  # 0x204CA4: bne   t1, zero, 0x204C98
+        0xAD4B021C,  # 0x204CA8: sw    t3, 0x021C(t2)    # slot 5 (delay slot)
+        0x8FB00000,  # 0x204CAC: lw    s0, 0(sp)         # done:
+        0x1000FB24,  # 0x204CB0: b     0x203944
+        0x8FB10004,  # 0x204CB4: lw    s1, 4(sp)         # delay slot
+    ]
+    struct.pack_into(f"<{len(build_ge_and_caves)}I", data, ELF_LOAD0_OFFSET + 0x204C38, *build_ge_and_caves)
 
     # Keep cur_slot (fmgr + 880) updated at the other two font-slot bind sites (0x20429C and 0x204324)
     if struct.unpack_from("<2I", data, ELF_LOAD0_OFFSET + 0x20429C) != (0x8CE800D4, 0x25080008):
@@ -847,7 +868,7 @@ def patch_usa_eboot(raw_elf: bytes) -> bytes:
         "<18I", data, ELF_LOAD0_OFFSET + 0x204324, 0xAC860370, *orig_4324[:16], 0x24C50008
     )
 
-    helper_rva = 0x205024
+    helper_rva = 0x204CB8
     emit_page_insns = [
         0x8C860370,  # lw    a2, 880(a0)      # cur_slot
         0x00063180,  # sll   a2, a2, 6        # cur_slot * 64
