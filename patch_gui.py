@@ -132,11 +132,6 @@ class PatcherApp(ttk.Frame):
         self.start_btn = ttk.Button(btn_frame, text="开始合成汉化 ISO", command=self._start_patch)
         self.start_btn.grid(row=0, column=0, padx=(0, 8), ipadx=12, ipady=4)
 
-        self.compat_btn = ttk.Button(
-            btn_frame, text="一键配置 PPSSPP compat.ini", command=self._configure_compat_ini
-        )
-        self.compat_btn.grid(row=0, column=1, padx=(0, 8), ipadx=8, ipady=4)
-
         self.help_btn = ttk.Button(btn_frame, text="EBOOT 导出说明", command=self._show_eboot_help)
         self.help_btn.grid(row=0, column=3, ipadx=6, ipady=4)
 
@@ -257,7 +252,6 @@ class PatcherApp(ttk.Frame):
         self.is_running = running
         state = "disabled" if running else "normal"
         self.start_btn.configure(state=state)
-        self.compat_btn.configure(state=state)
         self.rb_vanilla.configure(state=state)
         self.rb_ov.configure(state=state)
 
@@ -335,7 +329,7 @@ class PatcherApp(ttk.Frame):
                     messagebox.showinfo(
                         "合成成功",
                         f"汉化版 ISO 已生成并通过全部 22 个文件的 SHA-256 校验：\n{payload}\n\n"
-                        "如在 PPSSPP 中游玩，请点击「一键配置 PPSSPP compat.ini」启用多页字库兼容。",
+                        "已内置免 compat.ini 字体补丁，PPSSPP（PC / 手机端）与 PSP 实机均可直接开箱游玩！",
                     )
                 elif kind == "error":
                     self.status_var.set("合成失败，请查看下方日志。")
@@ -345,38 +339,6 @@ class PatcherApp(ttk.Frame):
         except queue.Empty:
             pass
         self.after(80, self._poll_queue)
-
-    def _configure_compat_ini(self) -> None:
-        folder = filedialog.askdirectory(title="选择 PPSSPP 安装根目录（包含 memstick 或 assets 文件夹）")
-        if not folder:
-            return
-        root = Path(folder)
-        target = root / "memstick" / "PSP" / "SYSTEM" / "compat.ini"
-        try:
-            target.parent.mkdir(parents=True, exist_ok=True)
-            content = target.read_text(encoding="utf-8") if target.exists() else ""
-            if re.search(r"^\s*ULUS10565\s*=\s*true\b", content, re.IGNORECASE | re.MULTILINE):
-                messagebox.showinfo("已配置", f"{target}\n中已包含 ULUS10565 = true，无需重复写入。")
-                return
-
-            if "[FakeMipmapChange]" in content:
-                updated = content.replace(
-                    "[FakeMipmapChange]",
-                    "[FakeMipmapChange]\nULUS10565 = true",
-                    1,
-                )
-            else:
-                sep = "\n\n" if content and not content.endswith("\n\n") else ""
-                updated = content + sep + "[FakeMipmapChange]\nULUS10565 = true\n"
-
-            target.write_text(updated, encoding="utf-8")
-            self._append_log(f"[PPSSPP] 已写入多页字库兼容配置 -> {target}\n")
-            messagebox.showinfo(
-                "配置完成",
-                f"已成功写入：\n{target}\n\n请重启 PPSSPP 使配置生效。",
-            )
-        except Exception as exc:
-            messagebox.showerror("写入失败", f"无法写入 compat.ini：\n{exc}")
 
     def _show_eboot_help(self) -> None:
         messagebox.showinfo(

@@ -13,6 +13,9 @@
 - **双版本一键支持（仅需 2 个 ISO）**：
   - **原版美版模式（Vanilla USA）**：100% 保留美版数值、职业、装备、技能与事件脚本。
   - **One Vision v1.11d 模式**：100% 保留 OV v1.11d 全部 41 张平衡/机制表、战斗配置与菜单结构，内置 **2,897 条 OV 专属中文译文**（装备、技能、职业含全部 33 条僵尸化分支、菜单、德尼布商店日程，0 英文回退）。
+- **免 `compat.ini` 全平台开箱即玩**：
+  - 将游戏字体引擎全部 14 处多页字库切换从非常规的 Mipmap 级别切换（`GE_CMD_TEXLEVEL`）重写为标准 PSP GE 纹理绑定（`TEXBUFWIDTH0 + TEXADDR0 + TFLUSH`）并关闭字体 Mipmap。
+  - **无需修改任何 PPSSPP `compat.ini` 配置**，Windows / macOS / Linux / Android / iOS 全平台 PPSSPP 与 PSP 实机均可直接开箱清晰显示全部 3 页中文字库。
 - **动态字库扩展 + 零显存开销优化（OV 模式）**：
   - 在 WGF 2,682 字库基础上动态扩展 **216 个新汉字**（共 `2,898 / 3,072`），使用开源思源黑体预渲染点阵（跨平台 Windows / macOS / Linux 像素一致，不依赖系统字体）。
   - 通过 EBOOT 补丁令 `slot 5`（`id=140`）共享 `slot 1`（`id=60`）纹理，总字体显存仅占 **790 KB**，新建角色、战斗、大地图教学、商店与转职界面全场景稳定显示。
@@ -45,7 +48,7 @@
 
 - **已安装 Python 3.10+**：直接双击 `run_patch.bat` 或运行 `python patch_gui.py`。
 - **免安装 Windows 版**：从仓库右侧 **Releases** 页面下载 `TacticsOgre-USA-CN-Patcher-win64.zip`，解压后双击 `TacticsOgre-USA-CN-Patcher.exe` 运行即可（由 GitHub Actions 自动编译）。
-- 在界面顶部选择 **「原版美版 (Vanilla USA)」** 或 **「One Vision v1.11d 改版」**，依次选中对应 ISO 与 WGF 汉化 ISO，点击 **「开始合成汉化 ISO」** 即可；完成后可直接点击 **「一键配置 PPSSPP compat.ini」** 自动完成模拟器字库兼容设置。
+- 在界面顶部选择 **「原版美版 (Vanilla USA)」** 或 **「One Vision v1.11d 改版」**，依次选中对应 ISO 与 WGF 汉化 ISO，点击 **「开始合成汉化 ISO」** 即可；成品 ISO 在 PC / 手机端 PPSSPP 与 PSP 实机上均可直接开箱游玩，无需额外配置。
 
 ### 方式二：命令行
 
@@ -73,28 +76,11 @@ python patch_iso.py --ov \
 
 ---
 
-## PPSSPP 必做配置（重要！）
-
-游戏使用 PSP GE 同尺寸多级 Mipmap 存放 3 页中文字库。实机 PSP 原生支持，但 **PPSSPP 官方默认仅对日版 `ULJM05753` 开启了 `FakeMipmapChange`，未对美版 `ULUS10565` 开启**。
-
-如果不开启该选项，第 2/3 页汉字会出现错位或黑块。请将本仓库提供的 [`compat.ini`](compat.ini) 中的以下内容添加到你的 PPSSPP 配置中：
-- 推荐位置：`PPSSPP\memstick\PSP\SYSTEM\compat.ini`（若文件不存在可新建，升级 PPSSPP 不会覆盖）
-- 或 `PPSSPP\assets\compat.ini` 的 `[FakeMipmapChange]` 段下
-
-```ini
-[FakeMipmapChange]
-ULUS10565 = true
-```
-
-修改保存后**完全重启 PPSSPP** 即可生效。
-
----
-
 ## 迁移内容明细
 
 | 文件 | 迁移说明 |
 | :--- | :--- |
-| `SYSDIR/EBOOT.BIN` | CJK 自动折行（`0x220724`）+ 字体纹理池 1 MB → 1.5 MB；OV 模式额外打入 `slot 5` 共享 `slot 1` 补丁（总显存 790 KB） |
+| `SYSDIR/EBOOT.BIN` | CJK 自动折行（`0x220724`）+ 字体纹理池 1 MB → 1.5 MB + `slot 5` 共享 `slot 1` 显存补丁（总显存 790 KB）+ 标准 `TEXADDR0` 多页字库切换（全平台免 `compat.ini`） |
 | `USRDIR/0258.BIN` | WGF 2,682 字库 + 合并 `id=20` 调色板；OV 模式动态扩展至 2,898 字（512×512 Page 2） |
 | `USRDIR/0000.BIN` | 同步预载包（`600:5` 字库、`500:10241` 菜单、`900:10`、`900:20`） |
 | `USRDIR/03E8.BIN` | 6 张战斗/装备/技能/职业文本表（OV 模式合并 2,897 条专属译文与全部 33 条僵尸化描述）；41 张数值表 100% 保留 |

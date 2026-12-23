@@ -809,6 +809,109 @@ def patch_usa_eboot(raw_elf: bytes) -> bytes:
     ]
     struct.pack_into(f"<{len(cave_insns)}I", data, 0x2050A0, *cave_insns)
 
+    # 4) Standard PSP GE TEXADDR0 font page switching (eliminates PPSSPP compat.ini / FakeMipmapChange):
+    #    Replaces all 14 dynamic GE_CMD_TEXLEVEL (0xC8) mipmap page switches with PC-relative `bal` calls
+    #    to a 24-word helper at RVA 0x205024..0x205084 (0 PRX relocation collisions) that emits inline
+    #    TEXBUFWIDTH0 (0xA8) + TEXADDR0 (0xA0) + TFLUSH (0xCB), and disables mipmapping in the static
+    #    font GE init list (TMODE maxMipmapLevel 7->0, TFILTER LINEAR_MIPMAP_NEAREST->LINEAR).
+    if struct.unpack_from("<I", data, ELF_LOAD0_OFFSET + 0x2B3A14)[0] != 0xC2070001:
+        raise ValueError("Unexpected TMODE instruction at RVA 0x2B3A14")
+    if struct.unpack_from("<I", data, ELF_LOAD0_OFFSET + 0x2B3A24)[0] != 0xC6000105:
+        raise ValueError("Unexpected TFILTER instruction at RVA 0x2B3A24")
+    struct.pack_into("<I", data, ELF_LOAD0_OFFSET + 0x2B3A14, 0xC2000001)
+    struct.pack_into("<I", data, ELF_LOAD0_OFFSET + 0x2B3A24, 0xC6000101)
+
+    if struct.unpack_from("<3I", data, ELF_LOAD0_OFFSET + 0x204CD4) != (0x254900B8, 0x00094E00, 0x35290909):
+        raise ValueError("Unexpected instructions in build_font_ge_list at RVA 0x204CD4")
+    if struct.unpack_from("<I", data, ELF_LOAD0_OFFSET + 0x204CF8)[0] != 0x1520FFD8:
+        raise ValueError("Unexpected loop branch in build_font_ge_list at RVA 0x204CF8")
+    struct.pack_into("<I", data, ELF_LOAD0_OFFSET + 0x204CC0, 0xAD00000C)  # sw zero, 12(t0) -> NOP
+    struct.pack_into("<I", data, ELF_LOAD0_OFFSET + 0x204CD0, 0xAD000010)  # sw zero, 16(t0) -> NOP
+    struct.pack_into("<3I", data, ELF_LOAD0_OFFSET + 0x204CD4, 0x3C09C800, 0x25290001, 0x00000000)  # TEXLEVEL=0
+    struct.pack_into("<I", data, ELF_LOAD0_OFFSET + 0x204CF8, 0x00000000)  # stop after page 0
+
+    # Keep cur_slot (fmgr + 880) updated at the other two font-slot bind sites (0x20429C and 0x204324)
+    if struct.unpack_from("<2I", data, ELF_LOAD0_OFFSET + 0x20429C) != (0x8CE800D4, 0x25080008):
+        raise ValueError("Unexpected instructions at font bind site RVA 0x20429C")
+    struct.pack_into("<2I", data, ELF_LOAD0_OFFSET + 0x20429C, 0xACE60370, 0x25280008)
+
+    orig_4324 = list(struct.unpack_from("<18I", data, ELF_LOAD0_OFFSET + 0x204324))
+    if (orig_4324[0], orig_4324[15], orig_4324[16], orig_4324[17]) != (
+        0x00063180,
+        0xACC50004,
+        0x8C8500D4,
+        0x24A50008,
+    ):
+        raise ValueError("Unexpected instructions at font bind site RVA 0x204324")
+    struct.pack_into(
+        "<18I", data, ELF_LOAD0_OFFSET + 0x204324, 0xAC860370, *orig_4324[:16], 0x24C50008
+    )
+
+    helper_rva = 0x205024
+    emit_page_insns = [
+        0x8C860370,  # lw    a2, 880(a0)      # cur_slot
+        0x00063180,  # sll   a2, a2, 6        # cur_slot * 64
+        0x00863021,  # addu  a2, a0, a2       # fmgr + cur_slot * 64
+        0x8CC60138,  # lw    a2, 312(a2)      # pages_arr
+        0x00052940,  # sll   a1, a1, 5        # page * 32
+        0x00C53021,  # addu  a2, a2, a1       # &pages_arr[page]
+        0x8CC60010,  # lw    a2, 16(a2)       # vram_addr
+        0x8C8500D4,  # lw    a1, 212(a0)      # dl_ptr
+        0x24A10008,  # addiu at, a1, 8        # dl_ptr + 8
+        0xAC8100D4,  # sw    at, 212(a0)      # fmgr->dl_ptr = dl_ptr + 8
+        0x00062602,  # srl   a0, a2, 24       # vram >> 24
+        0x3084000F,  # andi  a0, a0, 0x0F     # (vram >> 24) & 0xF
+        0x3484A800,  # ori   a0, a0, 0xA800   # 0x0000A80X
+        0x00042400,  # sll   a0, a0, 16       # 0xA80X0000
+        0x34840200,  # ori   a0, a0, 0x0200   # TEXBUFWIDTH0 (bufw=512)
+        0xACA40000,  # sw    a0, 0(a1)
+        0x00063200,  # sll   a2, a2, 8
+        0x00063202,  # srl   a2, a2, 8        # vram & 0xFFFFFF
+        0x3C01A000,  # lui   at, 0xA000
+        0x00C13025,  # or    a2, a2, at       # TEXADDR0
+        0xACA60004,  # sw    a2, 4(a1)
+        0x3C01CB00,  # lui   at, 0xCB00       # TFLUSH
+        0x03E00008,  # jr    ra
+        0xACA10008,  # sw    at, 8(a1)        # delay slot
+    ]
+    struct.pack_into(f"<{len(emit_page_insns)}I", data, ELF_LOAD0_OFFSET + helper_rva, *emit_page_insns)
+
+    reg_num = {"a0": 4, "a1": 5, "t1": 9, "s0": 16, "s1": 17, "s3": 19, "s5": 21}
+    page_switch_sites = [
+        (0x2067E4, 0x2067FC, "s3", "s0", None),
+        (0x206BFC, 0x206C14, "s3", "s0", None),
+        (0x2085FC, 0x208618, "s1", "s0", 0x8FA70090),
+        (0x209C64, 0x209C80, "s1", "s0", 0x8FA70090),
+        (0x20A488, 0x20A4A0, "s1", "s5", None),
+        (0x20A9B0, 0x20A9C8, "s1", "s5", None),
+        (0x20C4CC, 0x20C4E8, "s1", "s0", 0x8FA60068),
+        (0x20DC24, 0x20DC3C, "s1", "s0", None),
+        (0x20F810, 0x20F828, "s1", "s0", None),
+        (0x210F00, 0x210F18, "s1", "s0", None),
+        (0x212C1C, 0x212C34, "s1", "s0", None),
+        (0x21448C, 0x2144A4, "s1", "t1", None),
+        (0x219B08, 0x219B20, "s1", "s0", None),
+        (0x21B298, 0x21B2B0, "s1", "s0", None),
+    ]
+    for bnel_pc, sw_pc, fmgr_reg, page_reg, extra in page_switch_sites:
+        nwords = (sw_pc - bnel_pc) // 4 + 1
+        orig = list(struct.unpack_from(f"<{nwords}I", data, ELF_LOAD0_OFFSET + bnel_pc))
+        if (orig[0] >> 26) != 21 or orig[-1] != 0xAC850000:
+            raise ValueError(f"Unexpected font page-switch instructions at RVA 0x{bnel_pc:X}")
+        if extra is not None and extra not in orig:
+            raise ValueError(f"Expected scheduled load 0x{extra:08X} missing at RVA 0x{bnel_pc:X}")
+        bal_diff = (helper_rva - (bnel_pc + 8)) >> 2
+        patched = [
+            (reg_num[fmgr_reg] << 21) | (4 << 11) | 0x25,  # or a0, fmgr_reg, zero
+            (1 << 26) | (0x11 << 16) | (bal_diff & 0xFFFF),  # bal emit_font_page
+            (reg_num[page_reg] << 21) | (5 << 11) | 0x25,  # or a1, page_reg, zero (delay slot)
+        ]
+        if extra is not None:
+            patched.append(extra)
+        while len(patched) < nwords:
+            patched.append(0x00000000)
+        struct.pack_into(f"<{nwords}I", data, ELF_LOAD0_OFFSET + bnel_pc, *patched)
+
     return bytes(data)
 
 
@@ -1132,7 +1235,7 @@ def build_patched_iso(usa_iso: Path, wgf_iso: Path, out_iso: Path, eboot_path: P
         pack_iso_overlay(usa_iso, out_iso, overlays)
 
     print(f"\nSUCCESS: {out_iso} ({out_iso.stat().st_size:,} bytes)")
-    print("Reminder for PPSSPP users: ensure [FakeMipmapChange] -> ULUS10565 = true is in compat.ini.")
+    print("Ready to play on PPSSPP (PC / Android / iOS, no compat.ini needed) and real PSP hardware!")
 
 
 def main() -> int:
