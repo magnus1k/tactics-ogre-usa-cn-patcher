@@ -368,44 +368,8 @@ def rebuild_xlce_generic(tbl: bytes, row_overrides: dict[tuple[int, int], bytes]
 
 
 def patch_ov_eboot(dec_eboot: bytes) -> bytes:
-    """Apply clean USA EBOOT patches + zero-VRAM-overhead slot5->slot1 sharing (790 KB total VRAM)."""
-    eb_buf = bytearray(pi.patch_usa_eboot(dec_eboot))
-
-    # 1) Disable separate allocation for slot 5 (id=140) at RVA 0x205AAC (file 0x205B6C):
-    #    ori a0, zero, 140 -> addiu a0, zero, -1 (saves 393 KB VRAM + 356 KB in 0000.BIN)
-    if struct.unpack_from("<I", eb_buf, 0x205B6C)[0] != 0x3404008C:
-        raise ValueError("Unexpected instruction at EBOOT slot5 RVA 0x205AAC")
-    struct.pack_into("<I", eb_buf, 0x205B6C, 0x2404FFFF)
-
-    # 2) Disable font VRAM eviction in get_evict_mask (RVA 0x204F90, file 0x205050):
-    #    Total font VRAM is only 790 KB (0x0413CB60..0x04200000), safely above every framebuffer.
-    if struct.unpack_from("<2I", eb_buf, 0x205050) != (0x27BDFFE0, 0xAFB00000):
-        raise ValueError("Unexpected instructions at EBOOT get_evict_mask RVA 0x204F90")
-    struct.pack_into("<2I", eb_buf, 0x205050, 0x03E00008, 0x00001025)
-
-    # 3) Hook epilogue of bind_font_slot (RVA 0x20393C, file 0x2039FC) -> reloc-free cave at RVA 0x204FE0
-    #    Copies slot 1 (id=60) 64-byte descriptor to slot 5 (id=140) right after slot 1 binds.
-    if struct.unpack_from("<2I", eb_buf, 0x2039FC) != (0x8FB00000, 0x8FB10004):
-        raise ValueError("Unexpected instructions at EBOOT bind_font_slot epilogue RVA 0x20393C")
-    struct.pack_into("<2I", eb_buf, 0x2039FC, 0x100005A8, 0x00000000)
-
-    cave_insns = [
-        0x24080001,  # 0x204FE0: addiu t0, zero, 1
-        0x16080008,  # 0x204FE4: bne   s0, t0, done (0x205008)
-        0x00000000,  # 0x204FE8: nop
-        0x8E287A00,  # 0x204FEC: lw    t0, 0x7A00(s1)   # fmgr (s1=0x08AB0000 -> 0x08AB7A00!)
-        0x24090040,  # 0x204FF0: addiu t1, zero, 64     # 64 bytes (16 words)
-        0x2529FFFC,  # 0x204FF4: addiu t1, t1, -4       # loop:
-        0x01095021,  # 0x204FF8: addu  t2, t0, t1
-        0x8D4B015C,  # 0x204FFC: lw    t3, 0x015C(t2)   # slot 1
-        0x1520FFFC,  # 0x205000: bne   t1, zero, loop
-        0xAD4B025C,  # 0x205004: sw    t3, 0x025C(t2)   # slot 5 (delay slot)
-        0x8FB00000,  # 0x205008: lw    s0, 0(sp)        # done:
-        0x1000FA4D,  # 0x20500C: b     0x203944
-        0x8FB10004,  # 0x205010: lw    s1, 4(sp)        # delay slot
-    ]
-    struct.pack_into(f"<{len(cave_insns)}I", eb_buf, 0x2050A0, *cave_insns)
-    return bytes(eb_buf)
+    """Apply clean USA EBOOT patches (word-wrap + 1.5 MB pool + reloc-free 790 KB slot5->slot1 sharing)."""
+    return pi.patch_usa_eboot(dec_eboot)
 
 
 def build_ov_patched_iso(ov_iso: Path, wgf_iso: Path, out_iso: Path, eboot_path: Path | None) -> None:
@@ -779,8 +743,7 @@ def build_ov_patched_iso(ov_iso: Path, wgf_iso: Path, out_iso: Path, eboot_path:
             else:
                 off, sz = wft[600]["files"][fid]
                 fid_payloads[fid] = wgf_0258[off : off + sz]
-        off13, sz13 = oft[600]["files"][13]
-        fid_payloads[13] = ov_0258[off13 : off13 + sz13]
+        fid_payloads[13] = new_id60
 
         new_0258 = bytearray()
         for fid in range(5, 14):

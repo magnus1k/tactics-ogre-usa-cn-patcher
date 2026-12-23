@@ -768,6 +768,47 @@ def patch_usa_eboot(raw_elf: bytes) -> bytes:
             raise ValueError(f"Unexpected instruction at font-pool RVA 0x{rva:X}: 0x{cur:08X} != 0x{exp:08X}")
         struct.pack_into("<I", data, off, rep)
 
+    # 1) Disable separate allocation for slot 5 (id=140) at RVA 0x205AAC (file 0x205B6C):
+    #    ori a0, zero, 140 -> addiu a0, zero, -1 (saves 393 KB VRAM + 356 KB in 0000.BIN)
+    if struct.unpack_from("<I", data, 0x205B6C)[0] != 0x3404008C:
+        raise ValueError("Unexpected instruction at EBOOT slot5 RVA 0x205AAC")
+    struct.pack_into("<I", data, 0x205B6C, 0x2404FFFF)
+
+    # 2) Disable font VRAM eviction in get_evict_mask (RVA 0x204F90, file 0x205050):
+    #    Total font VRAM is only 790 KB (0x0413CB60..0x04200000), safely above every framebuffer.
+    if struct.unpack_from("<2I", data, 0x205050) != (0x27BDFFE0, 0xAFB00000):
+        raise ValueError("Unexpected instructions at EBOOT get_evict_mask RVA 0x204F90")
+    struct.pack_into("<2I", data, 0x205050, 0x03E00008, 0x00001025)
+
+    # 3) Hook epilogue of bind_font_slot (RVA 0x20393C, file 0x2039FC) -> reloc-free cave at RVA 0x204FE0
+    #    Copies slot 1 (id=60) 64-byte descriptor to slot 5 (id=140) right after slot 1 binds.
+    #    Uses PC-relative bgezal to read the kernel-relocated offset from RVA 0x203930 (base-address independent
+    #    on both real PSP hardware CFWs and PPSSPP).
+    if struct.unpack_from("<2I", data, 0x2039FC) != (0x8FB00000, 0x8FB10004):
+        raise ValueError("Unexpected instructions at EBOOT bind_font_slot epilogue RVA 0x20393C")
+    struct.pack_into("<2I", data, 0x2039FC, 0x100005A8, 0x00000000)
+
+    cave_insns = [
+        0x24080001,  # 0x204FE0: addiu  t0, zero, 1
+        0x1608000C,  # 0x204FE4: bne    s0, t0, done (0x205018)
+        0x00000000,  # 0x204FE8: nop
+        0x04110001,  # 0x204FEC: bgezal zero, +1 (ra = runtime 0x204FF4)
+        0x00000000,  # 0x204FF0: nop
+        0x87E8E93C,  # 0x204FF4: lh     t0, -0x16C4(ra)  # kernel-relocated low16 of lw @ 0x203930
+        0x02284021,  # 0x204FF8: addu   t0, s1, t0       # &g_fmgr (works at any ELF load base)
+        0x8D080000,  # 0x204FFC: lw     t0, 0(t0)        # g_fmgr
+        0x24090040,  # 0x205000: addiu  t1, zero, 64     # 64 bytes (16 words)
+        0x2529FFFC,  # 0x205004: addiu  t1, t1, -4       # loop:
+        0x01095021,  # 0x205008: addu   t2, t0, t1
+        0x8D4B015C,  # 0x20500C: lw     t3, 0x015C(t2)   # slot 1
+        0x1520FFFC,  # 0x205010: bne    t1, zero, loop
+        0xAD4B025C,  # 0x205014: sw     t3, 0x025C(t2)   # slot 5 (delay slot)
+        0x8FB00000,  # 0x205018: lw     s0, 0(sp)        # done:
+        0x1000FA49,  # 0x20501C: b      0x203944
+        0x8FB10004,  # 0x205020: lw     s1, 4(sp)        # delay slot
+    ]
+    struct.pack_into(f"<{len(cave_insns)}I", data, 0x2050A0, *cave_insns)
+
     return bytes(data)
 
 
@@ -828,13 +869,11 @@ def build_patched_iso(usa_iso: Path, wgf_iso: Path, out_iso: Path, eboot_path: P
         usa_block_map[20] = bytes(merged_id20)
 
         usa_order = [0, 100, 20, 30, 40, 60, 90, 140, 50, 10, 120, 130]
-        keep_usa_ids = {10, 20, 120}
+        keep_usa_ids = {10, 20, 120, 140}
         new_f5_blocks = []
         for tid in usa_order:
             if tid in keep_usa_ids:
                 new_f5_blocks.append((tid, usa_block_map[tid]))
-            elif tid == 140:
-                new_f5_blocks.append((140, wgf_block_map[60]))
             else:
                 new_f5_blocks.append((tid, wgf_block_map[tid]))
         new_f5 = pack_600_5(new_f5_blocks)

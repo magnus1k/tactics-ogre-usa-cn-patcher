@@ -1068,7 +1068,7 @@
 1067,1937,"Contains the arcana DISPEL, an INDIRECT AREA spell that strips ENEMIES of their READIED SKILL and one random BUFF, while removing a single DEBUFF from ALLIES.",记载着秘法「解魔」，一种范围放射魔法，剥除敌人的已就绪技能与一项随机正面状态，同时清除友军的一项负面状态。
 1068,1938,"Contains the arcana TORNADO II, an INDIRECT spell that deals AIR damage in an AREA. Inflicts EARTH AVERSE.",记载着秘法「暴风Ⅱ」，一种放射魔法，对范围内造成风属性伤害，并附加土属性弱点。
 1069,1939,"Contains the arcana TORNADO III, an INDIRECT spell that deals AIR damage in an AREA. Inflicts EARTH AVERSE.",记载着秘法「暴风Ⅲ」，一种放射魔法，对范围内造成风属性伤害，并附加土属性弱点。
-1070,1940,Reveals the secrets of WIND BLADE geomancy. A spell that deals AIR damage in an AREA and can reset the TP of its targets. Usable only on GRASS tiles.,揭示「风刃」风水术的奥义。对范围内造成风属性伤害并有几率重置目标TP的魔法。仅限在草地地形使用。
+1070,1940,Reveals the secrets of WIND BLADE geomancy. A spell that deals AIR damage in an AREA and can reset the TP of its targets. Usable only on GRASS tiles.,揭示「疾风刃」风水术的奥义。对范围内造成风属性伤害并有几率重置目标TP的魔法。仅限在草地地形使用。
 1071,1941,"Contains the arcana SYLPHIDE, an INDIRECT spell that repeatedly deals AIR damage in an AREA at random by calling the spirit Sylphide into battle. Inflicts EARTH AVERSE.",记载着秘法「风精」，一种放射魔法，召唤精灵西尔芙参战，随机对范围内多次造成风属性伤害，并附加土属性弱点。
 1072,1942,"Contains the arcana SYLPHIDE II, an INDIRECT spell that repeatedly deals AIR damage in an AREA at random by calling the spirit Sylphide into battle. Inflicts EARTH AVERSE.",记载着秘法「风精Ⅱ」，一种放射魔法，召唤精灵西尔芙参战，随机对范围内多次造成风属性伤害，并附加土属性弱点。
 1073,1943,"Contains the arcana TYPHON, a forbidden INDIRECT spell that deals heavy AIR damage in a large AREA. Inflicts EARTH AVERSE.",记载着秘法「堤丰」，一种禁咒放射魔法，对大范围内造成重度风属性伤害，并附加土属性弱点。
@@ -1122,7 +1122,7 @@
 1121,1991,"Contains the arcana ACID RAIN, an INDIRECT spell that deals WATER damage in an AREA. Inflicts LIGHTNING AVERSE.",记载着秘法「魔雨」的魔法书。对范围内的目标造成水属性伤害的放射魔法，并附加雷耐性下降。
 1122,1992,"Contains the arcana ACID RAIN II, an INDIRECT spell that deals WATER damage in an AREA. Inflicts LIGHTNING AVERSE.",记载着秘法「魔雨Ⅱ」的魔法书。对范围内的目标造成水属性伤害的放射魔法，并附加雷耐性下降。
 1123,1993,"Contains the arcana ACID RAIN III, an INDIRECT spell that deals WATER damage in an AREA. Inflicts LIGHTNING AVERSE.",记载着秘法「魔雨Ⅲ」的魔法书。对范围内的目标造成水属性伤害的放射魔法，并附加雷耐性下降。
-1124,1994,Reveals the secrets of PYROCLASM geomancy. A spell that deals FIRE damage in an AREA and can inflict SHACKLE. Usable only on LAVA and VOLCANIC ROCK tiles.,揭示风水术「火山碎屑流」奥秘的典籍。对范围内的目标造成火属性伤害，并有几率附加行动禁止。仅可在熔岩与火山岩地形上使用。
+1124,1994,Reveals the secrets of PYROCLASM geomancy. A spell that deals FIRE damage in an AREA and can inflict SHACKLE. Usable only on LAVA and VOLCANIC ROCK tiles.,揭示风水术「炽岩爆发」奥秘的典籍。对范围内的目标造成火属性伤害，并有几率附加行动禁止。仅可在熔岩与火山岩地形上使用。
 1125,1995,"Contains the arcana UNDINE, an INDIRECT spell that repeatedly deals WATER damage in an AREA at random by calling the spirit Undine into battle. Inflicts LIGHTNING AVERSE.",记载着秘法「水灵」的魔法书。召唤水精灵温蒂妮降临战场，对范围内的目标随机连续造成水属性伤害的放射魔法，并附加雷耐性下降。
 1126,1996,"Contains the arcana UNDINE II, an INDIRECT spell that repeatedly deals WATER damage to targets in a large AREA by calling the spirit Undine into battle. Inflicts LIGHTNING AVERSE.",记载着秘法「水灵Ⅱ」的魔法书。召唤水精灵温蒂妮降临战场，对大范围内的目标连续造成水属性伤害的放射魔法，并附加雷耐性下降。
 1127,1997,"Contains the arcana TIDAL WAVE, a forbidden INDIRECT spell that deals heavy WATER damage in a large AREA. Inflicts LIGHTNING AVERSE.",记载着秘法「巨浪」的魔法书。对大范围内的目标造成高额水属性伤害的禁忌放射魔法，并附加雷耐性下降。
@@ -1140,7 +1140,7 @@
 1139,2009,"Contains the arcana FIRESTORM, an INDIRECT spell that deals FIRE damage in an AREA. Inflicts ICE AVERSE.",记载着秘法「紅蓮」的魔法书。对范围内的目标造成火属性伤害的放射魔法，并附加冰耐性下降。
 1140,2010,"Contains the arcana FIRESTORM II, an INDIRECT spell that deals FIRE damage in an AREA. Inflicts ICE AVERSE.",记载着秘法「紅蓮Ⅱ」的魔法书。对范围内的目标造成火属性伤害的放射魔法，并附加冰耐性下降。
 1141,2011,"Contains the arcana FIRESTORM III, an INDIRECT spell that deals FIRE damage in an AREA. Inflicts ICE AVERSE.",记载着秘法「紅蓮Ⅲ」的魔法书。对范围内的目标造成火属性伤害的放射魔法，并附加冰耐性下降。
-1142,2012,Reveals the secrets of META MORPH geomancy. A spell that deals LIGHTNING damage in an AREA and can inflict BIND. Usable only on CARVED WOOD and STONE tiles.,揭示风水术「地貌异变」奥秘的典籍。对范围内的目标造成雷属性伤害，并有几率附加移动禁止。仅可在雕木与石材地形上使用。
+1142,2012,Reveals the secrets of META MORPH geomancy. A spell that deals LIGHTNING damage in an AREA and can inflict BIND. Usable only on CARVED WOOD and STONE tiles.,揭示风水术「变形术」奥秘的典籍。对范围内的目标造成雷属性伤害，并有几率附加移动禁止。仅可在雕木与石材地形上使用。
 1143,2013,"Contains the arcana SALAMANDER, an INDIRECT spell that repeatedly deals FIRE damage in an AREA at random by calling the spirit Salamander into battle. Inflicts ICE AVERSE.",记载着秘法「火精」的魔法书。召唤火精灵沙罗曼蛇降临战场，对范围内的目标随机连续造成火属性伤害的放射魔法，并附加冰耐性下降。
 1144,2014,"Contains the arcana SALAMANDER II, an INDIRECT spell that repeatedly deals FIRE damage to targets in a large AREA by calling the spirit Salamander into battle. Inflicts ICE AVERSE.",记载着秘法「火精Ⅱ」的魔法书。召唤火精灵沙罗曼蛇降临战场，对大范围内的目标连续造成火属性伤害的放射魔法，并附加冰耐性下降。
 1145,2015,"Contains the arcana SUPERNOVA, a forbidden INDIRECT spell that deals heavy FIRE damage in a large AREA. Inflicts ICE AVERSE.",记载着秘法「灼光」的魔法书。对大范围内的目标造成高额火属性伤害的禁忌放射魔法，并附加冰耐性下降。
@@ -1203,7 +1203,7 @@
 1202,2072,"Contains the arcana HEAL, an INDIRECT spell that RESTORES HP to a SINGLE TARGET by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「生命」的魔法书。借由慈悲女神之力恢复单一目标HP的放射魔法，对亡灵造成伤害。
 1203,2073,"Contains the arcana HEAL II, an INDIRECT spell that RESTORES HP to a SINGLE TARGET by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「生命Ⅱ」的魔法书。借由慈悲女神之力恢复单一目标HP的放射魔法，对亡灵造成伤害。
 1204,2074,"Contains the arcana BALEFIRE, a LINE spell that randomly deals FIRE damage. UNDEAD targets are always dealt additional LIGHT damage.",记载着秘法「災火」的魔法书。随机造成火属性伤害的直线魔法，对亡灵目标必定额外造成光属性伤害。
-1205,2075,"A music sheet for REQUIEM, a rueful rite in the divine tongue that deals LIGHT damage to UNDEAD in the AREA and destroys their remains if stilled.",「镇魂曲」的乐谱。以神圣古语咏唱的悲怆仪典，对范围内的亡灵造成光属性伤害，并彻底净化倒下的亡灵遗骸。
+1205,2075,"A music sheet for REQUIEM, a rueful rite in the divine tongue that deals LIGHT damage to UNDEAD in the AREA and destroys their remains if stilled.",「悲哀之歌」的乐谱。以神圣古语咏唱的悲怆仪典，对范围内的亡灵造成光属性伤害，并彻底净化倒下的亡灵遗骸。
 1206,2076,"Contains the arcana ALLHEAL, an INDIRECT spell that RESTORES HP in an AREA by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「全体生命」的魔法书。借由慈悲女神之力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
 1207,2077,"Contains the arcana ALLHEAL II, an INDIRECT spell that RESTORES HP in an AREA by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「全体生命Ⅱ」的魔法书。借由慈悲女神之力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
 1208,2078,"Contains the arcana STORM'S END, an INDIRECT spell that deals LIGHTNING damage to targets in an AREA with a chance to halve their TP.",记载着秘法「风暴終結」的魔法书。对范围内的目标造成雷属性伤害，并有几率使其TP减半的放射魔法。
