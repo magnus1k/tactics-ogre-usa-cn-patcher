@@ -329,7 +329,7 @@ class PatcherApp(ttk.Frame):
                     messagebox.showinfo(
                         "合成成功",
                         f"汉化版 ISO 已生成并通过全部 22 个文件的 SHA-256 校验：\n{payload}\n\n"
-                        "已内置免 compat.ini 字体补丁，PPSSPP（PC / 手机端）与 PSP 实机均可直接开箱游玩！",
+                        "PPSSPP（PC / Android / iOS）与 PSP 实机均可直接开箱游玩，无需额外配置！",
                     )
                 elif kind == "error":
                     self.status_var.set("合成失败，请查看下方日志。")

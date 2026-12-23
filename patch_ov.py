@@ -774,4 +774,4 @@ def build_ov_patched_iso(ov_iso: Path, wgf_iso: Path, out_iso: Path, eboot_path:
         pi.pack_iso_overlay(ov_iso, out_iso, overlays)
 
     print(f"\nSUCCESS: {out_iso} ({out_iso.stat().st_size:,} bytes)")
-    print("Ready to play on PPSSPP (PC / Android / iOS, no compat.ini needed) and real PSP hardware!")
+    print("Ready to play out of the box on PPSSPP (PC / Android / iOS) and real PSP hardware!")
