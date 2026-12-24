@@ -1,5 +1,5 @@
 ﻿table,row,col,usa_en,wgf_zh,ov_en,ov_zh
-10241#7,56,0,Blowguns,吹箭,Sidearms,副武器
+10241#7,56,0,Blowguns,吹箭,Sidearms,随身武器
 10241#7,60,0,Thrown,投擲,Lobber,投掷器
 10241#7,70,0,Reagents,触媒,Treasure,秘宝
 10241#7,91,0,War Dances,武士舞,Art of War,兵法
@@ -26,7 +26,7 @@
 10241#9,15,1,Weapon Type: Whips\nWhips are melee weapons capable of delivering crushing attacks to targets up to two tiles away.,“鞭”類武器:\n　近戦用武器類。\n　以鞭在２格内実施揮打攻撃。,"Weapon Type: Whips\n[LIGHT] Light, flexible weapons, capable of accurately hitting targets behind obstacles.",武器类型：鞭\n[轻型] 轻巧柔韧的武器，可越过障碍精准打击目标。
 10241#9,16,1,Weapon Type: Spellbooks\nSpellbooks are melee weapons used to deliver crushing attacks.,“魔道書”類武器:\n　近戦用武器類。\n　舞動魔道書実施揮打攻撃。,"Weapon Type: Spellbooks\n[FOCUS] Ancient manuscripts, able to send telekinetic blasts.",武器类型：魔道书\n[法器] 古代典籍，能够释放念力冲击波。
 10241#9,17,1,Weapon Type: Instruments\nMusical instruments are melee weapons used to deliver crushing attacks.,“楽器”類武器:\n　近戦用武器類。\n　舞動楽器実施揮打攻撃。,"Weapon Type: Instruments\n[FOCUS] Reinforced implements of art, used to mesmerize the audience.",武器类型：乐器\n[法器] 经强化的艺术器具，能令听众沉醉迷惑。
-10241#9,18,1,Weapon Type: Blowguns\nBlowguns are ranged weapons with a straight trajectory. Many blowguns also inflict debuffs.,“吹箭”類武器:\n　遠程攻撃用武器類。很多武器擁有特殊効果。\n　対目標実施直線型遠程攻撃。,Weapon Type: Sidearms\n[LIGHT] Ranged weapons carried by skirmishers or as backup to a melee weapon of choice.,武器类型：副武器\n[轻型] 游击兵随身携带、或作为近战武器备用的轻型远程武器。
+10241#9,18,1,Weapon Type: Blowguns\nBlowguns are ranged weapons with a straight trajectory. Many blowguns also inflict debuffs.,“吹箭”類武器:\n　遠程攻撃用武器類。很多武器擁有特殊効果。\n　対目標実施直線型遠程攻撃。,Weapon Type: Sidearms\n[LIGHT] Ranged weapons carried by skirmishers or as backup to a melee weapon of choice.,武器类型：随身武器\n[轻型] 游击兵随身携带、或作为近战武器备用的轻型远程武器。
 10241#9,19,1,Weapon Type: Bows\nBows are ranged weapons with an arched trajectory that varies with the distance and terrain cover of the target.,“弓”類武器:\n　遠程攻撃用武器類。\n　按距離或遮蔽物情況対目標実施抛線型遠程攻撃。,Weapon Type: Bows\n[LIGHT] Ranged weapons with an arched trajectory that varies with the distance and elevation difference.,武器类型：弓\n[轻型] 抛物线弹道远程武器，射程受距离与高低差影响。
 10241#9,20,1,Weapon Type: Crossbows\nCrossbows are ranged weapons with a straight trajectory.,“弩”類武器:\n　遠程攻撃用武器類。\n　対目標実施直線型遠程攻撃。,"Weapon Type: Crossbows\n[LIGHT] Powerful, straight trajectory ranged weapons.",武器类型：弩\n[轻型] 威力强劲的直线弹道远程武器。
 10241#9,21,1,Weapon Type: Fusils\nFusils are ranged weapons with a straight trajectory.,“銃”類武器:\n　遠程攻撃用武器類。\n　対目標実施直線型遠程攻撃。,Weapon Type: Fusils\n[LIGHT] Powerful ranged weapons that use blackpowder.,武器类型：铳\n[轻型] 使用黑火药的强力远程火器。

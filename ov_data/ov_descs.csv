@@ -214,7 +214,7 @@
 213,478,OOO1222FREE_SLOTde from the rock-hard skin of the beast Nathalork.  Improves elemental resistance.,OOO1222FREE_SLOT以巨兽纳塔洛克坚如磐石的兽皮制成，可提升元素抗性。
 214,479,"A strange weapon that launches a thin steel wire at the target, delivering a powerful shock. Forged by the Dragon Lord artisan Daedalus.",龙王工匠代达罗斯锻造的奇特武器，能向目标射出细钢丝并释放强力电击。
 215,480,OOO1224FREE_SLOTd plates woven with whiskers from the legendary Ur-Whale of the Obero Sea.  Improves elemental resistance.,OOO1224FREE_SLOT以奥贝罗海远古巨鲸的鲸须编织而成的甲片，可提升元素抗性。
-216,481,OOO1225FREE_SLOTwith feathers of the legendary phoenix.  Improves elemental resistance.,OOO1225FREE_SLOT以传说凤凰的羽毛制成，可提升元素抗性。
+216,481,OOO1225FREE_SLOTwith feathers of the legendary phoenix.  Improves elemental resistance.,以传说凤凰的羽毛制成，可提升元素抗性。
 217,482,"[FOCUS] A silver fusil engraved with: ""If one bears no love for our lord and savior, let them speak with the dead"".",[法术] 铭刻着「若不爱我主与救世主，便去与亡者对话吧」的银制火枪。
 218,483,OOO1227FREE_SLOTbody armor stolen from the palace of the Faerie King Titania.  Improves elemental resistance.,OOO1227FREE_SLOT从妖精王提泰妮娅宫殿中盗出的铠甲，可提升元素抗性。
 219,484,A set of fluted body armor that steals the life force of its wearer. A dark magic relic.,会窃取穿戴者生命力的槽纹全身甲，是一件暗黑魔法遗物。
@@ -672,10 +672,10 @@
 671,1127,[ACC] [Doublehit] A melee-range DOUBLE attack that deals FIRE damage to targets in an AREA. TP modifies accuracy.,[命中] [二连击] 近战范围二连攻击，对范围内目标造成火属性伤害。TP影响命中率。
 672,1128,[ACC] [Stun] A short-range instrument attack that deals AIR damage to targets in an AREA and inflicts STUN. TP modifies accuracy.,[命中] [麻痹] 近距离乐器攻击，对范围内目标造成风属性伤害并附加麻痹状态。TP影响命中率。
 673,1129,[DMG] [Bewitch] A short-range instrument attack that deals WATER damage to a SINGLE TARGET and inflicts BEWITCH. TP modifies damage.,[伤害] [蛊惑] 近距离乐器攻击，对单个目标造成水属性伤害并附加蛊惑状态。TP影响伤害。
-674,1132,[ACC] [Slow] A medium-range sidearm attack that deals ICE damage to a SINGLE TARGET and inflicts SLOW. TP modifies accuracy.,[命中] [减速] 中距离副武器攻击，对单个目标造成冰属性伤害并附加减速状态。TP影响命中率。
-675,1133,[ACC] [TP Reset] A medium-range sidearm attack that deals LIGHTNING damage to a SINGLE TARGET and resets its TP to zero. TP modifies accuracy.,[命中] [TP归零] 中距离副武器攻击，对单个目标造成雷属性伤害并将其TP归零。TP影响命中率。
-676,1134,[ACC] [Heal] A medium-range sidearm attack that deals LIGHT damage to a SINGLE TARGET and heals the user. TP modifies accuracy/healing.,[命中] [回复] 中距离副武器攻击，对单个目标造成光属性伤害并回复使用者HP。TP影响命中率与回复量。
-677,1135,[ACC] [Stop] A medium-range sidearm attack that deals AIR damage to a SINGLE TARGET and inflicts STOP. TP modifies accuracy.,[命中] [停止] 中距离副武器攻击，对单个目标造成风属性伤害并附加停止状态。TP影响命中率。
+674,1132,[ACC] [Slow] A medium-range sidearm attack that deals ICE damage to a SINGLE TARGET and inflicts SLOW. TP modifies accuracy.,[命中] [减速] 中距离随身武器攻击，对单个目标造成冰属性伤害并附加减速状态。TP影响命中率。
+675,1133,[ACC] [TP Reset] A medium-range sidearm attack that deals LIGHTNING damage to a SINGLE TARGET and resets its TP to zero. TP modifies accuracy.,[命中] [TP归零] 中距离随身武器攻击，对单个目标造成雷属性伤害并将其TP归零。TP影响命中率。
+676,1134,[ACC] [Heal] A medium-range sidearm attack that deals LIGHT damage to a SINGLE TARGET and heals the user. TP modifies accuracy/healing.,[命中] [回复] 中距离随身武器攻击，对单个目标造成光属性伤害并回复使用者HP。TP影响命中率与回复量。
+677,1135,[ACC] [Stop] A medium-range sidearm attack that deals AIR damage to a SINGLE TARGET and inflicts STOP. TP modifies accuracy.,[命中] [停止] 中距离随身武器攻击，对单个目标造成风属性伤害并附加停止状态。TP影响命中率。
 678,1137,"[ACC] [Leaden, RT Delay] A long-range bow attack that deals DARK damage to a SINGLE TARGET, inflicts LEADEN and delays its turn. TP modifies accuracy.",[命中] [沉重、RT延迟] 远距离弓攻击，对单个目标造成暗属性伤害、附加沉重状态并延迟其行动回合。TP影响命中率。
 679,1138,[ACC] [Sleep] A long-range bow attack that deals WATER damage to a SINGLE TARGET and inflicts SLEEP. TP modifies accuracy.,[命中] [睡眠] 远距离弓攻击，对单个目标造成水属性伤害并附加睡眠状态。TP影响命中率。
 680,1139,[ACC] A medium-range bow attack that deals AIR damage to targets in an AREA. TP modifies accuracy.,[命中] 中距离弓攻击，对范围内目标造成风属性伤害。TP影响命中率。
@@ -1130,7 +1130,7 @@
 1129,1999,"Contains the arcana RIPPLE, a BURST spell that delivers a WATER element IMPACT to ENEMIES in the AREA. Inflicts LIGHTNING AVERSE.",记载着秘法「涟漪」的魔法书。对范围内的敌人施放水属性冲击的爆发魔法，并附加雷耐性下降。
 1130,2000,"Contains the arcana RIPPLE II, a BURST spell that delivers a WATER element IMPACT to ENEMIES in the AREA. Inflicts LIGHTNING AVERSE.",记载着秘法「涟漪 II」的魔法书。对范围内的敌人施放水属性冲击的爆发魔法，并附加雷耐性下降。
 1131,2001,"Contains the arcana HAZE, an INDIRECT spell that grants WARD and RESIST WATER in an AREA.",记载着秘法「迷雾」的魔法书。赋予范围内目标魔法回避提升与水耐性提升的放射魔法。
-1132,2002,"Contains the arcana PURIFY, an INDIRECT spell that HEALS HP in an AREA and cures POISON with a soothing rain.",记载着秘法「净化」的魔法书。降下舒缓之雨，恢复范围内目标HP并解除中毒的放射魔法。
+1132,2002,"Contains the arcana PURIFY, an INDIRECT spell that HEALS HP in an AREA and cures POISON with a soothing rain.",记载着秘法「洁净」的魔法书。降下舒缓之雨，恢复范围内目标HP并解除中毒的放射魔法。
 1133,2003,"Contains the arcana CORROSION, an INDIRECT spell that inflicts BREACH and POISON in an AREA.",记载着秘法「腐蚀」的魔法书。对范围内的目标附加防御下降与中毒的放射魔法。
 1134,2004,"Contains the arcana SLUDGEBIND, an INDIRECT spell that inflicts LEADEN, SLOW and delays RT of targets in an AREA.",记载着秘法「泥缚」的魔法书。对范围内的目标附加沉重、减速并延迟其RT的放射魔法。
 1135,2005,"Contains the arcana SPARKSPHERE, a MISSILE spell that deals FIRE damage to a SINGLE TARGET. Inflicts ICE AVERSE.",记载着秘法「炎弹」的魔法书。对单一目标造成火属性伤害的投射魔法，并附加冰耐性下降。
@@ -1325,7 +1325,7 @@
 1324,2203,Permits a character to become a KNIGHT.,允许角色转职为骑士。
 1325,2204,Permits a character to become a TERROR KNIGHT.,允许角色转职为恐怖骑士。
 1326,2205,Permits a character to become a BERSERKER/MAENAD.,允许角色转职为狂战士/狂战姬。
-1327,2206,Permits a character to become a SWORDMASTER/BLADEMAIDEN.,允许角色转职为剑圣/剑姬。
+1327,2206,Permits a character to become a SWORDMASTER/BLADEMAIDEN.,允许角色转职为剑豪/剑姬。
 1328,2207,Permits a character to become a DRAGOON.,允许角色转职为龙骑士。
 1329,2208,Permits a character to become a NINJA/KUNOICHI.,允许角色转职为忍者/女忍者。
 1330,2209,Permits a character to become a ROGUE.,允许角色转职为盗贼。
@@ -1402,4 +1402,4 @@
 1401,2615,Attacks on dragon units deal increased damage and hit with 100% accuracy.,对龙族单位的攻击伤害提升，且命中率达到100%。
 1402,2624,Attacks on beast units deal increased damage and hit with 100% accuracy.,对野兽单位的攻击伤害提升，且命中率达到100%。
 1403,2632,Unit has a higher chance of getting attacked. The effect fades when struck.,该单位更容易成为攻击目标，受击后效果消失。
-1404,2751,This finishing move requires the Sidearms skill.,此必杀技需要习得副武器技能。
+1404,2751,This finishing move requires the Sidearms skill.,此必杀技需要习得随身武器技能。

@@ -205,7 +205,7 @@
 204,317,Silver Arch,白银长弓
 205,318,Recurve Bow,反曲弓
 206,319,Siege Bow,攻城弓
-207,321,Laminated Bow,复合弓
+207,321,Laminated Bow,压层弓
 208,323,Crucible Arch,淬火长弓
 209,324,Beira,贝拉
 210,325,Nimbus Bow,灵云弓
@@ -316,7 +316,7 @@
 315,478,Wyrmscale Vest,龙鳞背心
 316,479,Raven Corona,渡鸦冠冕
 317,"480,483,506,831,832,833,836,841,929,1296,1304,1349,1403,1413,1428,1447,1452,1458,1459,1460,1462,1464,1465,1467,1468,1469,1470,1474,1475,1477,1479,1483,1484,1485,1488,1489,1492,1493,1494,1495,1497,1498,1499,1500,1503,1504,1505,1507,1508,1509,1510,1513,1514,1515,1532,1543,1559,1560,1562,1564,1567,1573,1576,1579,1716,1722,1724,1761,1769,1832,1852,2180,2362",REMOVED,已移除
-318,481,Mirage Cloak,幻影斗篷
+318,481,Mirage Cloak,魅影斗篷
 319,482,Alexander,亚历山大
 320,490,Rune Gloves,符文手套
 321,493,Ritual Gloves,祭祀手套
@@ -457,7 +457,7 @@
 456,728,Ripple,涟漪
 457,729,Ripple II,涟漪 II
 458,730,Haze,迷雾
-459,731,Purify,净化
+459,731,Purify,洁净
 460,732,Corrosion,腐蚀
 461,741,Meta Morph,变形术
 462,745,Clear Skies,晴空
@@ -667,7 +667,7 @@
 666,1107,Crystallize,结晶化
 667,1108,Arhythmia,乱律
 668,1109,Gate of Truth,真理之门
-669,1110,Jihad,圣战
+669,1110,Jihad,吉哈德
 670,1112,Might,巨力
 671,"1114,1414",Blood Magic,血魔法
 672,1115,Wisdom,智慧
@@ -739,7 +739,7 @@
 738,"1280,1700",Blood Brothers,血盟兄弟
 739,"1282,1702",Beastheart,兽心
 740,"1283,1703",Dragonheart,龙心
-741,"1287,1707",Entomb,埋葬
+741,"1287,1707",Entomb,入土
 742,1288,n UNDEAD.,亡灵。
 743,"1292,1712",Hydro Press,水压冲击
 744,"1293,1713",Piledriver,打桩机
@@ -768,7 +768,7 @@
 767,"1344,1764",Forsaken Kiss,弃绝之吻
 768,"1345,1765",Lariat,套索猛击
 769,"1347,1767",Evil Dead,恶灵亡者
-770,1378,Sidearms,副武器
+770,1378,Sidearms,随身武器
 771,1405,Distill Life,生命提炼
 772,1406,Distill Mind,精神提炼
 773,1407,Distill Power,力量提炼
@@ -943,7 +943,7 @@
 942,1999,Ripple Arcana,涟漪咒文书
 943,2000,Ripple II Arcana,涟漪 II咒文书
 944,2001,Haze Arcana,迷雾咒文书
-945,2002,Purify Arcana,净化咒文书
+945,2002,Purify Arcana,洁净咒文书
 946,2003,Corrosion Arcana,腐蚀咒文书
 947,2004,Sludgebind Arcana,泥缚咒文书
 948,2005,Sparksphere Arcana,炎弹咒文书
@@ -1202,3 +1202,6 @@
 1201,962,Nullify Poison,解除中毒
 1202,964,Free Movement,解除跛足
 1203,965,Lift Curse,解除诅咒
+1204,93,Zweihander,双手巨剑
+1205,406,Heater Shield,斗盾
+1206,2206,Swordsman's Mark,剑豪证
