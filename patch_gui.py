@@ -19,10 +19,11 @@ from tkinter import filedialog, messagebox, scrolledtext, ttk
 import patch_iso
 import patch_ov
 
-APP_TITLE = "皇家骑士团：命运之轮 (美版 / One Vision v1.11d) 汉化补丁合成工具"
+PATCHER_VERSION = "V2_1_2"
+APP_TITLE = f"皇家骑士团：命运之轮 (美版 / One Vision v1.11d) 汉化补丁合成工具 ({PATCHER_VERSION.replace('_', '.')})"
 STEP_RE = re.compile(r"\[(\d+)/9\]")
-DEFAULT_OUT_VANILLA = "Tactics_Ogre_USA_CN.iso"
-DEFAULT_OUT_OV = "Tactics_Ogre_USA_OneVision_v1.11d_CN.iso"
+DEFAULT_OUT_VANILLA = f"Tactics_Ogre_USA_美版官方_汉化版_{PATCHER_VERSION}.iso"
+DEFAULT_OUT_OV = f"Tactics_Ogre_USA_OneVision_v1.11d_汉化版_{PATCHER_VERSION}.iso"
 
 
 def enable_windows_dpi_awareness() -> None:
