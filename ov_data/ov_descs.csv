@@ -1200,14 +1200,14 @@
 1199,2069,"Contains the arcana HEARTEN, an INDIRECT AREA spell that clears FEAR, SPENDTHRIFT and PARANOIA.",记载着秘法「勇心」的魔法书。清除范围内恐惧、挥霍与偏执状态的放射魔法。
 1200,2070,"Contains the arcana HASTE, an INDIRECT spell that grants QUICKEN to a SINGLE TARGET.",记载着秘法「加速」的魔法书。赋予单一目标加速的放射魔法。
 1201,2071,"Contains the arcana EASE, an INDIRECT spell that clears all DEBUFFS from a SINGLE UNIT.",记载着秘法「净化」的魔法书。清除单一单位所有异常状态的放射魔法。
-1202,2072,"Contains the arcana HEAL, an INDIRECT spell that RESTORES HP to a SINGLE TARGET by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「生命」的魔法书。借由慈悲女神之力恢复单一目标HP的放射魔法，对亡灵造成伤害。
-1203,2073,"Contains the arcana HEAL II, an INDIRECT spell that RESTORES HP to a SINGLE TARGET by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「生命Ⅱ」的魔法书。借由慈悲女神之力恢复单一目标HP的放射魔法，对亡灵造成伤害。
+1202,2072,"Contains the arcana HEAL, an INDIRECT spell that RESTORES HP to a SINGLE TARGET by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「治疗」的魔法书。借由慈悲女神之力恢复单一目标HP的放射魔法，对亡灵造成伤害。
+1203,2073,"Contains the arcana HEAL II, an INDIRECT spell that RESTORES HP to a SINGLE TARGET by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「治疗Ⅱ」的魔法书。借由慈悲女神之力恢复单一目标HP的放射魔法，对亡灵造成伤害。
 1204,2074,"Contains the arcana BALEFIRE, a LINE spell that randomly deals FIRE damage. UNDEAD targets are always dealt additional LIGHT damage.",记载着秘法「災火」的魔法书。随机造成火属性伤害的直线魔法，对亡灵目标必定额外造成光属性伤害。
 1205,2075,"A music sheet for REQUIEM, a rueful rite in the divine tongue that deals LIGHT damage to UNDEAD in the AREA and destroys their remains if stilled.",「悲哀之歌」的乐谱。以神圣古语咏唱的悲怆仪典，对范围内的亡灵造成光属性伤害，并彻底净化倒下的亡灵遗骸。
-1206,2076,"Contains the arcana ALLHEAL, an INDIRECT spell that RESTORES HP in an AREA by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「全体生命」的魔法书。借由慈悲女神之力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
-1207,2077,"Contains the arcana ALLHEAL II, an INDIRECT spell that RESTORES HP in an AREA by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「全体生命Ⅱ」的魔法书。借由慈悲女神之力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
+1206,2076,"Contains the arcana ALLHEAL, an INDIRECT spell that RESTORES HP in an AREA by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「群体治疗」的魔法书。借由慈悲女神之力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
+1207,2077,"Contains the arcana ALLHEAL II, an INDIRECT spell that RESTORES HP in an AREA by drawing power from the goddess of mercy. Deals damage to UNDEAD.",记载着秘法「群体治疗Ⅱ」的魔法书。借由慈悲女神之力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
 1208,2078,"Contains the arcana STORM'S END, an INDIRECT spell that deals LIGHTNING damage to targets in an AREA with a chance to halve their TP.",记载着秘法「风暴終結」的魔法书。对范围内的目标造成雷属性伤害，并有几率使其TP减半的放射魔法。
-1209,2079,"Contains the arcana AURAHEAL, an INDIRECT spell that RESTORES HP in the AREA by radiating spiritual energy. Deals damage to UNDEAD.",记载着秘法「灵气生命」的魔法书。散发灵力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
+1209,2079,"Contains the arcana AURAHEAL, an INDIRECT spell that RESTORES HP in the AREA by radiating spiritual energy. Deals damage to UNDEAD.",记载着秘法「广域治疗」的魔法书。散发灵力恢复范围内目标HP的放射魔法，对亡灵造成伤害。
 1210,2080,"Contains the arcana SPIRIT BOMB, an INDIRECT spell that targets a stilled UNDEAD, EXORCISING and damaging nearby UNDEAD with LIGHT.",记载着秘法「灵力弹」的魔法书。以倒下的亡灵为目标，将其净化并以光属性伤害波及周围亡灵的放射魔法。
 1211,2081,"Contains the arcana PAINSIDE, a MISSILE spell that deals DARK damage to a SINGLE LIVING TARGET. Inflicts LIGHT AVERSE.",记载着秘法「苦痛波」的魔法书。对单一存活目标造成暗属性伤害的投射魔法，并附加光耐性下降。
 1212,2082,"Contains the arcana PAINSIDE II, a MISSILE spell that deals DARK damage to a SINGLE LIVING TARGET. Inflicts LIGHT AVERSE.",记载着秘法「苦痛波 II」的魔法书。对单一存活目标造成暗属性伤害的投射魔法，并附加光耐性下降。

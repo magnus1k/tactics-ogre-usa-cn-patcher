@@ -19,7 +19,7 @@ from tkinter import filedialog, messagebox, scrolledtext, ttk
 import patch_iso
 import patch_ov
 
-PATCHER_VERSION = "V2_1_2"
+PATCHER_VERSION = "V2_1_3"
 APP_TITLE = f"皇家骑士团：命运之轮 (美版 / One Vision v1.11d) 汉化补丁合成工具 ({PATCHER_VERSION.replace('_', '.')})"
 STEP_RE = re.compile(r"\[(\d+)/9\]")
 DEFAULT_OUT_VANILLA = f"Tactics_Ogre_USA_美版官方_汉化版_{PATCHER_VERSION}.iso"

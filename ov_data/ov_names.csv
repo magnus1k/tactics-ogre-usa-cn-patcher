@@ -356,7 +356,7 @@
 355,544,Seal of Vigor,活力之印
 356,545,Ring of Finesse,灵巧之戒
 357,546,Seal of Finesse,灵巧之印
-358,548,Seal of Alacrity,迅捷之印
+358,548,Seal of Alacrity,敏捷之印
 359,549,Mandrake Leash,曼德拉草绳
 360,550,Aurora Borealis,北极光
 361,552,Seal of Intellect,智力之印
@@ -495,10 +495,10 @@
 494,796,Snow Blind,雪盲
 495,799,Bravery,勇气
 496,803,Balefire,灾火
-497,805,Allheal,全体生命
-498,806,Allheal II,全体生命Ⅱ
+497,805,Allheal,群体治疗
+498,806,Allheal II,群体治疗Ⅱ
 499,807,Storm's End,风暴终结
-500,808,Auraheal,灵气生命
+500,808,Auraheal,广域治疗
 501,809,Spirit Bomb,灵力弹
 502,810,Painside,苦痛波
 503,811,Painside II,苦痛波 II
@@ -579,11 +579,11 @@
 578,924,Blaze of Glory,荣耀之焰
 579,927,Ahriman,阿里曼
 580,928,Refund,返还
-581,930,Heal +,生命 +
+581,930,Heal +,治疗 +
 582,931,Shoot,射击
 583,"932,1410",Windshot,疾风射击
 584,933,Burial,埋葬
-585,934,Heal ++,生命 ++
+585,934,Heal ++,治疗 ++
 586,"935,1409",Bullseye,正中靶心
 587,936,Remedy,疗伤
 588,939,Charge +,充能 +
@@ -1013,14 +1013,14 @@
 1012,2069,Hearten Arcana,勇心咒文书
 1013,2070,Bravery Arcana,勇气咒文书
 1014,2071,Ease Arcana,净化咒文书
-1015,2072,Heal Arcana,生命咒文书
-1016,2073,Heal II Arcana,生命Ⅱ咒文书
+1015,2072,Heal Arcana,治疗咒文书
+1016,2073,Heal II Arcana,治疗Ⅱ咒文书
 1017,2074,Balefire Arcana,災火咒文书
 1018,2075,Requiem Score,悲哀之歌乐谱
-1019,2076,Allheal Arcana,全体生命咒文书
-1020,2077,Allheal II Arcana,全体生命Ⅱ咒文书
+1019,2076,Allheal Arcana,群体治疗咒文书
+1020,2077,Allheal II Arcana,群体治疗Ⅱ咒文书
 1021,2078,Storm's End Arcana,风暴終結咒文书
-1022,2079,Auraheal Arcana,灵气生命咒文书
+1022,2079,Auraheal Arcana,广域治疗咒文书
 1023,2080,Spirit Bomb Arcana,灵力弹咒文书
 1024,2081,Painside Arcana,苦痛波咒文书
 1025,2082,Painside II Arcana,苦痛波 II咒文书
@@ -1205,3 +1205,7 @@
 1204,93,Zweihander,双手巨剑
 1205,406,Heater Shield,斗盾
 1206,2206,Swordsman's Mark,剑豪证
+1207,547,Ring of Alacrity,敏捷之戒
+1208,551,Ring of Intellect,智力之戒
+1209,801,Heal,治疗
+1210,802,Heal II,治疗Ⅱ
