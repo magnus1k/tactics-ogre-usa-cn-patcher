@@ -1037,6 +1037,30 @@ def build_patched_iso(usa_iso: Path, wgf_iso: Path, out_iso: Path, eboot_path: P
             assert struct.unpack_from("<iii", wsubs_3e8[tid], 4) == struct.unpack_from("<iii", usubs_3e8[tid], 4)
             usubs_3e8[tid], _ = swap_ox_in_xlce(wsubs_3e8[tid])
         reloc_27 = relocate_03e8_table27(wsubs_3e8[27], usubs_3e8[27])
+        # Fix WGF swapped Iron/Steel Ingot names, unify ring names, and rename Heal/Major Heal -> 治療/群体治療
+        t27_overrides = {
+            (547, 1): encode_wgf_str("敏捷指輪", c2b),
+            (548, 1): encode_wgf_str("敏捷指輪+1", c2b),
+            (551, 1): encode_wgf_str("智力指輪", c2b),
+            (552, 1): encode_wgf_str("智力指輪+1", c2b),
+            (801, 1): encode_wgf_str("治療", c2b),
+            (802, 1): encode_wgf_str("治療Ⅱ", c2b),
+            (803, 1): encode_wgf_str("治療Ⅲ", c2b),
+            (804, 1): encode_wgf_str("治療Ⅳ", c2b),
+            (805, 1): encode_wgf_str("群体治療", c2b),
+            (806, 1): encode_wgf_str("群体治療Ⅱ", c2b),
+            (807, 1): encode_wgf_str("群体治療Ⅲ", c2b),
+            (2072, 1): encode_wgf_str("治療呪文書", c2b),
+            (2073, 1): encode_wgf_str("治療呪文書Ⅱ", c2b),
+            (2074, 1): encode_wgf_str("治療呪文書Ⅲ", c2b),
+            (2075, 1): encode_wgf_str("治療呪文書Ⅳ", c2b),
+            (2076, 1): encode_wgf_str("群体治療呪文書", c2b),
+            (2077, 1): encode_wgf_str("群体治療呪文書Ⅱ", c2b),
+            (2078, 1): encode_wgf_str("群体治療呪文書Ⅲ", c2b),
+            (2262, 1): encode_wgf_str("鉄錠", c2b),
+            (2265, 1): encode_wgf_str("鋼錠", c2b),
+        }
+        reloc_27 = patch_xlce_strings(reloc_27, t27_overrides)
         usubs_3e8[27], _ = swap_ox_in_xlce(reloc_27)
         new_3e8 = repack_pakd_exact(usubs_3e8, umeta_3e8, udstart_3e8)
         assert len(new_3e8) <= len(u3e8)
