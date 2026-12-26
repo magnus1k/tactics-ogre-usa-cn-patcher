@@ -1012,7 +1012,7 @@
 1011,1859,An explosive charge that deals RAW damage to a SINGLE TARGET when thrown and inflicts SILENCE. Requires FIELD ALCHEMY II.,投掷后对单体目标造成直接伤害并附加沉默的炸药。需要消耗品使用Ⅱ。
 1012,1860,An explosive charge that deals RAW damage to a SINGLE TARGET when thrown and inflicts POISON. Requires FIELD ALCHEMY II.,投掷后对单体目标造成直接伤害并附加中毒的炸药。需要消耗品使用Ⅱ。
 1013,1861,"FULLY REVIVES an ALLY by draining all energy from the USER, forcing them to FLEE. Requires FIELD ALCHEMY II.",耗尽自身全部精力使一名友军完全复活，使用者将被迫撤离战场。需要消耗品使用Ⅱ。
-1014,1862,Permits a character to become a HARBINGER/FURIA.,允许角色转职为预兆使/复仇女神。
+1014,1862,Permits a character to become a HARBINGER/FURIA.,允许角色转职为灾厄使/复仇女神。
 1015,1863,A medal awarded by King Dorgalua to warriors of renown that got maimed or killed in battle. It can't restore life or lost limbs but it's a great conversation piece.,德尔加尔阿王授予在战斗中致残或阵亡的著名战士的勋章。它虽不能让人起死回生或断肢重生，但确实是个不错的谈资。
 1016,1864,"The most popular red wine among Lodissian nobility. Export is prohibited on pain of death, so smuggling it out is both extremely risky and extremely profitable.",罗迪斯贵族中最受青睐的红酒。违禁出口者处以死刑，因此走私此酒既极其危险又利润丰厚。
 1017,1865,"An incredibly hot type of pepper grown only in Bolmocca, said to be nothing short of borderline lethal. Used as a test of courage much more often than in meals.",仅产于博尔莫卡的极辣辣椒，据说几乎足以致命。比起入菜，它更多被用作胆量试炼。
@@ -1048,7 +1048,7 @@
 1047,1902,Grants PRECISION on use. Slightly raises DEXTERITY when picked up.,使用时赋予精准状态。拾取时小幅提升DEX。
 1048,1903,Grants LEVITATE and RENEWAL on use. Slightly raises RESISTANCE when picked up.,使用时赋予浮空与再生。拾取时小幅提升RES。
 1049,1904,Inflicts SPELLSLIP on use. Slightly raises LOYALTY when picked up.,使用时附加法术失准。拾取时小幅提升忠诚度。
-1050,1905,Permits a character to become a BLADE KNIGHT.,允许角色转职为剑骑士。
+1050,1905,Permits a character to become a BLADE KNIGHT.,允许角色转职为剑圣。
 1051,1906,"A potent suicide toxin, allows the user to finish their worldly affairs first.",剧烈的自尽毒药，能让服用者先料理完尘世俗务。
 1052,1907,"Contains the arcana ARBITER, an INDIRECT spell that deals VOID damage in an AREA.",记载着秘法「仲裁者」，一种放射魔法，对范围内造成无属性伤害。
 1053,1908,Permits a character to become an ENCHANTER.,允许角色转职为附魔师。
@@ -1319,7 +1319,7 @@
 1318,2195,"Sheet music used to perform BLAZE OF GLORY, a song that charges TP to allies in the area and damages the TP of enemies.",用于演奏「荣耀之焰」的乐谱。为范围内友军充能TP，同时削减敌人的TP。
 1319,2198,Permits a character to become a WARRIOR/AMAZON.,允许角色转职为战士/亚马逊战士。
 1320,2199,Permits a character to become an ARCHER.,允许角色转职为弓箭手。
-1321,2200,Permits a character to become a WIZARD/SORCERESS.,允许角色转职为魔道士/女术士。
+1321,2200,Permits a character to become a WIZARD/SORCERESS.,允许角色转职为魔道士/魔女。
 1322,2201,Permits a character to become a CLERIC/MONK.,允许角色转职为僧侣。
 1323,2202,Permits a character to become a SPELLBLADE/VALKYRIE.,允许角色转职为魔法剑士/女武神。
 1324,2203,Permits a character to become a KNIGHT.,允许角色转职为骑士。
@@ -1329,10 +1329,10 @@
 1328,2207,Permits a character to become a DRAGOON.,允许角色转职为龙骑士。
 1329,2208,Permits a character to become a NINJA/KUNOICHI.,允许角色转职为忍者/女忍者。
 1330,2209,Permits a character to become a ROGUE.,允许角色转职为盗贼。
-1331,2210,Permits a character to become a FUSILIER.,允许角色转职为火枪手。
+1331,2210,Permits a character to become a FUSILIER.,允许角色转职为铳士。
 1332,2211,Permits a character to become a BEAST TAMER/DRAGONER.,允许角色转职为驯兽师/驯龙师。
-1333,2212,Permits a character to become a WARLOCK/WITCH.,允许角色转职为术士/魔女。
-1334,2213,Permits a character to become a NECROMANCER.,允许角色转职为死灵法师。
+1333,2212,Permits a character to become a WARLOCK/WITCH.,允许角色转职为魔术师/女术士。
+1334,2213,Permits a character to become a NECROMANCER.,允许角色转职为尸术士。
 1335,2214,Permits a character to become a HOPLITE.,允许角色转职为重装步兵。
 1336,2215,Permits a character to become a JUGGERNAUT/TITANIA.,允许角色转职为破坏士/提坦妮娅。
 1337,2216,Permits a character to become a PATRIARCH/MATRIARCH.,允许角色转职为族长/女族长。
@@ -1350,15 +1350,15 @@
 1349,2229,Permits a character to become a WARDEN.,允许角色转职为守望者。
 1350,2230,Permits a character to become a DRAGONBORN.,允许角色转职为龙裔。
 1351,2231,Permits a character to become a LORD.,允许角色转职为君主。
-1352,2232,Permits a character to become a RANGER.,允许角色转职为游侠。
+1352,2232,Permits a character to become a RANGER.,允许角色转职为勇者。
 1353,2233,Permits a character to become a SYBIL.,允许角色转职为女祭司。
 1354,2234,Permits a character to become a HERETIC.,允许角色转职为异端者。
 1355,2235,Permits a character to become a PRINCESS.,允许角色转职为公主。
 1356,2236,Permits a character to become a PALADIN/FREYA.,允许角色转职为圣骑士/芙蕾雅。
 1357,2237,Permits a character to become an ASTROMANCER.,允许角色转职为占星术士。
-1358,2238,Permits a character to become a VARTAN.,允许角色转职为巴尔坦。
+1358,2238,Permits a character to become a VARTAN.,允许角色转职为飞翔者。
 1359,2239,Permits a character to become a WHITE KNIGHT.,允许角色转职为白骑士。
-1360,2240,Permits a character to become a SHAMAN.,允许角色转职为萨满。
+1360,2240,Permits a character to become a SHAMAN.,允许角色转职为巫女。
 1361,2241,Permits a character to become a WICCE.,允许角色转职为大魔女。
 1362,2242,Permits a character to become a SONGSTRESS.,允许角色转职为歌女。
 1363,2243,Permits a character to become a KNIGHT COMMANDER.,允许角色转职为神殿骑士长。
